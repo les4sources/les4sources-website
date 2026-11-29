@@ -10,11 +10,11 @@ properties:
   Thématique: "Bien-être"
   Type: "Toujours disponible"
   Public(s)-cible(s): "Familles, Groupes de jeunes, Collectifs/Assoc', Groupes d’amis, Team building, Mises au vert"
-  Participants min: "1"
-  Participants max: "8"
+  Participants min: "2"
+  Participants max: "12"
   Sur la page d'accueil: "true"
-minParticipants: 1
-maxParticipants: 8
+minParticipants: 2
+maxParticipants: 12
 ---
 
 ### Vis une expérience unique et apaisante en parfaite harmonie avec la nature et notre troupeau de 24 ânes !

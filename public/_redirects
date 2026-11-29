@@ -58,6 +58,13 @@
 /3c20d1493317800b81a7c0794fbd4f2c                                         /mariage-champetre                      301
 /3c20d1493317804fbfb3ee15a3956648                                         /mariage-champetre                      301
 /3c20d14933178060b2edd9d4f0dd7d4b                                         /mariage-champetre                      301
-/28a0d149331780ef91b2c8a34eb37c94                                         /sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/la-hulotte-photos  301
-/28a0d14933178055bceaeb83c235f1ec                                         /sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/la-hulotte-photos  301
-/28a0d14933178083a347ddb0d5a936d5                                         /sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/la-hulotte-photos  301
+/28a0d149331780ef91b2c8a34eb37c94                                         /sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/la-hulotte-photos  301
+/28a0d14933178055bceaeb83c235f1ec                                         /sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/la-hulotte-photos  301
+/28a0d14933178083a347ddb0d5a936d5                                         /sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/la-hulotte-photos  301
+
+# Gîtes renommés à leur vraie capacité (2026-11-29, demande de Michael) :
+# La Hulotte accueille 15 personnes, Le Grand-Duc 23. Les anciennes URLs du site
+# Super (migration/urls.txt) redirigent vers les nouvelles, sous-pages comprises.
+/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes                  /sejours/hebergements-yvoir/la-hulotte-gite-15-personnes                  301
+/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/*                /sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/:splat           301
+/sejours/hebergements-yvoir/le-grand-duc-gite-25-personnes                /sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes                301

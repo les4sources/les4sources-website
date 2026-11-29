@@ -1,7 +1,7 @@
 ---
 title: "La cuisine"
 description: "La cuisine — Les 4 Sources, tiers-lieu à Yvoir : séjours, salles, activités, événements et bar au Domaine d'Ahinvaux."
-legacyPath: "/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/la-hulotte-photos/la-cuisine"
+legacyPath: "/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/la-hulotte-photos/la-cuisine"
 capacity: 15
 generatedDescription: true
 ---

@@ -8,7 +8,7 @@ coverAlt: "Tarifs des hébergements et salles"
 
 ## Hébergements 🛏️
 
-| Durée du séjour | [La Chevêche](/sejours/hebergements-yvoir/la-cheveche-gite-8-personnes) · 8 personnes | [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes) · 15 personnes | [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-25-personnes) · 23 personnes |
+| Durée du séjour | [La Chevêche](/sejours/hebergements-yvoir/la-cheveche-gite-8-personnes) · 8 personnes | [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes) · 15 personnes | [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes) · 23 personnes |
 | --- | --- | --- | --- |
 | 1 nuit en semaine | 200 € | 400 € | 650 € |
 | 1 nuit en week-end (uniquement du 15 novembre à la mi-mars) | 260 € | 485 € | 750 € |
@@ -100,7 +100,7 @@ Prend les 4 Sources à l’abordage et loue toute l’ancienne ferme !
 
 |  | Lundi | Mardi | Mercr. | Jeudi | Vend. | Samedi | Dimanche |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-25-personnes) + les 2 salles + cuisine pro | 890 € | 890 € | 890 € | 890 € | 1 050 € | 1 050 € | 890 € |
+| [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes) + les 2 salles + cuisine pro | 890 € | 890 € | 890 € | 890 € | 1 050 € | 1 050 € | 890 € |
 
 ### En haute saison 🗓️
 
@@ -108,7 +108,7 @@ Prend les 4 Sources à l’abordage et loue toute l’ancienne ferme !
 
 |  | Lundi | Mardi | Mercr. | Jeudi | Vend. | Samedi | Dimanche |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-25-personnes) + les 2 salles + cuisine pro | 1 010 € | 1 010 € | 1 010 € | 1 010 € | 1 220 € | 1 220 € | 1 010 € |
+| [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes) + les 2 salles + cuisine pro | 1 010 € | 1 010 € | 1 010 € | 1 010 € | 1 220 € | 1 220 € | 1 010 € |
 
 - Hébergements accessibles du jour d’arrivée à 13h au dernier jour à 11h (18h le dimanche)
 - Salles et cuisine accessibles du jour d’arrivée à 8h au dernier jour à 17h
