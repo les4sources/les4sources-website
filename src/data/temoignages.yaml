@@ -12,6 +12,7 @@
   newsletter: { campaign: 3, month: "2026-02" }
   pages:
     - /projets/semisto
+    - /organiser-un-stage
 
 - id: anso-jo-halte-balade
   quote: "Merci pour ce lieu magique qui nous permet une douce halte sur notre balade !"
@@ -29,6 +30,7 @@
   pages:
     - /sejours/mises-au-vert
     - /sejours/salles
+    - /organiser-un-stage
 
 - id: madeleine-logement-groupe
   quote: "Très chouette logement pour un groupe, propre, avec de l'espace pour que chacun s'y sente bien, mais aussi de beaux espaces pour se réunir tous ensemble. N'hésitez pas, allez-y !"

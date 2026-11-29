@@ -68,6 +68,7 @@ const FOOTER: NavGroup[] = [
       { label: "Anniversaires", path: "/anniversaire" },
       { label: "En famille ou entre amis", path: "/sejours/en-famille-aux-4-sources" },
       { label: "Retraites scolaires", path: "/sejours/retraites-scolaires" },
+      { label: "Stages et formations", path: "/organiser-un-stage" },
       { label: "Mises au vert", path: "/sejours/mises-au-vert" },
       { label: "Team buildings", path: "/un-team-building-aux-4-sources" },
       { label: "Coworking", path: "/coworking" },

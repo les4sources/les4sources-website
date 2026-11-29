@@ -1,6 +1,6 @@
 ---
 title: "Le Grand-Duc"
-description: "Un logement pour groupe de caractère unique, jusqu’à 23 personnes, au cœur d'un écolieu où vivent 6 familles : 7 chambres avec salle de douche, sur 3 étages."
+description: "Un logement pour groupe de caractère unique, jusqu’à 23 personnes, au cœur d'un écolieu où vivent 5 foyers : 7 chambres avec salle de douche, sur 3 étages."
 legacyPath: "/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes"
 cover: "../../assets/migration/sejours__hebergements-yvoir__le-grand-duc-gite-25-personnes/01-photo-1543549789-add7e987e50a.jpg"
 coverPosition: "50% 18%"
