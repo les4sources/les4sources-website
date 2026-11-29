@@ -17,7 +17,7 @@ icon: "🏡"
 
 **2 hébergements** pour venir en famille, entre collègues ou entre ami·es jusqu’à 23 personnes. En semaine, des **chambres et lits** accessibles dès 35€ par personne (et même 15€ par enfant).
 
-🏕️ À la belle saison, un **espace pour camper** seul·e ou en groupe de 20 personnes et des espaces pour poser un hamac.
+🏕️ À la belle saison, un **espace pour camper** seul·e ou en groupe de 25 personnes et des espaces pour poser un hamac.
 
 <!-- column width="50%" -->
 

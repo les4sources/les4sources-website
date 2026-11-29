@@ -23,7 +23,7 @@ Tu es au bon endroit ! Nous proposons des retraites et séjours scolaires incroy
 
 🏕️ À la belle saison, **25 personnes de plus** peuvent dormir sous tente sur [notre espace pour camper](/sejours/bivouac).
 
-→ [Découvre le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-25-personnes)
+→ [Découvre le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes)
 
 <!-- column width="50%" -->
 

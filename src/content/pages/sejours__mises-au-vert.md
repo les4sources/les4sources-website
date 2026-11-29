@@ -110,7 +110,7 @@ Idéalement **3 à 4 mois à l'avance**, surtout pour le résidentiel de printem
 
 <!-- column width="50%" -->
 
-#### [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes)
+#### [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes)
 
 ![La Hulotte, gîte pour 15 personnes](../../assets/migration/shared/b1dc51d286e7-981dc533-fce0-417b-9f7c-ffd762e22873.png)
 
@@ -139,7 +139,7 @@ Nos formules démarrent **à partir de 95€ par personne et par jour** en rési
 
 Le tarif final dépend de la taille du groupe, de la saison, et des options choisies.
 
-> **Demande un devis personnalisé à Malau** — réponse sous 48h ouvrées.
+> **Demande un devis personnalisé à Malau** — réponse sous 4 jours ouvrés.
 >
 > Contacte Malau à [sejours@les4sources.be](mailto:sejours@les4sources.be) ou par téléphone au +32(0)490/46.77.10. Dans le rush ? Alors par téléphone ce sera plus rapide.
 

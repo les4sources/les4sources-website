@@ -30,13 +30,13 @@ gallery:
 
 ## La Hulotte 🦉
 
-- [Chambre « Mélisse »](/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/chambre-mlisse)
-- [La cuisine (2e étage)](/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/la-cuisine)
-- [Le séjour (2e étage)](/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/le-sjour)
+- [Chambre « Mélisse »](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/chambre-mlisse)
+- [La cuisine (2e étage)](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/la-cuisine)
+- [Le séjour (2e étage)](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/le-sjour)
 
 ## Biodiversité 🐸
 
-- [Les crapauds (mars)](/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/vue-depuis-la-terrasse)
+- [Les crapauds (mars)](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/vue-depuis-la-terrasse)
 - [Cynoglosse d’Allemagne (juillet)](/sejours/hebergements-yvoir/la-cheveche-gite-8-personnes/chambre-balsamine)
 - [Escargot de Bourgogne (juillet)](/sejours/hebergements-yvoir/la-cheveche-gite-8-personnes/chambre-romarin)
 - [Anax empereur (août)](/sejours/hebergements-yvoir/photos-des-hbergements/anax-empereur)

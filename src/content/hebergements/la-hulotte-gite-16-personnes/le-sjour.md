@@ -1,7 +1,7 @@
 ---
 title: "Le séjour (2e étage)"
 description: "Le séjour (2e étage) — Les 4 Sources, tiers-lieu à Yvoir"
-legacyPath: "/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/le-sjour"
+legacyPath: "/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/le-sjour"
 properties:
   Page: "Hulotte"
 capacity: 15

@@ -49,3 +49,5 @@ Pas de chichi, pas de superflu : juste ce qu'il faut pour que ton équipe repart
 Pizza ou camembert party au four à bois, ateliers cuisine, fabrication d’allume-feux, présentation de la gouvernance par cycle, grimpe dans les arbres, disc-golf, bain d’ânes… Chaque atelier s’organise sur demande, en saison ou est toujours disponible.
 
 <a class="button" href="/catalogue">Le catalogue des activités</a>
+
+> 💁 **Envie d’organiser un team building aux 4 Sources ?** Contacte Malau pour imaginer ensemble la journée de ton équipe, à [sejours@les4sources.be](mailto:sejours@les4sources.be) ou au +32 (0)490 46 77 10.

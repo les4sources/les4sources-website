@@ -1,7 +1,7 @@
 ---
 title: "Le Grand-Duc"
 description: "Un logement pour groupe de caractère unique, jusqu’à 23 personnes, au cœur d'un écolieu où vivent 6 familles : 7 chambres avec salle de douche, sur 3 étages."
-legacyPath: "/sejours/hebergements-yvoir/le-grand-duc-gite-25-personnes"
+legacyPath: "/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes"
 cover: "../../assets/migration/sejours__hebergements-yvoir__le-grand-duc-gite-25-personnes/01-photo-1543549789-add7e987e50a.jpg"
 coverPosition: "50% 18%"
 coverAlt: "Le Grand-Duc"
@@ -44,7 +44,7 @@ Ce logement pour 23 personnes se situe sur 3 étages et comprend :
 
 ![Le plan des hébergements](../../assets/migration/shared/ca43e8bd25f2-composition-hebergements-juillet-2024.jpg)
 
-→ [Chambre « Mélisse »](/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/chambre-mlisse) · [La cuisine (2e étage)](/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/la-cuisine) · [Le séjour (2e étage)](/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/le-sjour)
+→ [Chambre « Mélisse »](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/chambre-mlisse) · [La cuisine (2e étage)](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/la-cuisine) · [Le séjour (2e étage)](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/le-sjour)
 
 ## Bon à savoir 🧭
 
