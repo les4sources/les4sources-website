@@ -40,3 +40,5 @@ Voyage léger en louant hamac, tarp et matelas isolant.
 
 - 15 €/nuit
 <!-- /columns -->
+
+🎁 **Tu veux l’offrir ?** Une nuit à la belle étoile s’offre avec [un bon cadeau](/bons-cadeaux), dès 20 €, valable 2 ans.
