@@ -191,6 +191,8 @@ Les repas sont cuisinés aux 4 Sources, **végétariens et sans gluten de base**
 
 <!-- /columns -->
 
+Tu viens seul·e ou à 2-6 pour avancer sur un projet de fond ? Découvre la [retraite de travail](/sejours/retraite-de-travail) : chambre, bureau et repas, de 2 à 5 nuits.
+
 ![Travail en groupe dans la grande salle](../../assets/migration/sejours__mises-au-vert/05-img_4049.jpg)
 
 ## Questions fréquentes 💬
