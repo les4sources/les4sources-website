@@ -48,7 +48,7 @@ C'est avec une immense joie que nous te le proposons : viens célébrer ton mari
 
 ## Dormir sur place pour prolonger la fête 🌙
 
-Il est aussi possible de louer le gîte pour dormir sur place (8, 15 ou 23 personnes), et/ou un espace bivouac pour dormir sous tente, hamac ou en van aménagé.
+Il est aussi possible de louer le gîte pour dormir sur place (8, 15 ou 23 personnes), et/ou [un espace bivouac](/sejours/bivouac) pour dormir sous tente, hamac ou en van aménagé.
 
 → [Découvre nos hébergements](/sejours/hebergements-yvoir)
 
