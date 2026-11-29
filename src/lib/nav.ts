@@ -72,6 +72,7 @@ const FOOTER: NavGroup[] = [
       { label: "Mises au vert", path: "/sejours/mises-au-vert" },
       { label: "Team buildings", path: "/un-team-building-aux-4-sources" },
       { label: "Coworking", path: "/coworking" },
+      { label: "Retraites de travail", path: "/sejours/retraite-de-travail" },
     ],
   },
   {

@@ -133,6 +133,8 @@ Pizza party au four à bois, ateliers cuisine, fabrication d’allume-feux ou de
 
 Tu souhaites trouver un lieu au calme, avec une nature environnante exceptionnelle pour mieux te concentrer pendant certaines périodes de ta mise au vert ? Profite de [notre coworking](/coworking) avec 3 bureaux. Chaises confortables, wifi, imprimante et écrans 24” HDMI.
 
+Tu viens seul·e ou à 2-6 pour avancer sur un projet de fond ? Découvre la [retraite de travail](/sejours/retraite-de-travail) : chambre, bureau et repas, de 2 à 5 nuits.
+
 ![Le coworking dans la Clairière](../../assets/migration/sejours__mises-au-vert/22-img-20240314-wa0036.jpg)
 
 ### Tarifs

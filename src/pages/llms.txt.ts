@@ -24,7 +24,7 @@ export const GET: APIRoute = async ({ site: siteUrl }) => {
   const lines: string[] = [
     `# ${site.name}`,
     "",
-    `> ${site.tagline}. Tiers-lieu de 15 hectares au Domaine d'Ahinvaux, à Yvoir (Belgique) : hébergements, salles, bar, coworking, activités et événements.`,
+    `> ${site.tagline}. Tiers-lieu de 15 hectares au Domaine d'Ahinvaux, à Yvoir (Belgique) : hébergements, salles, bar, coworking, retraites de travail, activités et événements.`,
     "",
     `Téléphone : ${site.phone}`,
     "",
