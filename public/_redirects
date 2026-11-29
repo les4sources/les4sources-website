@@ -68,3 +68,7 @@
 /sejours/hebergements-yvoir/la-hulotte-gite-16-personnes                  /sejours/hebergements-yvoir/la-hulotte-gite-15-personnes                  301
 /sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/*                /sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/:splat           301
 /sejours/hebergements-yvoir/le-grand-duc-gite-25-personnes                /sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes                301
+
+# Bons cadeaux (2026-11-29) : les variantes du nom, pour les fautes de frappe et les liens imprimés.
+/bon-cadeau                                                               /bons-cadeaux                           301
+/bons-cadeau                                                              /bons-cadeaux                           301

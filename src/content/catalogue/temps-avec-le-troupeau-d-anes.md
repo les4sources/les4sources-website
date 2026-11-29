@@ -36,7 +36,7 @@ Que tu viennes entre amis pour partager une expérience différente, en famille 
 
 ![Des enfants et des adultes avec des ânes dans un verger](../../assets/migration/catalogue__temps-avec-le-troupeau-d-anes/03-615434955_1190770656565702_1123849766216710963_n.jpg)
 
-> 💁 Pour plus d’informations et pour réserver, envoie-nous un e-mail à [contact@les4sources.be](mailto:contact@les4sources.be). **Envie de loger sur place avant ou après l’activité ?** Découvre [nos hébergements](/sejours/hebergements-yvoir)
+> 💁 Pour plus d’informations et pour réserver, envoie-nous un e-mail à [contact@les4sources.be](mailto:contact@les4sources.be). **Envie de loger sur place avant ou après l’activité ?** Découvre [nos hébergements](/sejours/hebergements-yvoir). **Tu veux l’offrir ?** Cette rencontre s’offre avec [un bon cadeau](/bons-cadeaux)
 
 ## D’autres activités à découvrir
 

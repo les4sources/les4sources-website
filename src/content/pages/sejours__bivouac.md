@@ -100,6 +100,8 @@ Pas de petit-déjeuner livré : prévois ton café, ou viens le prendre au bar.
 
 → [Tous nos tarifs](/sejours/tarifs)
 
+🎁 **Tu veux l’offrir ?** Une nuit à la belle étoile s’offre avec [un bon cadeau](/bons-cadeaux), dès 20 €, valable 2 ans.
+
 ## Un lieu habité, un lieu protégé 🌿
 
 Les 4 Sources, c'est d'abord la maison de cinq foyers et un site Natura 2000. Quelques règles simples pour que tout le monde dorme bien :
