@@ -1,6 +1,6 @@
 ---
 /**
- * PourQui — les cinq publics des 4 Sources, chacun vers sa page (maquette du
+ * PourQui — les six publics des 4 Sources, chacun vers sa page (maquette du
  * 2026-10-22). Les photos sont les couvertures des pages visées ; les lignes
  * reprennent le texte de ces pages.
  */
@@ -12,6 +12,7 @@ import amis from "@assets/migration/evenements__pizza-party-juin-2026/03-5086137
 import ecoles from "@assets/migration/sejours__retraites-scolaires/01-20221025_131013_53D43C7E.jpg";
 import equipes from "@assets/migration/sejours__mises-au-vert/01-img_4040.jpg";
 import mariage from "@assets/migration/mariage-champetre/01-photo-4995726.jpg";
+import stages from "@assets/images/stages/img_8158.jpg";
 
 const publics = [
   {
@@ -43,6 +44,13 @@ const publics = [
     alt: "Une mise au vert aux 4 Sources",
   },
   {
+    label: "Stages et formations",
+    line: "Ton stage ou ta retraite, de 8 à 48 participant·es",
+    href: "/organiser-un-stage",
+    image: stages,
+    alt: "La petite salle des 4 Sources, chaises en cercle autour d’un tapis",
+  },
+  {
     label: "Futurs mariés",
     line: "Un mariage champêtre au cœur de la clairière",
     href: "/mariage-champetre",
@@ -53,10 +61,10 @@ const publics = [
 ---
 
 <Section id="pour-qui" overline="Pour qui ?" title="Ce que les 4 Sources t’offrent" highlight="t’offrent" align="center">
-  <div class="l4s-snap-row sm:grid sm:grid-cols-3 sm:gap-5 lg:grid-cols-5">
+  <div class="l4s-snap-row sm:grid sm:grid-cols-3 sm:gap-5 lg:grid-cols-6">
     {
       publics.map((p) => (
-        <Card hoverable href={p.href} image={p.image} imageAlt={p.alt} imageAspect="4/5" imageSizes="(min-width: 1024px) 230px, (min-width: 640px) 33vw, 80vw">
+        <Card hoverable href={p.href} image={p.image} imageAlt={p.alt} imageAspect="4/5" imageSizes="(min-width: 1024px) 200px, (min-width: 640px) 33vw, 80vw">
           <h3 class="mb-1.5 font-display text-h4 font-bold">{p.label}</h3>
           <p class="font-body text-small text-ink-2">{p.line}</p>
         </Card>

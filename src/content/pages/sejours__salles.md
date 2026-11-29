@@ -10,7 +10,7 @@ coverAlt: "La grande salle des 4 Sources"
 Nos espaces se combinent au choix avec notre cuisine professionnelle et, bien évidemment, avec notre terrasse et le bar extérieur au cadre exceptionnel.
 
 - [La Grande Salle](#la-grande-salle-), de 30 à 80 personnes
-- [La Petite Salle](#la-petite-salle-), de 10 à 30 personnes
+- [La Petite Salle](#la-petite-salle-), de 10 à 20 personnes
 - [La cuisine professionnelle](#la-cuisine-professionnelle-)
 
 ## La Grande Salle 🎉
@@ -78,13 +78,13 @@ Une sympathique **petite salle** pour les petits groupes, idéale pour les forma
 
 - 45 mètres carrés, plancher en bois
 - Pièce fermée avec chauffage
-- De 10 à 30 personnes
+- De 10 à 20 personnes
 
 | Configuration | Capacité |
 | --- | --- |
 | Pour du yoga | 9 participants + instructeur·rice |
 | Pour un cours | 20 participants + formateur·rice |
-| Pour un cercle | 30 participants |
+| Pour un cercle | 20 participants |
 | Pour une longue table | 18 personnes |
 <!-- /columns -->
 
@@ -101,7 +101,6 @@ Une sympathique **petite salle** pour les petits groupes, idéale pour les forma
 
 - Écran de projection et vidéoprojecteur
 - WiFi
-- En option, sur demande : buffet de produits locaux
 <!-- /columns -->
 
 <!-- columns -->
@@ -131,6 +130,8 @@ La **cuisine** est idéalement située au rez-de-chaussée du bâtiment, avec un
 - Lave-vaisselle professionnel à cycle court
 - Monte-plats pour l’envoi des plats vers la grande salle
 <!-- /columns -->
+
+> Tu organises un stage, une formation ou une retraite ? → [Organise ton stage aux 4 Sources](/organiser-un-stage)
 
 ## Tarifs 💶
 

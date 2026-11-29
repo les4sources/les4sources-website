@@ -119,3 +119,4 @@ Prend les 4 Sources à l’abordage et loue toute l’ancienne ferme !
 
 - [Chaque page d’activité](/activites) comprend le **tarif de l’activité** en question
 - Tu recevras les tarifs de **la boulangerie** lors de la confirmation de ton séjour
+- Tu organises un stage ? Des exemples de prix par participant·e sur [Organise ton stage aux 4 Sources](/organiser-un-stage)

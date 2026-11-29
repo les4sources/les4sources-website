@@ -15,7 +15,8 @@ import { pathOf, visible } from "@lib/content";
 import { isReservedPath } from "@lib/routes";
 import { sectionOf } from "@lib/nav";
 import { PUBLICS_OF_PAGE } from "@lib/publics";
-import { breadcrumbs } from "@lib/seo";
+import { breadcrumbs, faqPage } from "@lib/seo";
+import { faqFromMarkdown } from "@lib/faq";
 import { site } from "@lib/site";
 
 /**
@@ -120,10 +121,12 @@ const agendaDate = pathOf(entry).startsWith("/agenda/") ? d.properties["Date (fr
 const agendaPast = agendaDate ? isPastEvent({ start: d.properties.Date }) : false;
 const eyebrow = agendaDate ? (agendaPast ? `${agendaDate} · a eu lieu` : agendaDate) : undefined;
 
-const jsonld =
-  crumbs.length > 2
-    ? [breadcrumbs(crumbs.map((c) => ({ name: c.label, url: `${siteUrl}${c.href}` })))]
-    : [];
+// Une section « Questions fréquentes » dans le corps devient un FAQPage.
+const faq = faqFromMarkdown(entry.body);
+const jsonld = [
+  ...(crumbs.length > 2 ? [breadcrumbs(crumbs.map((c) => ({ name: c.label, url: `${siteUrl}${c.href}` })))] : []),
+  ...(faq.length > 0 ? [faqPage(faq)] : []),
+];
 ---
 
 <BaseLayout
