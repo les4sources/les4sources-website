@@ -15,7 +15,7 @@ import { pathOf, visible } from "@lib/content";
 import { isReservedPath } from "@lib/routes";
 import { sectionOf } from "@lib/nav";
 import { PUBLICS_OF_PAGE } from "@lib/publics";
-import { breadcrumbs, faqPage } from "@lib/seo";
+import { breadcrumbs, campground, faqPage } from "@lib/seo";
 import { faqFromMarkdown } from "@lib/faq";
 import { site } from "@lib/site";
 
@@ -126,7 +126,27 @@ const faq = faqFromMarkdown(entry.body);
 const jsonld = [
   ...(crumbs.length > 2 ? [breadcrumbs(crumbs.map((c) => ({ name: c.label, url: `${siteUrl}${c.href}` })))] : []),
   ...(faq.length > 0 ? [faqPage(faq)] : []),
+  ...(pathOf(entry) === "/sejours/bivouac" ? [bivouacSchema()] : []),
 ];
+
+/** Le bivouac est aussi un Campground : tarifs et équipements confirmés par Michael (2026-11-29). */
+function bivouacSchema() {
+  return campground({
+    name: "Bivouac, vans et camping-cars des 4 Sources",
+    description: d.description,
+    url: `${siteUrl}/sejours/bivouac`,
+    image: d.cover ? `${siteUrl}${d.cover.src}` : undefined,
+    amenities: ["Douche", "WC", "Électricité pour les vans", "Brasero"],
+    offers: [
+      { name: "Tente ou hamac", price: 7.5, unitText: "la nuit, par personne" },
+      { name: "Location de hamac, tarp et matelas isolant", price: 10, unitText: "la location" },
+      { name: "Van ou camping-car avec raccord électrique", price: 15, unitText: "la nuit, par véhicule" },
+    ],
+    petsAllowed: true,
+    checkinTime: "14:00",
+    checkoutTime: "12:00",
+  });
+}
 ---
 
 <BaseLayout

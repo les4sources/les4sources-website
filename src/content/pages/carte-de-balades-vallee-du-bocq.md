@@ -18,3 +18,5 @@ embeds:
 **À télécharger ici, et disponible sur place pour les gîteurs :**
 
 <a class="file-download" href="/files/Carnet_de_balades_des_4_Sources_compressed.pdf" download>Carnet de balades des 4 Sources (PDF, 19 Mo)</a>
+
+⛺ **Envie de dormir sur place avant ou après ta balade ?** Plante ta tente, accroche ton hamac ou gare ton van : [bivouac, vans et camping-cars](/sejours/bivouac).
