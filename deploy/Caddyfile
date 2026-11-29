@@ -11,7 +11,7 @@ redir @apex https://www.les4sources.be{uri} permanent
 @trailing path_regexp trailing ^(.+)/$
 redir @trailing {re.trailing.1} permanent
 
-# Anciennes URLs (31 règles, public/_redirects).
+# Anciennes URLs (33 règles, public/_redirects).
 redir /catalogue/atelier-fabrication-de-pizza /catalogue permanent
 redir /catalogue/modle-pour-un-nouvel-atelier /catalogue permanent
 redir /catalogue/participation-la-production-du-pain /catalogue permanent
@@ -44,6 +44,8 @@ redir /sejours/hebergements-yvoir/la-hulotte-gite-16-personnes /sejours/hebergem
 @w1 path_regexp w1 ^/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes/(.*)$
 redir @w1 /sejours/hebergements-yvoir/la-hulotte-gite-15-personnes/{re.w1.1} permanent
 redir /sejours/hebergements-yvoir/le-grand-duc-gite-25-personnes /sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes permanent
+redir /bon-cadeau /bons-cadeaux permanent
+redir /bons-cadeau /bons-cadeaux permanent
 
 # Le fichier de règles n'a rien à faire en ligne.
 @rules path /_redirects
