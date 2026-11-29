@@ -57,6 +57,7 @@ const FOOTER: NavGroup[] = [
       { label: "Salles et cuisine", path: "/sejours/salles" },
       { label: "Tentes et hamacs", path: "/sejours/bivouac" },
       { label: "Tarifs", path: "/sejours/tarifs" },
+      { label: "Bons cadeaux", path: "/bons-cadeaux" },
       { label: "Disponibilités", path: "/sejours/disponibilites" },
       { label: "Espace client", path: site.portalUrl, external: true },
     ],
@@ -64,6 +65,7 @@ const FOOTER: NavGroup[] = [
   {
     title: "Pour qui ?",
     links: [
+      { label: "Offrir un bon cadeau", path: "/bons-cadeaux" },
       { label: "Mariages champêtres", path: "/mariage-champetre" },
       { label: "Anniversaires", path: "/anniversaire" },
       { label: "En famille ou entre amis", path: "/sejours/en-famille-aux-4-sources" },

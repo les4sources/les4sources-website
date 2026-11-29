@@ -52,3 +52,5 @@ Les activités suivantes s’organisent en fonction de la saison, de la demande 
 - [🍄 Initiation ou perfectionnement à l’identification de champignons](/catalogue/initiation-champignons-yvoir)
 
 <a class="button" href="/catalogue">Tout le catalogue, avec les tarifs</a>
+
+🎁 **Tu veux l’offrir ?** Les activités du catalogue s’offrent avec [un bon cadeau](/bons-cadeaux), dès 20 €, valable 2 ans (hors ateliers culinaires).

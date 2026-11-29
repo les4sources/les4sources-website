@@ -1,0 +1,36 @@
+---
+/**
+ * Bandeau saisonnier, au-dessus de l'en-tête de toutes les pages.
+ *
+ * Noël 2026 (Michael, 2026-11-29) : les bons cadeaux, jusqu'au 31 décembre
+ * inclus. Le build ne l'émet plus après la date de fin, et `data-until` le
+ * retire côté navigateur d'une page construite avant (garde-fou de
+ * BaseLayout). Il ne s'affiche pas sur la page qu'il annonce.
+ */
+interface Props {
+  pathname: string;
+}
+
+const SEASON = {
+  until: "2027-01-01T00:00:00+01:00",
+  href: "/bons-cadeaux",
+  text: "Noël approche : offre une expérience nature aux 4 Sources",
+  cta: "Découvrir les bons cadeaux",
+};
+
+const { pathname } = Astro.props;
+const active = Date.now() < Date.parse(SEASON.until) && pathname !== SEASON.href;
+---
+
+{
+  active && (
+    <div data-until={SEASON.until} class="bg-teal text-cream">
+      <p class="mx-auto flex max-w-site flex-wrap items-center justify-center gap-x-3 gap-y-1 px-4 py-2 text-center font-ui text-small">
+        <span>{SEASON.text} 🎁</span>
+        <a href={SEASON.href} class="font-bold text-cream underline decoration-highlight decoration-2 underline-offset-4 hover:text-highlight">
+          {SEASON.cta}
+        </a>
+      </p>
+    </div>
+  )
+}

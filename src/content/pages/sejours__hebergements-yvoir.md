@@ -69,3 +69,5 @@ C’est aussi l’occasion d’inviter ses amis et sa famille à participer à [
 
 ![Un mariage aux 4 Sources](../../assets/migration/sejours__hebergements-yvoir/08-20250726_134302_9770D844.jpg)
 *Un mariage aux 4 Sources*
+
+🎁 **Tu veux l’offrir ?** Une nuit ou un séjour dans nos gîtes s’offre avec [un bon cadeau](/bons-cadeaux), dès 20 €, valable 2 ans.
