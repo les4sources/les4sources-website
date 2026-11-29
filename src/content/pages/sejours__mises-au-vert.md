@@ -73,11 +73,11 @@ Prix en semaine, par personne, TVAC : hébergement, repas, salle, pauses, draps 
 
 - 1 nuit en gîte, draps compris
 - Petite salle 2 jours + soirée
-- Midi, souper, petit-déjeuner, midi
+- Midi, souper, midi
 - 4 pauses
 - Balade avec un âne (2 h)
 
-**Dès 169 € par personne**
+**Dès 159 € par personne**
 
 <a class="button" href="https://tally.so/r/5XxogN?forfait=2%20jours">Demander un devis pour ce forfait</a>
 
@@ -89,11 +89,11 @@ Prix en semaine, par personne, TVAC : hébergement, repas, salle, pauses, draps 
 
 - 2 nuits en gîte, draps compris
 - Petite salle 3 jours + 2 soirées
-- 5 repas et 2 petits-déjeuners
+- 5 repas (3 midis, 2 soupers)
 - 6 pauses
 - Balade avec un âne + un 2e atelier ou un temps libre
 
-**Dès 289 € par personne**
+**Dès 269 € par personne**
 
 <a class="button" href="https://tally.so/r/5XxogN?forfait=3%20jours">Demander un devis pour ce forfait</a>
 
@@ -101,22 +101,22 @@ Prix en semaine, par personne, TVAC : hébergement, repas, salle, pauses, draps 
 
 ## Comparer les forfaits 📋
 
-Dès 85 € par personne et par jour, tout compris.
+Dès 80 € par personne et par jour, tout compris.
 
 |  | 1 jour | 2 jours (1 nuit) | 3 jours (2 nuits) |
 | --- | --- | --- | --- |
 | Horaires | 9 h → 17 h | J1 9 h 30 → J2 17 h | J1 9 h 30 → J3 16 h |
 | Nuits en gîte | — | 1 | 2 |
 | Salle de travail | 1 jour | 2 jours + soirée | 3 jours + 2 soirées |
-| Repas | 1 midi | 2 midis, 1 souper, 1 petit-déjeuner | 3 midis, 2 soupers, 2 petits-déjeuners |
+| Repas | 1 midi | 2 midis, 1 souper | 3 midis, 2 soupers |
 | Pauses | 2 | 4 | 6 |
 | Draps | — | Compris | Compris |
 | Activité | Balade avec un âne | Balade avec un âne | Balade avec un âne + 2e atelier ou temps libre |
-| **6 à 10 personnes** | **75 €** | **205 €** | **345 €** |
-| **11 à 15 personnes** | **55 €** | **175 €** | **295 €** |
-| **16 à 23 personnes** | **52 €** | **169 €** | **289 €** |
+| **6 à 10 personnes** | **75 €** | **195 €** | **325 €** |
+| **11 à 15 personnes** | **55 €** | **165 €** | **275 €** |
+| **16 à 23 personnes** | **52 €** | **159 €** | **269 €** |
 
-*Prix par personne, en semaine, TVAC (TVA à 0 %). Le week-end et pour plus de 23 personnes, on te fait un devis sur mesure.*
+*Prix par personne, en semaine, TVAC (TVA à 0 %). Le petit-déjeuner n’est pas compris : chaque gîte a sa cuisine équipée. Le week-end et pour plus de 23 personnes, on te fait un devis sur mesure.*
 
 ## À quoi ressemble ta mise au vert ? 🗓️
 
@@ -130,13 +130,13 @@ C'est un exemple : tu gardes la main sur ton programme, on s'adapte.
 ### Le 24 h au vert
 
 - **Jour 1** : 9 h 30 accueil café et travail · 12 h 30 midi · 14 h balade avec un âne · 16 h 30 pause, installation au gîte, travail · 19 h souper · soirée en salle jusqu'à 23 h
-- **Jour 2** : 8 h petit-déjeuner · 9 h travail · 10 h 45 pause · 11 h gîte libéré · 12 h 30 midi · 14 h travail de clôture · 15 h 30 pause · 17 h départ
+- **Jour 2** : 9 h travail · 10 h 45 pause · 11 h gîte libéré · 12 h 30 midi · 14 h travail de clôture · 15 h 30 pause · 17 h départ
 
 ### La longue mise au vert
 
 - **Jour 1** : comme le jour 1 du 24 h au vert
-- **Jour 2** : 8 h petit-déjeuner · 9 h travail · 12 h 30 midi · 14 h deuxième atelier ou temps libre sur les sentiers · 16 h 30 travail · 19 h souper
-- **Jour 3** : 8 h petit-déjeuner · 9 h travail et décisions · 11 h gîte libéré · 12 h 30 midi · 14 h clôture · 16 h départ
+- **Jour 2** : 9 h travail · 12 h 30 midi · 14 h deuxième atelier ou temps libre sur les sentiers · 16 h 30 travail · 19 h souper
+- **Jour 3** : 9 h travail et décisions · 11 h gîte libéré · 12 h 30 midi · 14 h clôture · 16 h départ
 
 ![Pause sur la terrasse](../../assets/migration/sejours__mises-au-vert/04-img_6987.jpg)
 

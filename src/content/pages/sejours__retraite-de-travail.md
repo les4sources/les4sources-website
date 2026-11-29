@@ -13,7 +13,7 @@ embeds:
 
 Deux à cinq nuits pour avancer sur ce qui compte : ta thèse, ton livre, ton plan stratégique, ta prochaine formation. Une chambre, un bureau, les repas, et la forêt autour.
 
-**Seul·e ou à 2-6 · de 2 à 5 nuits, en semaine · dès 180 € par personne, petit-déjeuner, bureau et repas compris**
+**Seul·e ou à 2-6 · de 2 à 5 nuits, en semaine · dès 160 € par personne, bureau et repas compris**
 
 <a class="button" href="#demande-tes-dates-">Demander mes dates</a> <a class="button" href="/coworking">Juste une journée au calme ?</a>
 
@@ -36,7 +36,6 @@ Pour une personne ou un petit groupe de 2 à 6 qui veut se couper du monde quelq
 <!-- column width="50%" -->
 
 - **Ta chambre**, en semaine, avec les espaces de vie partagés (séjour et cuisine).
-- **Le petit-déjeuner**, chaque matin.
 - **Un bureau au coworking** chaque jour de ta retraite : écran 24", câble Ethernet, WiFi, imprimante.
 - **Le repas de midi**, ou midi et soir en pension complète, préparés sur place avec des produits locaux et bio.
 - **Thé et café** au bar.
@@ -47,7 +46,7 @@ Pour une personne ou un petit groupe de 2 à 6 qui veut se couper du monde quelq
 
 | Heure | Ta journée |
 | --- | --- |
-| 7h30 | Tu ouvres les volets sur la clairière. Le petit-déjeuner t'attend, tu le prends à ton rythme. |
+| 7h30 | Tu ouvres les volets sur la clairière, et tu prends ton petit-déjeuner à ton rythme dans la cuisine partagée. |
 | 8h30 | Ton bureau t'attend : écran, café, silence. Trois heures pour la tâche la plus dure de la journée. |
 | 11h30 | Dix minutes sur la terrasse plein sud, sans téléphone. |
 | 12h30 | Un repas préparé sur place, sans avoir à y penser. |
@@ -72,14 +71,14 @@ Pour une personne ou un petit groupe de 2 à 6 qui veut se couper du monde quelq
 
 ## Tes prix 💶
 
-Par personne (+ de 12 ans). **Concentration** : chambre, bureau, petit-déjeuner et repas de midi. **Pension complète** : la même chose, plus le souper. Une retraite de 3 nuits compte 4 journées au bureau : tu arrives le matin, tu repars le soir.
+Par personne (+ de 12 ans). **Concentration** : chambre, bureau et repas de midi. **Pension complète** : la même chose, plus le souper. Une retraite de 3 nuits compte 4 journées au bureau : tu arrives le matin, tu repars le soir.
 
 | Durée | Concentration | Pension complète |
 | --- | --- | --- |
-| 2 nuits, 3 jours | 180 € | 210 € |
-| 3 nuits, 4 jours | 255 € | 300 € |
-| 4 nuits, 5 jours | 335 € | 395 € |
-| 5 nuits, 6 jours | 410 € | 485 € |
+| 2 nuits, 3 jours | 160 € | 190 € |
+| 3 nuits, 4 jours | 225 € | 270 € |
+| 4 nuits, 5 jours | 295 € | 355 € |
+| 5 nuits, 6 jours | 360 € | 435 € |
 
 Le prix final dépend de tes dates et de tes besoins : Malau te le confirme. Le coworking compte 3 bureaux ; au-delà de 3 personnes, ou si ton groupe veut travailler ensemble, on ajoute [une salle](/sejours/salles) à ton devis.
 
@@ -87,7 +86,7 @@ Le prix final dépend de tes dates et de tes besoins : Malau te le confirme. Le 
 
 #### Combien coûte une retraite de travail aux 4 Sources ?
 
-De 180 € par personne pour 2 nuits (petit-déjeuner, bureau et repas de midi compris) à 485 € pour 5 nuits en pension complète.
+De 160 € par personne pour 2 nuits (bureau et repas de midi compris) à 435 € pour 5 nuits en pension complète.
 
 #### Quand peut-on venir ?
 
@@ -95,7 +94,7 @@ En semaine : les chambres sont réservées aux groupes le week-end.
 
 #### Quels repas sont prévus ?
 
-Le petit-déjeuner chaque matin, le repas de midi chaque jour, et le souper en pension complète. Les repas sont préparés sur place, avec des options végétariennes et sans gluten. Dis-nous tes allergies dans le formulaire.
+Le repas de midi chaque jour, et le souper en pension complète. Le petit-déjeuner n’est pas compris : tu le prépares dans la cuisine partagée. Les repas sont préparés sur place, avec des options végétariennes et sans gluten. Dis-nous tes allergies dans le formulaire.
 
 #### Puis-je venir seul·e ou en groupe ?
 

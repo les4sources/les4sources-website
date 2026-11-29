@@ -110,14 +110,14 @@ Ton groupe cuisine lui-même dans la cuisine professionnelle : matériel horeca,
 
 #### Cuisinés sur place
 
-Des repas préparés avec des produits locaux et bio : **15 € le repas, 10 € le petit-déjeuner**, à commander 10 jours avant ton arrivée, jusqu'à 25 convives. Au-delà, ton groupe cuisine en autonomie ou passe par un traiteur. Les options végétariennes et sans gluten font partie de notre standard.
+Des repas préparés avec des produits locaux et bio : **15 € le repas** (midi ou soir), à commander 10 jours avant ton arrivée, jusqu'à 25 convives. Au-delà, ton groupe cuisine en autonomie ou passe par un traiteur. Les options végétariennes et sans gluten font partie de notre standard.
 
 #### En plus
 
 Le pain de [Tranches de Vie](/projets/tranches-de-vie) et des pauses café-thé pour tes sessions.
 <!-- /columns -->
 
-Pour un week-end en pension complète, compte 80 € de repas par participant·e ; 95 € pour un stage de 3 jours, 175 € pour une semaine.
+Pour un week-end, compte 60 € de repas (midis et soupers) par participant·e ; 75 € pour un stage de 3 jours, 135 € pour une semaine. Le petit-déjeuner n’est pas proposé : ton groupe le prépare dans la cuisine.
 
 ## À offrir à tes participant·es 🫏
 
