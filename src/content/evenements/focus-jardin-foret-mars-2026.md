@@ -52,7 +52,7 @@ Une expérience unique pour faire avancer ton projet dans un cadre inspirant, ac
 
 ***Une semaine où tout est pensé pour ton confort et ton inspiration.***
 
-**Tu ne devras pas te préoccuper des repas** : pour plus de facilité, ceux-ci sont inclus dans le prix de la formation. Nous te proposons des plats sains et variés, et pour les petits déjeuners, il y a de délicieux pains au levain cuits au four à bois des 4 Sources et des œufs frais des poules. 🐔
+**Tu ne devras pas te préoccuper des repas** : pour plus de facilité, ceux-ci sont inclus dans le prix de la formation. Nous te proposons des plats sains et variés.
 
 👌 Des intolérances à nous signaler ? Un formulaire envoyé aux participants permettra de t’assurer des repas adaptés.
 
