@@ -1,6 +1,6 @@
 ---
 title: "Retraite de travail et d'écriture à Yvoir"
-description: "De 2 à 5 nuits pour écrire, finir ta thèse ou poser un plan : chambre, bureau et repas dans une clairière à Yvoir, entre Namur et Dinant."
+description: "De 2 à 5 nuits pour écrire, finir ta thèse ou poser un plan : chambre et bureau au coworking dans une clairière à Yvoir, entre Namur et Dinant."
 legacyPath: "/sejours/retraite-de-travail"
 cover: "../../assets/migration/sejours__mises-au-vert/23-dclic_8.jpg"
 coverAlt: "Des personnes marchent sur le chemin qui mène aux 4 Sources, dans la vallée"
@@ -11,9 +11,9 @@ embeds:
     title: "Ma retraite de travail aux 4 Sources"
 ---
 
-Deux à cinq nuits pour avancer sur ce qui compte : ta thèse, ton livre, ton plan stratégique, ta prochaine formation. Une chambre, un bureau, les repas, et la forêt autour.
+Deux à cinq nuits pour avancer sur ce qui compte : ta thèse, ton livre, ton plan stratégique, ta prochaine formation. Une chambre, un bureau, et la forêt autour.
 
-**Seul·e ou à 2-6 · de 2 à 5 nuits, en semaine · dès 157 € par personne, bureau et repas compris**
+**Seul·e ou à 2-6 · de 2 à 5 nuits, en semaine · dès 112 € par personne, bureau compris**
 
 <a class="button" href="#demande-tes-dates-">Demander mes dates</a> <a class="button" href="/coworking">Juste une journée au calme ?</a>
 
@@ -37,7 +37,6 @@ Pour une personne ou un petit groupe de 2 à 6 qui veut se couper du monde quelq
 
 - **Ta chambre**, en semaine, avec les espaces de vie partagés (séjour et cuisine).
 - **Un bureau au coworking** chaque jour de ta retraite : écran 24", câble Ethernet, WiFi, imprimante.
-- **Le repas de midi**, ou midi et soir en pension complète, préparés sur place avec des produits locaux et bio.
 - **Thé et café** au bar.
 - **Une respiration par jour** : les sentiers au départ du lieu, les ânes, la terrasse plein sud.
 <!-- /columns -->
@@ -49,11 +48,11 @@ Pour une personne ou un petit groupe de 2 à 6 qui veut se couper du monde quelq
 | 7h30 | Tu ouvres les volets sur la clairière, et tu prends ton petit-déjeuner à ton rythme dans la cuisine partagée. |
 | 8h30 | Ton bureau t'attend : écran, café, silence. Trois heures pour la tâche la plus dure de la journée. |
 | 11h30 | Dix minutes sur la terrasse plein sud, sans téléphone. |
-| 12h30 | Un repas préparé sur place, sans avoir à y penser. |
+| 12h30 | La pause de midi, dans la cuisine partagée. |
 | 13h30 | La respiration du jour : une boucle sur les sentiers, ou un temps avec les ânes de la micro-ferme. Tu reviens la tête vide. |
 | 14h30 | Relecture, rédaction, mise en forme : le travail qui avance mieux après une marche. |
 | 18h | Tu fermes l'ordinateur. Un verre au bar champêtre, si le cœur t'en dit. |
-| 19h | Souper (en pension complète) ou cuisine partagée, puis une nuit au calme. |
+| 19h | Souper dans la cuisine partagée, puis une nuit au calme. |
 
 <!-- columns -->
 <!-- column width="50%" -->
@@ -71,14 +70,14 @@ Pour une personne ou un petit groupe de 2 à 6 qui veut se couper du monde quelq
 
 ## Tes prix 💶
 
-Par personne (+ de 12 ans). **Concentration** : chambre, bureau et repas de midi. **Pension complète** : la même chose, plus le souper. Une retraite de 3 nuits compte 4 journées au bureau : tu arrives le matin, tu repars le soir.
+Par personne (+ de 12 ans) : chambre et bureau au coworking. Les repas ne sont pas compris : tu les prépares dans la cuisine partagée. Une retraite de 3 nuits compte 4 journées au bureau : tu arrives le matin, tu repars le soir.
 
-| Durée | Concentration | Pension complète |
-| --- | --- | --- |
-| 2 nuits, 3 jours | 157 € | 187 € |
-| 3 nuits, 4 jours | 220 € | 265 € |
-| 4 nuits, 5 jours | 289 € | 349 € |
-| 5 nuits, 6 jours | 352 € | 427 € |
+| Durée | Prix |
+| --- | --- |
+| 2 nuits, 3 jours | 112 € |
+| 3 nuits, 4 jours | 160 € |
+| 4 nuits, 5 jours | 214 € |
+| 5 nuits, 6 jours | 262 € |
 
 Le prix final dépend de tes dates et de tes besoins : Malau te le confirme. Le coworking compte 3 bureaux ; au-delà de 3 personnes, ou si ton groupe veut travailler ensemble, on ajoute [une salle](/sejours/salles) à ton devis.
 
@@ -86,15 +85,15 @@ Le prix final dépend de tes dates et de tes besoins : Malau te le confirme. Le 
 
 #### Combien coûte une retraite de travail aux 4 Sources ?
 
-De 157 € par personne pour 2 nuits (bureau et repas de midi compris) à 427 € pour 5 nuits en pension complète.
+De 112 € par personne pour 2 nuits à 262 € pour 5 nuits, chambre et bureau compris.
 
 #### Quand peut-on venir ?
 
 En semaine : les chambres sont réservées aux groupes le week-end.
 
-#### Quels repas sont prévus ?
+#### Les repas sont-ils compris ?
 
-Le repas de midi chaque jour, et le souper en pension complète. Le petit-déjeuner n’est pas compris : tu le prépares dans la cuisine partagée. Les repas sont préparés sur place, avec des options végétariennes et sans gluten. Dis-nous tes allergies dans le formulaire.
+Non : tu prépares tes repas dans la cuisine partagée.
 
 #### Puis-je venir seul·e ou en groupe ?
 

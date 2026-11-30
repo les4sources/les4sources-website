@@ -2,13 +2,13 @@
 title: "Manon Lefebvre"
 description: "Manon zorgt voor onze administratie, maar niet alleen dat! Ze is ook ambachtsvrouw en maakt oorbellen van gerecupereerd hout en decoratie…"
 legacyPath: "/nl/collectief/manon-lefebvre"
-source: "d86a2b57d1cb"
+source: "96e85746083a"
 ---
 
 <!-- columns -->
 <!-- column width="50%" -->
 
-Manon zorgt voor onze administratie, maar niet alleen dat! Ze is ook ambachtsvrouw: ze maakt oorbellen van gerecupereerd hout en decoratieve voorwerpen. Een paar van haar pareltjes vind je op het ambachtsrek in onze kruidenierszaak!
+Manon zorgt voor onze administratie, maar niet alleen dat! Ze is ook ambachtsvrouw: ze maakt oorbellen van gerecupereerd hout en decoratieve voorwerpen.
 
 [www.bouclela.be](http://www.bouclela.be)
 

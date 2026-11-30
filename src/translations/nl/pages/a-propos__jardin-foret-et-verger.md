@@ -2,7 +2,7 @@
 title: "Wandelen tussen de fruitbomen"
 description: "De hoogstamboomgaard van het Domaine d'Ahinvaux, aangeplant tussen 2005 en 2015, met appel-, peren- en pruimenbomen, en het jonge voedselbos."
 legacyPath: "/nl/over-ons/voedselbos-en-boomgaard"
-source: "44c029f1473b"
+source: "11c6c79ed91b"
 coverAlt: "De boomgaard van Les 4 Sources vanuit de lucht"
 ---
 
@@ -42,6 +42,6 @@ Een plek om tot rust te komen, vol laagstam- en halfstamfruitbomen, veel kleinfr
 
 ## Het sap van Les 4 Sources 🧃
 
-Wist je dat we van al die geoogste appels sap maken? In bag-in-box of in flessen: je vindt onze productie in de kruidenierszaak!
+Wist je dat we van al die geoogste appels sap maken? In bag-in-box of in flessen!
 
 ![Het appelsap van Les 4 Sources](../../../assets/migration/a-propos__jardin-foret-et-verger/06-e099bd41-d607-40e1-bce6-6e931bf06e6e.jpg)

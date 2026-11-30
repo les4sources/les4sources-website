@@ -16,8 +16,10 @@ properties:
 pole: "production"
 minParticipants: 8
 maxParticipants: 80
-bookingUrl: "https://tranchesdevie.les4sources.be/pizza-party-privee"
-bookingLabel: "Demander ma Camembert Party"
+# bookingUrl: "https://tranchesdevie.les4sources.be/pizza-party-privee"
+# bookingLabel: "Demander ma Camembert Party"
+# Suspendu le 2026-11-30 (ateliers pain/pizza et Pizza Parties privées arrêtés) : retirer « archived » et décommenter la réservation pour réactiver.
+archived: true
 ---
 
 ### Vis un moment convivial, chaleureux et savoureux !

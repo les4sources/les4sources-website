@@ -33,7 +33,7 @@ Tu animes un stage, une formation ou une retraite, et tu cherches un lieu pour t
 
 #### Tout sur place
 
-Les gîtes, les deux salles et la cuisine professionnelle sont dans la même ancienne ferme. Le pain vient de [Tranches de Vie](/projets/tranches-de-vie), la boulangerie des 4 Sources. Personne ne reprend la voiture entre deux sessions.
+Les gîtes, les deux salles et la cuisine professionnelle sont dans la même ancienne ferme. Personne ne reprend la voiture entre deux sessions.
 
 #### À ton rythme
 
@@ -95,7 +95,7 @@ Les participant·es qui ne logent pas sur place ne coûtent rien de plus, et peu
 
 → [Tous les tarifs](/sejours/tarifs)
 
-## Intendance et repas 🍲
+## Intendance 🍲
 
 <!-- columns -->
 <!-- column width="50%" -->
@@ -106,18 +106,12 @@ Les participant·es qui ne logent pas sur place ne coûtent rien de plus, et peu
 
 #### En autonomie
 
-Ton groupe cuisine lui-même dans la cuisine professionnelle : matériel horeca, four au gaz, frigo, lave-vaisselle à cycle court et monte-plats vers la grande salle. C'est toujours possible, quelle que soit la taille du groupe.
-
-#### Cuisinés sur place
-
-Des repas préparés avec des produits locaux et bio : **15 € le repas** (midi ou soir), à commander 10 jours avant ton arrivée, jusqu'à 25 convives. Au-delà, ton groupe cuisine en autonomie ou passe par un traiteur. Les options végétariennes et sans gluten font partie de notre standard.
+Ton groupe cuisine lui-même dans la cuisine professionnelle : matériel horeca, four au gaz, frigo, lave-vaisselle à cycle court et monte-plats vers la grande salle. C'est toujours possible, quelle que soit la taille du groupe. Ton groupe peut aussi passer par un traiteur.
 
 #### En plus
 
-Le pain de [Tranches de Vie](/projets/tranches-de-vie) et des pauses café-thé pour tes sessions.
+Des pauses café-thé pour tes sessions.
 <!-- /columns -->
-
-Pour un week-end, compte 60 € de repas (midis et soupers) par participant·e ; 75 € pour un stage de 3 jours, 135 € pour une semaine. Le petit-déjeuner n’est pas proposé : ton groupe le prépare dans la cuisine.
 
 ## À offrir à tes participant·es 🫏
 
@@ -125,7 +119,6 @@ Un temps hors programme, pour souffler ou pour souder le groupe :
 
 - [Une balade avec un âne](/catalogue/balade-avec-un-ane)
 - [La découverte du projet des 4 Sources](/catalogue/decouverte-du-projet-des-4-sources)
-- [Une Pizza Party au feu de bois](/catalogue/pizza-ou-camembert-party)
 - [La carte des balades de la vallée du Bocq](/carte-de-balades-vallee-du-bocq)
 
 <a class="button" href="/catalogue">Le catalogue des activités</a>

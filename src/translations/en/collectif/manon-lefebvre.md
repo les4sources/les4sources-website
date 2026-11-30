@@ -2,13 +2,13 @@
 title: "Manon Lefebvre"
 description: "Manon looks after our administration, but that's not all! She's also a craftswoman, making earrings from reclaimed wood and decorative objects…"
 legacyPath: "/en/collective/manon-lefebvre"
-source: "d86a2b57d1cb"
+source: "96e85746083a"
 ---
 
 <!-- columns -->
 <!-- column width="50%" -->
 
-Manon looks after our administration, but that's not all! She's also a craftswoman: she makes earrings from reclaimed wood, and decorative objects. You'll find a few of her treasures on the crafts shelf in our grocery shop!
+Manon looks after our administration, but that's not all! She's also a craftswoman: she makes earrings from reclaimed wood, and decorative objects.
 
 [www.bouclela.be](http://www.bouclela.be)
 

@@ -3,7 +3,7 @@ title: "Give a little piece of our clearing"
 seoTitle: "Nature gift voucher in Yvoir, near Namur"
 description: "Give a night in a holiday house, a bivouac or time with our 24 donkeys in Yvoir, near Namur. Online gift voucher from 20 €, valid for 2 years."
 legacyPath: "/en/gift-vouchers"
-source: "a76f8a52bfa1"
+source: "64402e29a509"
 coverAlt: "Sunrise over the frosty clearing at Les 4 Sources"
 ---
 
@@ -22,7 +22,7 @@ A night in a holiday house, a bivouac under the trees or two hours with our herd
 
 <!-- column width="50%" -->
 
-A 15-hectare clearing in a Natura 2000 area, a micro-farm, a herd of 24 donkeys and sourdough bread baked in a wood-fired oven. Five households live here and welcome you.
+A 15-hectare clearing in a Natura 2000 area, a micro-farm and a herd of 24 donkeys. Five households live here and welcome you.
 
 Your gift supports a place run by a foundation, 20 minutes from Namur, 10 minutes from Dinant and 1.5 hours from Brussels.
 

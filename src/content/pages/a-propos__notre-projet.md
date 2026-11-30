@@ -27,7 +27,7 @@ Animé par 1 pôle :
 Animé par 5 pôles :
 
 - **Pôle Artisanat** : [ferronnerie](/projets/la-ferronnerie), [travail du bois](/projets/de-branches-en-planches), petit artisanat et [activités de transmission](/activites)
-- **Pôle Transformation/Production/Ventes** : [bar champêtre](/le-bar-des-4-sources), [production de pain](/projets/tranches-de-vie), verger conservatoire, potager, jardin-forêt et [activités de transmission](/activites)
+- **Pôle Transformation/Production/Ventes** : [bar champêtre](/le-bar-des-4-sources), verger conservatoire, potager, jardin-forêt et [activités de transmission](/activites)
 - **Pôle Ateliers/Événements** : tous nos [ateliers](/activites) et [événements](/agenda)
 - **Pôle Hébergements et Salles** : la [location](/sejours) de différents espaces et le soin mis dans l’accueil
 - **Pôle Liens Locaux et Inter-Projets** : la création d’espaces de maintien et de développement de liens entre les citoyen·nes, ainsi qu’avec différents projets locaux et/ou partageant notre raison d’être

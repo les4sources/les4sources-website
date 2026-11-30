@@ -3,7 +3,7 @@ title: "Onze zalen en de keuken"
 seoTitle: "Polyvalente zalen en professionele keuken in Yvoir"
 description: "Polyvalente, aanpasbare ruimtes voor je private en professionele evenementen, in een oude schuur vol warmte van natuurlijke materialen."
 legacyPath: "/nl/verblijven/zalen"
-source: "39343870d2a2"
+source: "f19a300a8c48"
 coverAlt: "De grote zaal van Les 4 Sources"
 ---
 
@@ -25,7 +25,7 @@ Onze ruimtes combineer je naar keuze met onze professionele keuken en, uiteraard
 Een **indrukwekkende zaal** in de oude hoeve van Ahinvaux, met een bar waarachter je servies voor 80 personen vindt. Ideaal voor een seminarie, een conferentie, een groot familiefeest of workshops aan verschillende tafels.
 
 - 145 vierkante meter, tegelvloer
-- Open ruimte die uitkijkt op de inkomhal en het winkeltje van Les 4 Sources
+- Open ruimte die uitkijkt op de inkomhal
 - Van 30 tot 80 personen
 <!-- /columns -->
 

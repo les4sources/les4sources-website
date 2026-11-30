@@ -1,6 +1,6 @@
 ---
 title: "Stéphanie de Tiège"
-description: "Stéphanie est la boulangère - avec son projet Tranches de Vie - et la cuisinière des 4 Sources. Elle façonne des pains vivants et repas inspirants."
+description: "Stéphanie de Tiège fait partie des habitant·es des 4 Sources, à Yvoir."
 legacyPath: "/collectif/stphanie-de-tige"
 properties:
   Type: "Habitant·e"
@@ -12,9 +12,7 @@ photo: "../../assets/migration/collectif__stphanie-de-tige/01-c52a7d16-33ad-45a6
 <!-- columns -->
 <!-- column width="50%" -->
 
-Stéphanie est la boulangère - avec son projet *Tranches de Vie* - et la cuisinière des 4 Sources. Elle façonne des pains vivants et repas inspirants.
-
-→ [Tranches de Vie](https://tranchesdevie.les4sources.be)
+Stéphanie de Tiège fait partie des habitant·es des 4 Sources, à Yvoir.
 
 ··· [stephanie@les4sources.be](mailto:stephanie@les4sources.be)
 

@@ -84,8 +84,6 @@ Scouts, jeunes, ami·es en virée, invité·es d'un [mariage](/mariage-champetre
 - 🔥 **Un brasero** fourni pour ton feu du soir
 - 🔌 **L'électricité** pour les vans
 - ☕ **[Le bar champêtre](/le-bar-des-4-sources)**, ouvert du lever au coucher du soleil sur la terrasse plein sud
-- 🥖 **Le pain au levain de [Tranches de Vie](/projets/tranches-de-vie)**, cuit au feu de bois chaque vendredi
-- 🍕 **Une [Pizza Party](/catalogue/pizza-ou-camembert-party)** possible le mardi et le vendredi soir
 
 Pas de petit-déjeuner livré : prévois ton café, ou viens le prendre au bar.
 <!-- /columns -->
@@ -181,7 +179,7 @@ Un espace de pâture accueille les tentes des groupes, jusqu'à 25 personnes. Le
 
 #### Où acheter à manger ?
 
-Il n'y a pas de petit-déjeuner livré. Le bar est ouvert du lever au coucher du soleil, le pain de Tranches de Vie sort du four le vendredi, et une Pizza Party est possible le mardi et le vendredi soir.
+Il n'y a pas de petit-déjeuner livré. Le bar est ouvert du lever au coucher du soleil.
 
 ## Réserve ta nuit 📩
 

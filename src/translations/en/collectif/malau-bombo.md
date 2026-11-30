@@ -1,15 +1,15 @@
 ---
 title: "Malau Bombo"
-description: "Malau founded Petit Kiwi, the second-hand shop for ages 0 to 18 that delivers in Belgium and France. She runs the Les 4 Sources grocery and stays."
+description: "Malau founded Petit Kiwi, the second-hand shop for ages 0 to 18 that delivers in Belgium and France. She runs the Les 4 Sources stays."
 legacyPath: "/en/collective/malau-bombo"
-source: "f9e8a2c89c7b"
+source: "6403f4ee3a20"
 role: "Resident"
 ---
 
 <!-- columns -->
 <!-- column width="50%" -->
 
-Malau is the founder of Petit Kiwi, the consignment shop for ages 0 to 18 that delivers in Belgium and France. She runs the grocery shop and the stays at Les 4 Sources.
+Malau is the founder of Petit Kiwi, the consignment shop for ages 0 to 18 that delivers in Belgium and France. She runs the stays at Les 4 Sources.
 
 → [Petit Kiwi](https://www.petitkiwi.be)
 

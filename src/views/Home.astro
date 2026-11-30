@@ -98,7 +98,7 @@ const t = pick(locale, {
     collectiveTitle: "Lieu de vie collective",
     collectiveP1: ["Un tiers-lieu sur lequel ", "différents projets", " se déploient et où 5 foyers sont installés."],
     collectiveP2:
-      "Aux 4 Sources se côtoient des projets aux valeurs partagées : jardins-forêts avec Semisto, travail du bois avec De Branches en Planches, pains au levain cuits au feu de bois avec Tranches de Vie… Un collectif de personnes aux profils complémentaires et entrepreneuriaux, entouré de tout un réseau de partenaires.",
+      "Aux 4 Sources se côtoient des projets aux valeurs partagées : jardins-forêts avec Semisto et travail du bois avec De Branches en Planches… Un collectif de personnes aux profils complémentaires et entrepreneuriaux, entouré de tout un réseau de partenaires.",
     collectiveLink: "Découvre notre collectif",
 
     agendaOverline: "Agenda",
@@ -198,7 +198,7 @@ const t = pick(locale, {
     collectiveTitle: "Plek om samen te leven",
     collectiveP1: ["Een derde plek waar ", "verschillende projecten", " groeien en waar 5 gezinnen wonen."],
     collectiveP2:
-      "Bij Les 4 Sources bestaan projecten met gedeelde waarden naast elkaar: voedselbossen met Semisto, houtbewerking met De Branches en Planches, zuurdesembroden gebakken op houtvuur met Tranches de Vie… Een collectief van mensen met complementaire en ondernemende profielen, omringd door een heel netwerk van partners.",
+      "Bij Les 4 Sources bestaan projecten met gedeelde waarden naast elkaar: voedselbossen met Semisto en houtbewerking met De Branches en Planches… Een collectief van mensen met complementaire en ondernemende profielen, omringd door een heel netwerk van partners.",
     collectiveLink: "Ontdek ons collectief",
 
     agendaOverline: "Agenda",
@@ -297,7 +297,7 @@ const t = pick(locale, {
     collectiveTitle: "A place of community life",
     collectiveP1: ["A third place where ", "various projects", " are taking shape and where 5 households have made their home."],
     collectiveP2:
-      "At Les 4 Sources, projects with shared values live side by side: food forests with Semisto, woodworking with De Branches en Planches, sourdough bread baked over a wood fire with Tranches de Vie… A collective of people with complementary, entrepreneurial profiles, surrounded by a whole network of partners.",
+      "At Les 4 Sources, projects with shared values live side by side: food forests with Semisto and woodworking with De Branches en Planches… A collective of people with complementary, entrepreneurial profiles, surrounded by a whole network of partners.",
     collectiveLink: "Discover our collective",
 
     agendaOverline: "Calendar",
@@ -369,6 +369,13 @@ const pizzaParty = await activityByPath("/catalogue/pizza-ou-camembert-party", l
 const pizzaBookingUrl = (await getEntry("catalogue", "pizza-ou-camembert-party"))?.data.bookingUrl;
 
 // Les trois activités mises en avant par la page migrée, avec leur photo de fiche.
+/**
+ * Boulangerie, Pizza Parties privées et repas suspendus le 2026-11-30 (Michael) :
+ * la carte Tranches de Vie, la photo des pains et le bloc « Pizza Party pour ton
+ * groupe » disparaissent. Repasser à `false` pour les réafficher.
+ */
+const alimentationSuspendue = true;
+
 const featured = await Promise.all(
   [
     "/catalogue/temps-avec-le-troupeau-d-anes",
@@ -397,7 +404,7 @@ const temoignages = locale === "fr" ? await homeTemoignages() : [];
     photos={[
       { src: heroDrone, alt: t.heroAlts[0] ?? "" },
       { src: heroAnes, alt: t.heroAlts[1] ?? "", position: "70% 50%" },
-      { src: heroPains, alt: t.heroAlts[2] ?? "" },
+      ...(alimentationSuspendue ? [] : [{ src: heroPains, alt: t.heroAlts[2] ?? "" }]),
       { src: heroDiscGolf, alt: t.heroAlts[3] ?? "" },
       { src: heroReunion, alt: t.heroAlts[4] ?? "" },
       { src: heroSoudure, alt: t.heroAlts[5] ?? "", position: "70% 50%" },
@@ -490,7 +497,7 @@ const temoignages = locale === "fr" ? await homeTemoignages() : [];
   <Section overline={t.projectsOverline} title={t.projectsTitle} highlight={t.projectsHighlight} align="center">
     <Lead class="mx-auto -mt-4 mb-10 max-w-[52ch] text-center">{t.projectsLead}</Lead>
 
-    <div class="l4s-snap-row sm:grid sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+    <div class:list={["l4s-snap-row sm:grid sm:grid-cols-2 sm:gap-5", !alimentationSuspendue && "lg:grid-cols-3"]}>
       <Card hoverable image={semisto} imageAlt="Semisto" imageAspect="16/10">
         <h3 class="mb-2 font-display text-h4 font-bold">
           <a
@@ -512,6 +519,7 @@ const temoignages = locale === "fr" ? await homeTemoignages() : [];
         <p class="font-body text-small text-ink-2">{t.branchesText}</p>
       </Card>
 
+      {!alimentationSuspendue && (
       <Card hoverable image={pain} imageAlt={t.painAlt} imageAspect="16/10">
         <h3 class="mb-2 font-display text-h4 font-bold">
           <a
@@ -521,6 +529,7 @@ const temoignages = locale === "fr" ? await homeTemoignages() : [];
         </h3>
         <p class="font-body text-small text-ink-2">{t.painText}</p>
       </Card>
+      )}
     </div>
 
     <div class="mt-9 flex justify-center">
@@ -544,6 +553,7 @@ const temoignages = locale === "fr" ? await homeTemoignages() : [];
   </Section>
 
   <Section overline={t.groupsOverline} title={t.groupsTitle} highlight={t.groupsHighlight} align="center" surface="paper">
+    {!alimentationSuspendue && (
     <div class="grid grid-cols-1 items-center gap-10 md:grid-cols-[1fr_1.4fr] md:gap-12">
       {
         pizzaParty?.cover && (
@@ -575,6 +585,7 @@ const temoignages = locale === "fr" ? await homeTemoignages() : [];
         </div>
       </div>
     </div>
+    )}
 
     {/* Les pages par public, autrefois listées ici, sont le bandeau « Pour qui ? » sous le hero. */}
     <div class="mt-12">

@@ -2,7 +2,7 @@
 title: "Our activities"
 description: "Fancy going off the beaten track and offering your team, your friends or your family an unusual day out?"
 legacyPath: "/en/activities"
-source: "3bc8580e4125"
+source: "e95e1986ff6f"
 coverAlt: "A group activity at Les 4 Sources"
 ---
 
@@ -16,8 +16,6 @@ The following activities are available and can be requested when you book. Still
 
 - [🍃 A tour to discover the Les 4 Sources project](/catalogue/decouverte-du-projet-des-4-sources)
 - [🫏 Donkey bathing](/catalogue/temps-avec-le-troupeau-d-anes)
-- [🍕 Pizza Party for groups](/catalogue/pizza-ou-camembert-party)
-- [🧀 Camembert Party for groups](/catalogue/camembert-party)
 
 ## On request 🖐🏻
 
@@ -37,8 +35,6 @@ The following activities are organised on request, depending on the availability
 - [🐷 Visit to the micro-farm for future livestock farmers](/catalogue/visite-de-la-micro-ferme-pour-les-futurs-leveurs)
 - [🌀 Presentation of cycle-based governance](/catalogue/prsentation-de-la-gouvernance-par-cycle)
 - [🖐🏻 Participatory work day](/catalogue/chantier-participatif)
-- [🥖 Sourdough bread workshop](/catalogue/atelier-fabrication-de-pizza-1)
-- [🍕 Pizza workshop](/catalogue/atelier-pizza)
 - [🥧 Cooking workshops (sweet or savoury)](/catalogue/ateliers-cuisine-sucr-ou-sal)
 
 ## Seasonal only 🌤️

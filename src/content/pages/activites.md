@@ -17,8 +17,6 @@ Les activités suivantes sont disponibles, à demander lors de ta réservation. 
 
 - [🍃 Un tour à la découverte du projet des 4 Sources](/catalogue/decouverte-du-projet-des-4-sources)
 - [🫏 Bain d’ânes](/catalogue/temps-avec-le-troupeau-d-anes)
-- [🍕 Pizza Party pour groupes](/catalogue/pizza-ou-camembert-party)
-- [🧀 Camembert Party pour groupes](/catalogue/camembert-party)
 
 ## Sur demande 🖐🏻
 
@@ -38,8 +36,6 @@ Les activités suivantes s’organisent à la demande et en fonction des disponi
 - [🐷 Visite de la micro-ferme pour les futurs éleveurs](/catalogue/visite-de-la-micro-ferme-pour-les-futurs-leveurs)
 - [🌀 Présentation de la gouvernance par cycle](/catalogue/prsentation-de-la-gouvernance-par-cycle)
 - [🖐🏻 Chantier participatif](/catalogue/chantier-participatif)
-- [🥖 Atelier pain au levain](/catalogue/atelier-fabrication-de-pizza-1)
-- [🍕 Atelier pizza](/catalogue/atelier-pizza)
 - [🥧 Ateliers cuisine (sucré ou salé)](/catalogue/ateliers-cuisine-sucr-ou-sal)
 
 ## En saison uniquement 🌤️

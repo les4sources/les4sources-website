@@ -2,7 +2,7 @@
 title: "Een tijd met familie of vrienden bij Les 4 Sources"
 description: "Vakantiewoningen tot 23 personen, zalen voor grote groepen, de professionele keuken en workshops om te doen met familie of vrienden."
 legacyPath: "/nl/verblijven/met-familie-of-vrienden"
-source: "75bf80836c77"
+source: "c6dda4223d7b"
 coverAlt: "Een tijd met familie of vrienden bij Les 4 Sources"
 ---
 
@@ -49,6 +49,6 @@ Omdat de keukens van de vakantiewoningen niet zo groot zijn, is de professionele
 
 ## Workshops om te doen met familie of vrienden 🎒
 
-Pizza of camembert party, kookworkshops, aanmaakblokjes of zaadbommen maken, bezoek aan de microboerderij, boomklimmen, discgolf, ezelbad… Elke activiteit wordt op aanvraag of in het seizoen georganiseerd, of is altijd beschikbaar.
+Kookworkshops, aanmaakblokjes of zaadbommen maken, bezoek aan de microboerderij, boomklimmen, discgolf, ezelbad… Elke activiteit wordt op aanvraag of in het seizoen georganiseerd, of is altijd beschikbaar.
 
 <a class="button" href="/catalogue">De catalogus van de activiteiten</a>

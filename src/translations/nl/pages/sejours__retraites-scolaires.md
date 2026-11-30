@@ -2,7 +2,7 @@
 title: "Schoolverblijven midden in de natuur"
 description: "Op zoek naar een unieke en boeiende manier om je klas hechter te maken en je leerlingen nieuwe activiteiten te laten ontdekken?"
 legacyPath: "/nl/verblijven/schoolverblijven"
-source: "b0f26bba1d1c"
+source: "3615d67c4dca"
 coverAlt: "Een schoolverblijf bij Les 4 Sources"
 ---
 
@@ -59,6 +59,6 @@ Dan zit je hier goed! We bieden geweldige schoolverblijven en klasuitstappen met
 
 ## Plezier en ontdekkingen voor iedereen! 🎒
 
-Ambacht (booglassen, voorwerpen uit paletten of uit gerecupereerd staal), koken en pizza party, kennismaking met de microboerderij, de sterren of het project, discgolf, ezelbad… Elke activiteit wordt op aanvraag of in het seizoen georganiseerd.
+Ambacht (booglassen, voorwerpen uit paletten of uit gerecupereerd staal), koken, kennismaking met de microboerderij, de sterren of het project, discgolf, ezelbad… Elke activiteit wordt op aanvraag of in het seizoen georganiseerd.
 
 <a class="button" href="/catalogue">De activiteitencatalogus</a>

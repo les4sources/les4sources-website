@@ -1,15 +1,15 @@
 ---
 title: "Malau Bombo"
-description: "Malau richtte Petit Kiwi op, tweedehands voor 0 tot 18 jaar met levering in België en Frankrijk. Ze beheert de kruidenier en de verblijven van Les 4 Sources."
+description: "Malau richtte Petit Kiwi op, tweedehands voor 0 tot 18 jaar met levering in België en Frankrijk. Ze beheert de verblijven van Les 4 Sources."
 legacyPath: "/nl/collectief/malau-bombo"
-source: "f9e8a2c89c7b"
+source: "6403f4ee3a20"
 role: "Bewoner"
 ---
 
 <!-- columns -->
 <!-- column width="50%" -->
 
-Malau is de oprichtster van Petit Kiwi, de tweedehandswinkel (depotverkoop) voor 0 tot 18 jaar die levert in België en Frankrijk. Ze beheert de kruidenier en de verblijven van Les 4 Sources.
+Malau is de oprichtster van Petit Kiwi, de tweedehandswinkel (depotverkoop) voor 0 tot 18 jaar die levert in België en Frankrijk. Ze beheert de verblijven van Les 4 Sources.
 
 → [Petit Kiwi](https://www.petitkiwi.be)
 

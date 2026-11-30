@@ -12,6 +12,8 @@ properties:
   Public(s)-cible(s): "Mises au vert, Team building, Groupes d’amis, Groupes de jeunes, Familles, Collectifs/Assoc'"
   Sur la page d'accueil: "false"
 pole: "production"
+# Suspendu le 2026-11-30 (ateliers pain/pizza et Pizza Parties privées arrêtés) : retirer « archived » et décommenter la réservation pour réactiver.
+archived: true
 ---
 
 Tu as toujours rêvé d’être un·e boulanger·e hors pair, qui parcourt le monde entier pour montrer son talent ? Non ? Alors simplement apprendre à confectionner du bon pain ? Oui ? Alors… 🍞

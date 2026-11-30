@@ -23,7 +23,7 @@ Une nuit au gîte, un bivouac sous les arbres ou deux heures avec notre troupeau
 
 <!-- column width="50%" -->
 
-Une clairière de 15 hectares classée Natura 2000, une micro-ferme, un troupeau de 24 ânes et du pain au levain cuit au feu de bois. Cinq foyers vivent ici et t'accueillent.
+Une clairière de 15 hectares classée Natura 2000, une micro-ferme et un troupeau de 24 ânes. Cinq foyers vivent ici et t'accueillent.
 
 Ton cadeau soutient un lieu porté par une fondation, à 20 minutes de Namur, 10 minutes de Dinant et 1h30 de Bruxelles.
 

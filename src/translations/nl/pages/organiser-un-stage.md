@@ -3,7 +3,7 @@ title: "Organiseer je workshop bij Les 4 Sources"
 seoTitle: "Locatie voor workshops en cursussen met logies in Yvoir"
 description: "Organiseer je workshop, cursus of retraite bij Les 4 Sources in Yvoir: vakantiewoningen tot 23 bedden, twee zalen, profkeuken. Offerte binnen 4 werkdagen."
 legacyPath: "/nl/een-workshop-organiseren"
-source: "5e4d46e61552"
+source: "46f25134bdbb"
 coverAlt: "Een groep in een kring op boomstammen, in de weide van Les 4 Sources"
 ---
 
@@ -28,7 +28,7 @@ Begeleid je een workshop, een cursus of een retraite, en zoek je een plek voor j
 
 #### Alles ter plaatse
 
-De vakantiewoningen, de twee zalen en de professionele keuken liggen in dezelfde oude boerderij. Het brood komt van [Tranches de Vie](/projets/tranches-de-vie), de bakkerij van Les 4 Sources. Niemand hoeft tussen twee sessies nog de auto in.
+De vakantiewoningen, de twee zalen en de professionele keuken liggen in dezelfde oude boerderij. Niemand hoeft tussen twee sessies nog de auto in.
 
 #### Op jouw tempo
 
@@ -90,7 +90,7 @@ Deelnemers die niet ter plaatse overnachten, kosten niets extra en mogen hun ten
 
 → [Alle tarieven](/sejours/tarifs)
 
-## Praktische zorg en maaltijden 🍲
+## Praktische zorg 🍲
 
 <!-- columns -->
 <!-- column width="50%" -->
@@ -101,18 +101,12 @@ Deelnemers die niet ter plaatse overnachten, kosten niets extra en mogen hun ten
 
 #### Zelf koken
 
-Je groep kookt zelf in de professionele keuken: horecamateriaal, gasoven, koelkast, vaatwasser met kort programma en een etenslift naar de grote zaal. Dat kan altijd, hoe groot je groep ook is.
-
-#### Ter plaatse gekookt
-
-Maaltijden bereid met lokale en biologische producten: **15 € per maaltijd** (middag of avond), te bestellen 10 dagen voor je aankomst, tot 25 gasten. Daarboven kookt je groep zelf of doe je een beroep op een traiteur. Vegetarische en glutenvrije opties zijn bij ons standaard.
+Je groep kookt zelf in de professionele keuken: horecamateriaal, gasoven, koelkast, vaatwasser met kort programma en een etenslift naar de grote zaal. Dat kan altijd, hoe groot je groep ook is. Je groep kan ook een beroep doen op een traiteur.
 
 #### Extra
 
-Het brood van [Tranches de Vie](/projets/tranches-de-vie) en koffie- en theepauzes voor je sessies.
+Koffie- en theepauzes voor je sessies.
 <!-- /columns -->
-
-Reken voor een weekend op 60 € aan maaltijden (middag- en avondmaal) per deelnemer; 75 € voor een driedaagse, 135 € voor een week. Ontbijt wordt niet aangeboden: je groep maakt het zelf klaar in de keuken.
 
 ## Iets extra voor je deelnemers 🫏
 
@@ -120,7 +114,6 @@ Een moment buiten het programma, om op adem te komen of de groep hechter te make
 
 - [Een wandeling met een ezel](/catalogue/balade-avec-un-ane)
 - [Kennismaken met het project van Les 4 Sources](/catalogue/decouverte-du-projet-des-4-sources)
-- [Een Pizza Party op houtvuur](/catalogue/pizza-ou-camembert-party)
 - [De wandelkaart van de Bocqvallei](/carte-de-balades-vallee-du-bocq)
 
 <a class="button" href="/catalogue">De catalogus van de activiteiten</a>

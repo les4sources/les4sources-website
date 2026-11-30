@@ -1,15 +1,15 @@
 ---
 title: "Olivier Vanhamme"
-description: "Olivier is a curious, passionate craftsman-designer and tree-climbing arborist. You will find his creations in the holiday houses, the rooms and the grocery."
+description: "Olivier is a curious, passionate craftsman-designer and tree-climbing arborist. You will find his creations in the holiday houses and the rooms."
 legacyPath: "/en/collective/olivier-vanhamme"
-source: "f468f61cf233"
+source: "ab7128f02894"
 role: "Resident"
 ---
 
 <!-- columns -->
 <!-- column width="50%" -->
 
-Olivier is a curious, passionate craftsman-designer and tree-climbing arborist. You will find his creations in the holiday houses, the rooms and the grocery.
+Olivier is a curious, passionate craftsman-designer and tree-climbing arborist. You will find his creations in the holiday houses and the rooms.
 
 He is the one who makes you want to touch things: making beautiful furniture, fitting out spaces with forest or reclaimed wood, repairing whatever can be repaired, and thinking together about how we look after our green spaces. Cutting wood, fences, water troughs… he has the eye and the hands for it 👐🏻
 

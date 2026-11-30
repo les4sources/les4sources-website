@@ -23,4 +23,4 @@ Bracelets, boucles d’oreilles, pochettes et carnets : chaque création est ré
 
 ## Où les trouver
 
-Les créations d’Eline et Steph sont en vente sur place, à l’épicerie, et parfois sur quelques marchés.
+Les créations d’Eline et Steph sont en vente sur place, et parfois sur quelques marchés.

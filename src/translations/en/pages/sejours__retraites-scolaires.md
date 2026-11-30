@@ -2,7 +2,7 @@
 title: "School trips in the heart of nature"
 description: "Looking for a unique and exciting way to bring your class together and let your pupils discover new activities on a school trip?"
 legacyPath: "/en/stays/school-trips"
-source: "b0f26bba1d1c"
+source: "3615d67c4dca"
 coverAlt: "A school trip at Les 4 Sources"
 ---
 
@@ -59,6 +59,6 @@ You're in the right place! We offer amazing school trips and residential stays w
 
 ## Fun and discoveries for everyone! 🎒
 
-Crafts (arc welding, objects made from pallets or reclaimed steel), cooking and pizza party, discovering the micro-farm, the stars or the project, disc golf, a donkey bath… Each activity is organised on request or in season.
+Crafts (arc welding, objects made from pallets or reclaimed steel), cooking, discovering the micro-farm, the stars or the project, disc golf, a donkey bath… Each activity is organised on request or in season.
 
 <a class="button" href="/catalogue">The activity catalogue</a>

@@ -2,7 +2,7 @@
 title: "Een teambuilding bij Les 4 Sources?"
 description: "We openen onze deuren voor een teambuilding die eens iets anders is dan de gewone dagen in een vergaderzaal, in het groen van Yvoir."
 legacyPath: "/nl/teambuilding"
-source: "a73a6aab9977"
+source: "0ed3bc04f1e2"
 ---
 
 > Plan je eerder een moment van werk en reflectie met je team? → [Een offsite in het groen bij Les 4 Sources](/sejours/mises-au-vert)
@@ -46,7 +46,7 @@ Geen poespas, niets overbodigs: gewoon wat nodig is zodat je team vertrekt met e
 
 ## Workshops om samen met collega's te doen 👩🏻‍💼
 
-Pizza- of camembertparty in de houtoven, kookworkshops, aanmaakblokjes maken, voorstelling van het bestuur in cycli, boomklimmen, discgolf, ezelbad… Elke workshop wordt op aanvraag of in het seizoen georganiseerd, of is altijd beschikbaar.
+Kookworkshops, aanmaakblokjes maken, voorstelling van het bestuur in cycli, boomklimmen, discgolf, ezelbad… Elke workshop wordt op aanvraag of in het seizoen georganiseerd, of is altijd beschikbaar.
 
 <a class="button" href="/catalogue">De activiteitencatalogus</a>
 
