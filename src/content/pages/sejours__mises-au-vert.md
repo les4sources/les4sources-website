@@ -77,7 +77,7 @@ Prix en semaine, par personne, TVAC : hébergement, repas, salle, pauses, draps 
 - 4 pauses
 - Balade avec un âne (2 h)
 
-**Dès 159 € par personne**
+**Dès 157 € par personne**
 
 <a class="button" href="https://tally.so/r/5XxogN?forfait=2%20jours">Demander un devis pour ce forfait</a>
 
@@ -93,7 +93,7 @@ Prix en semaine, par personne, TVAC : hébergement, repas, salle, pauses, draps 
 - 6 pauses
 - Balade avec un âne + un 2e atelier ou un temps libre
 
-**Dès 269 € par personne**
+**Dès 266 € par personne**
 
 <a class="button" href="https://tally.so/r/5XxogN?forfait=3%20jours">Demander un devis pour ce forfait</a>
 
@@ -101,7 +101,7 @@ Prix en semaine, par personne, TVAC : hébergement, repas, salle, pauses, draps 
 
 ## Comparer les forfaits 📋
 
-Dès 80 € par personne et par jour, tout compris.
+Dès 79 € par personne et par jour, tout compris.
 
 |  | 1 jour | 2 jours (1 nuit) | 3 jours (2 nuits) |
 | --- | --- | --- | --- |
@@ -112,9 +112,9 @@ Dès 80 € par personne et par jour, tout compris.
 | Pauses | 2 | 4 | 6 |
 | Draps | — | Compris | Compris |
 | Activité | Balade avec un âne | Balade avec un âne | Balade avec un âne + 2e atelier ou temps libre |
-| **6 à 10 personnes** | **75 €** | **195 €** | **325 €** |
-| **11 à 15 personnes** | **55 €** | **165 €** | **275 €** |
-| **16 à 23 personnes** | **52 €** | **159 €** | **269 €** |
+| **6 à 10 personnes** | **75 €** | **193 €** | **322 €** |
+| **11 à 15 personnes** | **55 €** | **163 €** | **272 €** |
+| **16 à 23 personnes** | **52 €** | **157 €** | **266 €** |
 
 *Prix par personne, en semaine, TVAC (TVA à 0 %). Le petit-déjeuner n’est pas compris : chaque gîte a sa cuisine équipée. Le week-end et pour plus de 23 personnes, on te fait un devis sur mesure.*
 

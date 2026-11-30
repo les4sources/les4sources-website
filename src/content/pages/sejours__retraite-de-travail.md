@@ -13,7 +13,7 @@ embeds:
 
 Deux à cinq nuits pour avancer sur ce qui compte : ta thèse, ton livre, ton plan stratégique, ta prochaine formation. Une chambre, un bureau, les repas, et la forêt autour.
 
-**Seul·e ou à 2-6 · de 2 à 5 nuits, en semaine · dès 160 € par personne, bureau et repas compris**
+**Seul·e ou à 2-6 · de 2 à 5 nuits, en semaine · dès 157 € par personne, bureau et repas compris**
 
 <a class="button" href="#demande-tes-dates-">Demander mes dates</a> <a class="button" href="/coworking">Juste une journée au calme ?</a>
 
@@ -75,10 +75,10 @@ Par personne (+ de 12 ans). **Concentration** : chambre, bureau et repas de midi
 
 | Durée | Concentration | Pension complète |
 | --- | --- | --- |
-| 2 nuits, 3 jours | 160 € | 190 € |
-| 3 nuits, 4 jours | 225 € | 270 € |
-| 4 nuits, 5 jours | 295 € | 355 € |
-| 5 nuits, 6 jours | 360 € | 435 € |
+| 2 nuits, 3 jours | 157 € | 187 € |
+| 3 nuits, 4 jours | 220 € | 265 € |
+| 4 nuits, 5 jours | 289 € | 349 € |
+| 5 nuits, 6 jours | 352 € | 427 € |
 
 Le prix final dépend de tes dates et de tes besoins : Malau te le confirme. Le coworking compte 3 bureaux ; au-delà de 3 personnes, ou si ton groupe veut travailler ensemble, on ajoute [une salle](/sejours/salles) à ton devis.
 
@@ -86,7 +86,7 @@ Le prix final dépend de tes dates et de tes besoins : Malau te le confirme. Le 
 
 #### Combien coûte une retraite de travail aux 4 Sources ?
 
-De 160 € par personne pour 2 nuits (bureau et repas de midi compris) à 435 € pour 5 nuits en pension complète.
+De 157 € par personne pour 2 nuits (bureau et repas de midi compris) à 427 € pour 5 nuits en pension complète.
 
 #### Quand peut-on venir ?
 
