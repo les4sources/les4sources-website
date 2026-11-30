@@ -15,6 +15,7 @@
  */
 import { Image } from "astro:assets";
 import type { ImageMetadata } from "astro";
+import { fill, pick } from "@lib/i18n";
 
 export interface HeroPhoto {
   src: ImageMetadata;
@@ -33,6 +34,11 @@ interface Props {
 
 const { photos, overline, title, lead } = Astro.props;
 const many = photos.length > 1;
+const t = pick(Astro.locals.locale, {
+  fr: { choose: "Choisir une photo", nth: "Photo {i} sur {n}", prev: "Photo précédente", next: "Photo suivante" },
+  nl: { choose: "Kies een foto", nth: "Foto {i} van {n}", prev: "Vorige foto", next: "Volgende foto" },
+  en: { choose: "Choose a photo", nth: "Photo {i} of {n}", prev: "Previous photo", next: "Next photo" },
+});
 
 /**
  * Le cadre recadre (object-fit: cover) : sur ordinateur il fait 50vw de large
@@ -71,23 +77,23 @@ const sizesOf = (src: ImageMetadata) => {
     {
       many && (
         <div class="l4s-herosplit-controls">
-          <div class="l4s-herosplit-dots" role="group" aria-label="Choisir une photo">
+          <div class="l4s-herosplit-dots" role="group" aria-label={t.choose}>
             {photos.map((_, i) => (
               <button
                 type="button"
                 data-goto={i}
-                aria-label={`Photo ${i + 1} sur ${photos.length}`}
+                aria-label={fill(t.nth, { i: i + 1, n: photos.length })}
                 aria-current={i === 0 ? "true" : undefined}
               />
             ))}
           </div>
           <div class="l4s-herosplit-arrows">
-            <button type="button" data-step="-1" aria-label="Photo précédente">
+            <button type="button" data-step="-1" aria-label={t.prev}>
               <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <path d="M14.5 6 8.5 12l6 6" />
               </svg>
             </button>
-            <button type="button" data-step="1" aria-label="Photo suivante">
+            <button type="button" data-step="1" aria-label={t.next}>
               <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <path d="m9.5 6 6 6-6 6" />
               </svg>

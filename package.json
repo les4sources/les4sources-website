@@ -9,6 +9,7 @@
     "check": "astro check",
     "seo:check": "bun run scripts/seo-check.ts",
     "claudy:check": "bun run scripts/claudy-check.ts",
+    "i18n": "bun run scripts/i18n.ts",
     "claudy:import-agenda": "bun run scripts/claudy-import-agenda.ts",
     "youtube:thumbnails": "bun run scripts/youtube-thumbnails.ts",
     "caddy:generate": "bun run scripts/redirects-to-caddy.ts",

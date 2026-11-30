@@ -2,6 +2,8 @@
 import type { ImageMetadata } from "astro";
 import { site } from "@lib/site";
 import { ogImage as buildOgImage } from "@lib/og";
+import { HTML_LANG, LOCALES, OG_LOCALE } from "@lib/i18n";
+import { alternatesOf, routeMap } from "@lib/translations";
 
 interface Props {
   /** Contenu du `<title>` (avec son suffixe de marque). */
@@ -33,10 +35,20 @@ const {
   jsonld = [],
 } = Astro.props;
 
-// Site monolingue FR sans préfixe de langue : pas de hreflang, une seule URL par page.
+// Français à la racine, NL sous /nl/, EN sous /en/ : chaque page annonce ses
+// versions (hreflang), le français valant pour « x-default ». Une page sans
+// traduction n'annonce rien. Une page dont le canonique est ailleurs non plus.
 const siteUrl = Astro.site ?? new URL(site.url);
 const pathname = Astro.url.pathname.replace(/\/+$/, "") || "/";
 const canonical = new URL(canonicalPath ?? pathname, siteUrl).href;
+const locale = Astro.locals.locale;
+const versions = canonicalPath || noindex ? {} : alternatesOf(await routeMap(), pathname);
+const hreflangs = Object.keys(versions).length > 1
+  ? [
+      ...LOCALES.filter((l) => versions[l]).map((l) => ({ lang: HTML_LANG[l], href: new URL(versions[l]!, siteUrl).href })),
+      { lang: "x-default", href: new URL(versions.fr!, siteUrl).href },
+    ]
+  : [];
 
 // ImageMetadata (asset importé, typiquement la cover) → crop OG 1200×630 généré
 // au build ; string → URL telle quelle ; absent → image OG par défaut du site.
@@ -52,11 +64,13 @@ const ogTitle = ogTitleProp ?? title;
 <meta name="description" content={description} />
 <link rel="canonical" href={canonical} />
 {noindex && <meta name="robots" content="noindex, nofollow" />}
+{hreflangs.map((h) => <link rel="alternate" hreflang={h.lang} href={h.href} />)}
 
 {/* Open Graph */}
 <meta property="og:type" content={type} />
 <meta property="og:site_name" content={site.name} />
-<meta property="og:locale" content="fr_BE" />
+<meta property="og:locale" content={OG_LOCALE[locale]} />
+{LOCALES.filter((l) => l !== locale && versions[l]).map((l) => <meta property="og:locale:alternate" content={OG_LOCALE[l]} />)}
 <meta property="og:title" content={ogTitle} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />

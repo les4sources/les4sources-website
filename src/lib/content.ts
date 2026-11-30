@@ -153,9 +153,12 @@ export function pastEvents<T extends Datable>(events: T[], now: Date = new Date(
     .sort((a, b) => (startInstant(b) ?? 0) - (startInstant(a) ?? 0));
 }
 
-/* ─────────────────────────── Dates en français ───────────────────────────
- * Le site est monolingue FR : « samedi 12 septembre 2026 » (minuscules, pas de
- * zéro de tête), les heures « 18h30 » — cf. design/README.md.
+/* ─────────────────────────── Dates FR, NL, EN ───────────────────────────
+ * Français : « samedi 12 septembre 2026 » (minuscules, pas de zéro de tête),
+ * les heures « 18h30 » — cf. design/README.md. Néerlandais (Flandre) :
+ * « zaterdag 12 september 2026 », « 18.30 u ». Anglais (britannique) :
+ * « Saturday 12 September 2026 », « 18:30 ». La langue se passe en option
+ * (`{ locale }`), le français par défaut.
  *
  * Les libellés sont écrits ici plutôt que délégués à `Intl` avec la locale
  * `fr-BE` : le build a déjà rendu des dates en anglais faute de données de
@@ -166,9 +169,21 @@ export function pastEvents<T extends Datable>(events: T[], now: Date = new Date(
 
 const TZ = "Europe/Brussels";
 
-const WEEKDAYS = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"] as const;
+type DateLocale = "fr" | "nl" | "en";
 
-const MONTHS = [
+const WEEKDAYS_BY: Record<DateLocale, readonly string[]> = {
+  fr: ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"],
+  nl: ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"],
+  en: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+};
+
+const MONTHS_BY: Record<DateLocale, readonly string[]> = {
+  nl: ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"],
+  en: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+  fr: [] as string[],
+};
+
+const MONTHS_FR = [
   "janvier",
   "février",
   "mars",
@@ -182,6 +197,7 @@ const MONTHS = [
   "novembre",
   "décembre",
 ] as const;
+MONTHS_BY.fr = MONTHS_FR;
 
 interface CivilDate {
   year: number;
@@ -238,7 +254,12 @@ const sameDay = (a: CivilDate, b: CivilDate) =>
  */
 export interface DateFormatOptions {
   currentYear?: number;
+  /** Langue du libellé ; français par défaut. */
+  locale?: DateLocale;
 }
+
+const weekdays = (o?: { locale?: DateLocale }) => WEEKDAYS_BY[o?.locale ?? "fr"];
+const months = (o?: { locale?: DateLocale }) => MONTHS_BY[o?.locale ?? "fr"];
 
 /** Année civile (Bruxelles) d'un instant — pour grouper ou pour taire l'année en cours. */
 export function yearOf(value: string | Date | undefined): number | undefined {
@@ -262,15 +283,15 @@ export function formatDate(
   const d = toDate(value);
   if (!d) return undefined;
   const c = civil(d);
-  return `${WEEKDAYS[c.weekday]} ${c.day} ${MONTHS[c.month - 1]}${yearSuffix(c.year, opts)}`;
+  return `${weekdays(opts)[c.weekday]} ${c.day} ${months(opts)[c.month - 1]}${yearSuffix(c.year, opts)}`;
 }
 
 /** Date courte, sans le jour de la semaine : « 12 septembre 2026 ». */
-export function formatDateShort(value: string | Date | undefined): string | undefined {
+export function formatDateShort(value: string | Date | undefined, opts?: { locale?: DateLocale }): string | undefined {
   const d = toDate(value);
   if (!d) return undefined;
   const c = civil(d);
-  return `${c.day} ${MONTHS[c.month - 1]} ${c.year}`;
+  return `${c.day} ${months(opts)[c.month - 1]} ${c.year}`;
 }
 
 /**
@@ -290,14 +311,17 @@ export function formatDateRange(
   const a = civil(from);
   const b = civil(to);
   if (sameDay(a, b)) return formatDate(from, opts);
+  const M = months(opts);
+  // « du 3 au 5 octobre » · « van 3 tot 5 oktober » · « 3 to 5 October »
+  const [pre, mid] = ({ fr: ["du ", " au "], nl: ["van ", " tot "], en: ["", " to "] } as const)[opts?.locale ?? "fr"];
 
   if (a.year !== b.year) {
-    return `du ${a.day} ${MONTHS[a.month - 1]} ${a.year} au ${b.day} ${MONTHS[b.month - 1]} ${b.year}`;
+    return `${pre}${a.day} ${M[a.month - 1]} ${a.year}${mid}${b.day} ${M[b.month - 1]} ${b.year}`;
   }
   if (a.month !== b.month) {
-    return `du ${a.day} ${MONTHS[a.month - 1]} au ${b.day} ${MONTHS[b.month - 1]}${yearSuffix(b.year, opts)}`;
+    return `${pre}${a.day} ${M[a.month - 1]}${mid}${b.day} ${M[b.month - 1]}${yearSuffix(b.year, opts)}`;
   }
-  return `du ${a.day} au ${b.day} ${MONTHS[a.month - 1]}${yearSuffix(a.year, opts)}`;
+  return `${pre}${a.day}${mid}${b.day} ${M[a.month - 1]}${yearSuffix(a.year, opts)}`;
 }
 
 /**
@@ -305,10 +329,13 @@ export function formatDateRange(
  * Minuit vaut « pas d'heure connue » : les fiches sans horaire sont datées à
  * 00:00, afficher « 0h » inventerait une information.
  */
-export function formatTime(value: string | Date | undefined): string | undefined {
+export function formatTime(value: string | Date | undefined, opts?: { locale?: DateLocale }): string | undefined {
   const d = toDate(value);
   if (!d) return undefined;
   const c = civil(d);
   if (c.hour === 0 && c.minute === 0) return undefined;
-  return c.minute === 0 ? `${c.hour}h` : `${c.hour}h${String(c.minute).padStart(2, "0")}`;
+  const mm = String(c.minute).padStart(2, "0");
+  if (opts?.locale === "nl") return `${c.hour}.${mm} u`;
+  if (opts?.locale === "en") return `${c.hour}:${mm}`;
+  return c.minute === 0 ? `${c.hour}h` : `${c.hour}h${mm}`;
 }

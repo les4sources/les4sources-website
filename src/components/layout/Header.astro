@@ -13,12 +13,23 @@
  * client (dès 1 280 px) et le bouton jaune « Réserver » — la demande de
  * réservation dans Claudy (décision du 2026-09-08).
  */
-import { HEADER_CTA, primaryNav } from "@lib/nav";
+import { headerCta, primaryNav } from "@lib/nav";
+import { pick } from "@lib/i18n";
+import { localize, routeMap } from "@lib/translations";
 import { site } from "@lib/site";
 import Button from "@components/ds/Button.astro";
 import Logo from "@components/ds/Logo.astro";
+import LanguageSwitcher from "./LanguageSwitcher.astro";
 
-const nav = primaryNav();
+const locale = Astro.locals.locale;
+const routes = await routeMap();
+const nav = primaryNav(locale, routes);
+const cta = headerCta(locale);
+const t = pick(locale, {
+  fr: { open: "Ouvrir le menu", main: "Navigation principale", portal: "Espace client" },
+  nl: { open: "Menu openen", main: "Hoofdnavigatie", portal: "Klantenzone" },
+  en: { open: "Open the menu", main: "Main navigation", portal: "Customer area" },
+});
 
 const current = Astro.url.pathname.replace(/\/+$/, "") || "/";
 // Un seul lien courant : le plus spécifique qui corresponde
@@ -37,16 +48,16 @@ const activePath = nav
         data-l4s-menu-toggle
         aria-expanded="false"
         aria-controls="l4s-menu"
-        aria-label="Ouvrir le menu"
+        aria-label={t.open}
       >
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h11" />
         </svg>
       </button>
 
-      <Logo href="/" size="md" variant="teal" class="l4s-header-logo" />
+      <Logo href={localize(routes, "/", locale)} size="md" variant="teal" class="l4s-header-logo" />
 
-      <nav aria-label="Navigation principale" class="l4s-header-nav">
+      <nav aria-label={t.main} class="l4s-header-nav">
         {
           nav.map((link) => (
             <a href={link.path} class="l4s-navlink" aria-current={link.path === activePath ? "page" : undefined}>
@@ -58,9 +69,10 @@ const activePath = nav
     </div>
 
     <div class="l4s-header-actions">
-      <a href={site.portalUrl} rel="noopener" class="l4s-header-portal">Espace client</a>
-      <Button variant="highlight" size="md" href={HEADER_CTA.href} class="l4s-header-cta">
-        {HEADER_CTA.label}
+      <LanguageSwitcher class="l4s-header-lang" compact />
+      <a href={site.portalUrl} rel="noopener" class="l4s-header-portal">{t.portal}</a>
+      <Button variant="highlight" size="md" href={cta.href} class="l4s-header-cta">
+        {cta.label}
       </Button>
     </div>
   </div>

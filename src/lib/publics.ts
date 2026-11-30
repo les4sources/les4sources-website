@@ -9,6 +9,8 @@
  * d'activité étiquetée : ils n'ont pas de filtre.
  */
 
+import type { Locale, Localized } from "./i18n";
+
 export type PublicSlug = "familles" | "amis" | "jeunes" | "equipes";
 
 export interface PublicDef {
@@ -33,10 +35,40 @@ export const PUBLICS: Record<PublicSlug, PublicDef> = {
   },
 };
 
+/** Libellé du filtre et titre de section de chaque public, en NL et EN (le français est dans `PUBLICS`). */
+const PUBLIC_I18N: Record<PublicSlug, Record<Exclude<Locale, "fr">, { label: string; sectionTitle: string }>> = {
+  familles: {
+    nl: { label: "Gezinnen", sectionTitle: "Activiteiten om met het gezin te doen" },
+    en: { label: "Families", sectionTitle: "Activities to do as a family" },
+  },
+  amis: {
+    nl: { label: "Met vrienden", sectionTitle: "Activiteiten om met vrienden te doen" },
+    en: { label: "With friends", sectionTitle: "Activities to do with friends" },
+  },
+  jeunes: {
+    nl: { label: "Scholen en jongeren", sectionTitle: "Activiteiten voor scholen en jongeren" },
+    en: { label: "Schools and young people", sectionTitle: "Activities for schools and young people" },
+  },
+  equipes: {
+    nl: { label: "Bedrijven en verenigingen", sectionTitle: "Activiteiten voor teams" },
+    en: { label: "Companies and organisations", sectionTitle: "Activities for teams" },
+  },
+};
+
+/** Le libellé du filtre d'un public, dans une langue. */
+export function publicLabel(slug: PublicSlug, locale: Locale): string {
+  return locale === "fr" ? PUBLICS[slug].label : PUBLIC_I18N[slug][locale].label;
+}
+
+/** Le titre de la section d'activités d'un public, dans une langue. */
+export function publicSectionTitle(slug: PublicSlug, locale: Locale): string {
+  return locale === "fr" ? PUBLICS[slug].sectionTitle : PUBLIC_I18N[slug][locale].sectionTitle;
+}
+
 export interface PagePublics {
   publics: PublicSlug[];
-  /** Titre de la section quand la page réunit plusieurs publics. */
-  title?: string;
+  /** Titre de la section quand la page réunit plusieurs publics, dans les trois langues. */
+  title?: Localized;
 }
 
 /**
@@ -46,7 +78,11 @@ export interface PagePublics {
 export const PUBLICS_OF_PAGE: Record<string, PagePublics> = {
   "/sejours/en-famille-aux-4-sources": {
     publics: ["familles", "amis"],
-    title: "Les activités à faire en famille ou entre amis",
+    title: {
+      fr: "Les activités à faire en famille ou entre amis",
+      nl: "Activiteiten om met het gezin of met vrienden te doen",
+      en: "Activities to do with family or friends",
+    },
   },
   "/anniversaire": { publics: ["amis"] },
   "/sejours/retraites-scolaires": { publics: ["jeunes"] },

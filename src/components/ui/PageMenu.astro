@@ -5,10 +5,14 @@ import { displayDescription } from "@lib/text";
  *
  * Remplace la grappe de pastilles héritée de l'ancien site sur les pages hub
  * (Séjours). Les libellés et les chapeaux sont ceux des pages elles-mêmes —
- * rien n'est écrit ici ; une page absente ou brouillon n'apparaît pas.
+ * rien n'est écrit ici ; une page absente ou brouillon n'apparaît pas. Dans
+ * une page NL ou EN, chaque carte est la traduction de la page ; une page sans
+ * traduction garde son texte et son lien français, plutôt que de disparaître
+ * du menu.
  */
-import { getCollection } from "astro:content";
 import { byPath, visible } from "@lib/content";
+import { HTML_LANG, pick } from "@lib/i18n";
+import { localize, localizedEntries, routeMap } from "@lib/translations";
 
 interface Props {
   /** Chemins des pages à lister, dans l'ordre d'affichage. */
@@ -17,12 +21,21 @@ interface Props {
   class?: string;
 }
 
-const { paths, title = "Pour aller plus loin", class: className } = Astro.props;
+const locale = Astro.locals.locale;
+const {
+  paths,
+  title = pick(locale, { fr: "Pour aller plus loin", nl: "Verder lezen", en: "Find out more" }),
+  class: className,
+} = Astro.props;
 
-const pages = visible(await getCollection("pages"));
+const routes = await routeMap();
+const frenchPages = visible(await localizedEntries("pages", "fr"));
+const pages = locale === "fr" ? frenchPages : visible(await localizedEntries("pages", locale));
 const items = paths
   .map((path) => {
-    const page = byPath(pages, path);
+    // La traduction de la page, sinon la page française (texte et lien).
+    const translated = locale === "fr" ? undefined : byPath(pages, localize(routes, path, locale));
+    const page = translated ?? byPath(frenchPages, path);
     if (!page) return undefined;
     const d = page.data as {
       title: string;
@@ -31,7 +44,9 @@ const items = paths
       generatedDescription?: boolean;
     };
     return {
-      href: path,
+      href: translated ? localize(routes, path, locale) : path,
+      // Une carte restée en français le dit aux lecteurs d'écran.
+      lang: translated || locale === "fr" ? undefined : HTML_LANG.fr,
       title: d.title,
       icon: d.icon,
       description: displayDescription(d.description, d.generatedDescription),
@@ -49,6 +64,7 @@ const items = paths
           <li>
             <a
               href={item.href}
+              lang={item.lang}
               class="group block h-full rounded-photo border-[1.5px] border-line-soft bg-white p-5 no-underline transition-[border-color,box-shadow] duration-200 ease-[cubic-bezier(0.2,0.7,0.2,1)] hover:border-line hover:shadow-md"
             >
               <p class="m-0 font-display text-h4 font-bold text-teal group-hover:text-teal-soft">
