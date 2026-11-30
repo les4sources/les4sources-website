@@ -3,7 +3,8 @@
  * PourQui — les sept publics des 4 Sources, chacun vers sa page (maquette du
  * 2026-10-22). Les photos sont les couvertures des pages visées ; les lignes
  * reprennent le texte de ces pages. Libellés dans la langue de la page, liens
- * vers la traduction de chaque page quand elle existe.
+ * vers la traduction de chaque page quand elle existe. Sur grand écran, deux
+ * rangées (4 + 3, la seconde centrée).
  */
 import Card from "@components/ds/Card.astro";
 import Section from "@components/ds/Section.astro";
@@ -77,10 +78,13 @@ const publics = (
 ---
 
 <Section id="pour-qui" overline={t.overline} title={t.title} highlight={t.highlight} align="center">
-  <div class="l4s-snap-row sm:grid sm:grid-cols-3 sm:gap-5 lg:grid-cols-7">
+  {/* Dès 640 px, rangées qui passent à la ligne et se centrent : 3 + 3 + 1 en
+      tablette, 4 + 3 sur grand écran, pour que les titres tiennent sur une
+      ou deux lignes. */}
+  <div class="l4s-snap-row sm:flex sm:flex-wrap sm:justify-center sm:gap-5 sm:*:basis-[calc((100%-2.5rem)/3)] lg:*:basis-[calc((100%-3.75rem)/4)]">
     {
       publics.map((p) => (
-        <Card hoverable href={p.href} image={p.image} imageAlt={p.alt} imageAspect="4/5" imageSizes="(min-width: 1024px) 180px, (min-width: 640px) 33vw, 80vw">
+        <Card hoverable href={p.href} image={p.image} imageAlt={p.alt} imageAspect="4/3" imageSizes="(min-width: 1024px) 300px, (min-width: 640px) 33vw, 80vw">
           <h3 class="mb-1.5 font-display text-h4 font-bold">{p.label}</h3>
           <p class="font-body text-small text-ink-2">{p.line}</p>
         </Card>
