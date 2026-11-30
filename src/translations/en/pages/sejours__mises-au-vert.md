@@ -1,13 +1,13 @@
 ---
-title: "Your all-inclusive green offsite, 20 minutes from Namur"
+title: "Your green offsite, 20 minutes from Namur"
 seoTitle: "Green offsite near Namur: 1 to 3-day packages"
-description: "Meeting room, meals cooked on site, holiday house and a walk with our donkeys in Yvoir, near Namur. One price per person, no surprises, for 6 to 23 people."
+description: "Meeting room, holiday house and a walk with our donkeys in Yvoir, near Namur. One price per person, no surprises, for 6 to 23 people."
 legacyPath: "/en/stays/green-offsites"
-source: "c5dd8f44616f"
+source: "36c4ff34d938"
 coverAlt: "A team in a meeting in the small room at Les 4 Sources"
 ---
 
-15 hectares of Natura 2000 protected nature, between Namur (20 min) and Dinant (10 min), 1 h 30 from Brussels. You choose your package, we take care of the room, the meals, the holiday house and the activity: all your team has to do is work, and unwind.
+15 hectares of Natura 2000 protected nature, between Namur (20 min) and Dinant (10 min), 1 h 30 from Brussels. You choose your package, we take care of the room, the holiday house and the activity: all your team has to do is work, and unwind.
 
 <a class="button" href="#our-three-packages-">See the packages</a> <a class="button" href="#request-your-quote-">Request a quote</a>
 
@@ -40,7 +40,7 @@ We welcome teams of **6 to 23 people** who need to get out of the office to thin
 
 ## Our three packages 🌿
 
-Weekday prices, per person, VAT included: accommodation, meals, room, breaks, bed linen and activity included. The exact price depends on the size of your group; the full price grid is just below.
+Weekday prices, per person, VAT included: accommodation, room, breaks, bed linen and activity included, meals not included. The exact price depends on the size of your group; the full price grid is just below.
 
 <!-- columns -->
 <!-- column width="33%" -->
@@ -51,10 +51,9 @@ Weekday prices, per person, VAT included: accommodation, meals, room, breaks, be
 
 - Small, equipped meeting room
 - Morning and afternoon breaks
-- Lunch cooked on site
 - Walk with a donkey (2 h)
 
-**From 52 € per person**
+**From 35 € per person**
 
 <a class="button" href="https://tally.so/r/5XxogN?forfait=1%20day">Request a quote for this package</a>
 
@@ -68,11 +67,10 @@ Weekday prices, per person, VAT included: accommodation, meals, room, breaks, be
 
 - 1 night in a holiday house, bed linen included
 - Small room for 2 days + evening
-- Lunch, dinner, lunch
 - 4 breaks
 - Walk with a donkey (2 h)
 
-**From 157 € per person**
+**From 105 € per person**
 
 <a class="button" href="https://tally.so/r/5XxogN?forfait=2%20days">Request a quote for this package</a>
 
@@ -84,11 +82,10 @@ Weekday prices, per person, VAT included: accommodation, meals, room, breaks, be
 
 - 2 nights in a holiday house, bed linen included
 - Small room for 3 days + 2 evenings
-- 5 meals (3 lunches, 2 dinners)
 - 6 breaks
 - Walk with a donkey + a 2nd workshop or free time
 
-**From 266 € per person**
+**From 180 € per person**
 
 <a class="button" href="https://tally.so/r/5XxogN?forfait=3%20days">Request a quote for this package</a>
 
@@ -96,22 +93,21 @@ Weekday prices, per person, VAT included: accommodation, meals, room, breaks, be
 
 ## Compare the packages 📋
 
-From 79 € per person per day, all inclusive.
+From 35 € per person per day, meals not included.
 
 |  | 1 day | 2 days (1 night) | 3 days (2 nights) |
 | --- | --- | --- | --- |
 | Times | 9:00 → 17:00 | Day 1 9:30 → Day 2 17:00 | Day 1 9:30 → Day 3 16:00 |
 | Nights in a holiday house | — | 1 | 2 |
 | Meeting room | 1 day | 2 days + evening | 3 days + 2 evenings |
-| Meals | 1 lunch | 2 lunches, 1 dinner | 3 lunches, 2 dinners |
 | Breaks | 2 | 4 | 6 |
 | Bed linen | — | Included | Included |
 | Activity | Walk with a donkey | Walk with a donkey | Walk with a donkey + 2nd workshop or free time |
-| **6 to 10 people** | **75 €** | **193 €** | **322 €** |
-| **11 to 15 people** | **55 €** | **163 €** | **272 €** |
-| **16 to 23 people** | **52 €** | **157 €** | **266 €** |
+| **6 to 10 people** | **58 €** | **141 €** | **236 €** |
+| **11 to 15 people** | **38 €** | **111 €** | **186 €** |
+| **16 to 23 people** | **35 €** | **105 €** | **180 €** |
 
-*Price per person, on weekdays, VAT included (VAT at 0 %). Breakfast is not included: each holiday house has its own equipped kitchen. At weekends and for more than 23 people, we'll make you a tailor-made quote.*
+*Price per person, on weekdays, VAT included (VAT at 0 %). Meals are not included: each holiday house has its own equipped kitchen, and we can send you our list of caterers. At weekends and for more than 23 people, we'll make you a tailor-made quote.*
 
 ## What does your green offsite look like? 🗓️
 
@@ -119,19 +115,19 @@ This is just an example: you stay in charge of your programme, we adapt.
 
 ### The day in the green
 
-- **9:00** welcome coffee · **9:30** work session · **10:45** break · **12:30** lunch
+- **9:00** welcome coffee · **9:30** work session · **10:45** break · **12:30** lunch break
 - **14:00** walk with a donkey · **16:00** break and closing session · **17:00** departure
 
 ### 24 hours in the green
 
-- **Day 1**: 9:30 welcome coffee and work · 12:30 lunch · 14:00 walk with a donkey · 16:30 break, settling into the holiday house, work · 19:00 dinner · evening in the room until 23:00
-- **Day 2**: 9:00 work · 10:45 break · 11:00 holiday house vacated · 12:30 lunch · 14:00 closing session · 15:30 break · 17:00 departure
+- **Day 1**: 9:30 welcome coffee and work · 12:30 lunch break · 14:00 walk with a donkey · 16:30 break, settling into the holiday house, work · evening in the room until 23:00
+- **Day 2**: 9:00 work · 10:45 break · 11:00 holiday house vacated · 12:30 lunch break · 14:00 closing session · 15:30 break · 17:00 departure
 
 ### The long green offsite
 
 - **Day 1**: same as day 1 of 24 hours in the green
-- **Day 2**: 9:00 work · 12:30 lunch · 14:00 second workshop or free time on the trails · 16:30 work · 19:00 dinner
-- **Day 3**: 9:00 work and decisions · 11:00 holiday house vacated · 12:30 lunch · 14:00 wrap-up · 16:00 departure
+- **Day 2**: 9:00 work · 12:30 lunch break · 14:00 second workshop or free time on the trails · 16:30 work
+- **Day 3**: 9:00 work and decisions · 11:00 holiday house vacated · 12:30 lunch break · 14:00 wrap-up · 16:00 departure
 
 ![A break on the terrace](../../../assets/migration/sejours__mises-au-vert/04-img_6987.jpg)
 
@@ -144,7 +140,6 @@ Two hours outdoors with our herd of 24 donkeys. Your team learns how to approach
 
 ### Fancy adding something?
 
-- [Wood-fired Pizza Party](/catalogue/pizza-ou-camembert-party), on Tuesday or Friday evening
 - [Supervised tree climbing](/catalogue/grimpe-encadree-dans-les-arbres)
 - [A tour to discover the Les 4 Sources project](/catalogue/decouverte-du-projet-des-4-sources)
 - [Presentation of cycle-based governance](/catalogue/prsentation-de-la-gouvernance-par-cycle)
@@ -159,7 +154,7 @@ Two hours outdoors with our herd of 24 donkeys. Your team learns how to approach
 ## The place 🏡
 
 <!-- columns -->
-<!-- column width="33%" -->
+<!-- column width="50%" -->
 
 ### Three holiday houses
 
@@ -169,7 +164,7 @@ Two hours outdoors with our herd of 24 donkeys. Your team learns how to approach
 
 We choose the holiday house according to the size of your group.
 
-<!-- column width="33%" -->
+<!-- column width="50%" -->
 
 ### Two rooms
 
@@ -178,15 +173,9 @@ We choose the holiday house according to the size of your group.
 
 South-facing terrace, bar and trails open to all.
 
-<!-- column width="33%" -->
-
-### A kitchen on site
-
-Meals are cooked at Les 4 Sources, **vegetarian and gluten-free as standard**. For other diets, mention it in your request: we'll adapt.
-
 <!-- /columns -->
 
-Coming on your own or as a group of 2 to 6 to make headway on an in-depth project? Discover the [work retreat](/sejours/retraite-de-travail): bedroom, desk and meals, for 2 to 5 nights.
+Coming on your own or as a group of 2 to 6 to make headway on an in-depth project? Discover the [work retreat](/sejours/retraite-de-travail): bedroom and desk, for 2 to 5 nights.
 
 ![Group work in the large room](../../../assets/migration/sejours__mises-au-vert/05-img_4049.jpg)
 
@@ -198,7 +187,7 @@ A green offsite is time away from the office that a team gives itself to step ba
 
 ### What exactly does the price include?
 
-The meeting room, the meals and breaks in the package, the activity, and for packages with an overnight stay, the holiday house and bed linen. The price is per person, on weekdays, VAT included (VAT at 0 %). Options (Pizza Party, climbing, workshops) are added to the quote.
+The meeting room, the breaks in the package, the activity, and for packages with an overnight stay, the holiday house and bed linen. Meals are not included. The price is per person, on weekdays, VAT included (VAT at 0 %). Options (climbing, workshops) are added to the quote.
 
 ### How many people can you host?
 
@@ -215,10 +204,6 @@ Yes. Change the programme, add a workshop, stay an extra night: mention it in yo
 ### Do we need a car to get there?
 
 No. Yvoir station (Namur–Dinant line) is 1 h 10 away on foot. A shuttle is possible on request, subject to availability.
-
-### What if some people have special dietary requirements?
-
-Meals are vegetarian and gluten-free as standard. For other allergies or diets (vegan, lactose-free…), let us know in your request: we'll adapt.
 
 ### Can we bring our own facilitator?
 

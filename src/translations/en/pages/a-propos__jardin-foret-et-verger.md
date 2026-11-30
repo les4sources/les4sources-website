@@ -2,7 +2,7 @@
 title: "A walk among the fruit trees"
 description: "The heritage orchard of the Domaine d'Ahinvaux, planted between 2005 and 2015, its apple, pear and plum trees, and the young food forest."
 legacyPath: "/en/about/food-forest-and-orchard"
-source: "44c029f1473b"
+source: "11c6c79ed91b"
 coverAlt: "The Les 4 Sources orchard seen from the sky"
 ---
 
@@ -42,6 +42,6 @@ A restorative space dotted with low-stem and half-standard fruit trees, lots of 
 
 ## Les 4 Sources juice 🧃
 
-Did you know that we make juice from all these harvested apples? In bag-in-boxes or bottles, find our production at the grocery shop!
+Did you know that we make juice from all these harvested apples? In bag-in-boxes or bottles!
 
 ![Les 4 Sources apple juice](../../../assets/migration/a-propos__jardin-foret-et-verger/06-e099bd41-d607-40e1-bce6-6e931bf06e6e.jpg)

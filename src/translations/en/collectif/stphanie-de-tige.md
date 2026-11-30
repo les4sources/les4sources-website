@@ -1,17 +1,15 @@
 ---
 title: "Stéphanie de Tiège"
-description: "Stéphanie is the baker - with her Tranches de Vie project - and the cook at Les 4 Sources. She shapes living breads and inspiring meals."
+description: "Stéphanie de Tiège is one of the residents of Les 4 Sources, in Yvoir."
 legacyPath: "/en/collective/stphanie-de-tige"
-source: "acc058c95b47"
+source: "7297019d2bd6"
 role: "Resident"
 ---
 
 <!-- columns -->
 <!-- column width="50%" -->
 
-Stéphanie is the baker - with her *Tranches de Vie* project - and the cook at Les 4 Sources. She shapes living breads and inspiring meals.
-
-→ [Tranches de Vie](https://tranchesdevie.les4sources.be)
+Stéphanie de Tiège is one of the residents of Les 4 Sources, in Yvoir.
 
 ··· [stephanie@les4sources.be](mailto:stephanie@les4sources.be)
 

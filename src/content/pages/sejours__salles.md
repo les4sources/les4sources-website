@@ -25,7 +25,7 @@ Nos espaces se combinent au choix avec notre cuisine professionnelle et, bien é
 Une **salle majestueuse** dans l’ancienne ferme d’Ahinvaux, avec un bar derrière lequel on trouve de la vaisselle pour 80 personnes. Idéale pour un séminaire, une conférence, un grand repas de famille ou des ateliers avec différentes tables.
 
 - 145 mètres carrés, sol carrelé
-- Pièce ouverte sur le hall d’entrée et l’épicerie des 4 Sources
+- Pièce ouverte sur le hall d’entrée
 - De 30 à 80 personnes
 <!-- /columns -->
 

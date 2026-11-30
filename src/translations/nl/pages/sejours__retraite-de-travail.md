@@ -1,14 +1,14 @@
 ---
 title: "Werk- en schrijfretraite in Yvoir"
-description: "2 tot 5 nachten om te schrijven, je thesis af te werken of een plan uit te tekenen: kamer, bureau en maaltijden in het groen in Yvoir, bij Namen en Dinant."
+description: "2 tot 5 nachten om te schrijven, je thesis af te werken of een plan uit te tekenen: kamer en bureau in de coworking, in het groen in Yvoir, bij Namen en Dinant."
 legacyPath: "/nl/verblijven/werkretraite"
-source: "f571096cfab4"
+source: "536cd0fd21ac"
 coverAlt: "Mensen wandelen over het pad naar Les 4 Sources, in de vallei"
 ---
 
-Twee tot vijf nachten om vooruit te gaan met wat telt: je thesis, je boek, je strategisch plan, je volgende opleiding. Een kamer, een bureau, de maaltijden, en het bos rondom.
+Twee tot vijf nachten om vooruit te gaan met wat telt: je thesis, je boek, je strategisch plan, je volgende opleiding. Een kamer, een bureau, en het bos rondom.
 
-**Alleen of met 2 tot 6 · 2 tot 5 nachten, in de week · vanaf 157 € per persoon, bureau en maaltijden inbegrepen**
+**Alleen of met 2 tot 6 · 2 tot 5 nachten, in de week · vanaf 112 € per persoon, bureau inbegrepen**
 
 <a class="button" href="#vraag-je-data-aan-">Mijn data aanvragen</a> <a class="button" href="/coworking">Gewoon een rustige dag?</a>
 
@@ -32,7 +32,6 @@ Voor één persoon of een kleine groep van 2 tot 6 die zich een paar dagen wil a
 
 - **Je kamer**, in de week, met de gedeelde leefruimtes (woonkamer en keuken).
 - **Een bureau in de coworking** elke dag van je retraite: 24"-scherm, ethernetkabel, wifi, printer.
-- **Het middagmaal**, of middag- en avondmaal in volpension, ter plaatse bereid met lokale en biologische producten.
 - **Thee en koffie** aan de bar.
 - **Elke dag een moment om op adem te komen**: de wandelpaden vanaf de plek, de ezels, het terras pal op het zuiden.
 <!-- /columns -->
@@ -44,11 +43,11 @@ Voor één persoon of een kleine groep van 2 tot 6 die zich een paar dagen wil a
 | 7.30 u | Je opent de luiken op de open plek in het bos en neemt rustig je ontbijt in de gedeelde keuken. |
 | 8.30 u | Je bureau wacht op je: scherm, koffie, stilte. Drie uur voor de moeilijkste taak van de dag. |
 | 11.30 u | Tien minuten op het terras pal op het zuiden, zonder gsm. |
-| 12.30 u | Een maaltijd die ter plaatse bereid wordt, zonder dat je er zelf aan moet denken. |
+| 12.30 u | De middagpauze, in de gedeelde keuken. |
 | 13.30 u | Je adempauze van de dag: een lus over de wandelpaden, of wat tijd bij de ezels van de microboerderij. Je komt terug met een leeg hoofd. |
 | 14.30 u | Nalezen, schrijven, opmaken: het werk dat beter vooruitgaat na een wandeling. |
 | 18 u | Je klapt je laptop dicht. Een glas aan de landelijke bar, als je daar zin in hebt. |
-| 19 u | Avondmaal (in volpension) of zelf koken in de gedeelde keuken, en dan een rustige nacht. |
+| 19 u | Avondmaal in de gedeelde keuken, en dan een rustige nacht. |
 
 <!-- columns -->
 <!-- column width="50%" -->
@@ -66,14 +65,14 @@ Voor één persoon of een kleine groep van 2 tot 6 die zich een paar dagen wil a
 
 ## Je tarieven 💶
 
-Per persoon (ouder dan 12 jaar). **Concentratie**: kamer, bureau en middagmaal. **Volpension**: hetzelfde, plus het avondmaal. Een retraite van 3 nachten telt 4 dagen aan het bureau: je komt 's ochtends aan en vertrekt 's avonds.
+Per persoon (ouder dan 12 jaar): kamer en bureau in de coworking. De maaltijden zijn niet inbegrepen: je maakt ze zelf klaar in de gedeelde keuken. Een retraite van 3 nachten telt 4 dagen aan het bureau: je komt 's ochtends aan en vertrekt 's avonds.
 
-| Duur | Concentratie | Volpension |
-| --- | --- | --- |
-| 2 nachten, 3 dagen | 157 € | 187 € |
-| 3 nachten, 4 dagen | 220 € | 265 € |
-| 4 nachten, 5 dagen | 289 € | 349 € |
-| 5 nachten, 6 dagen | 352 € | 427 € |
+| Duur | Prijs |
+| --- | --- |
+| 2 nachten, 3 dagen | 112 € |
+| 3 nachten, 4 dagen | 160 € |
+| 4 nachten, 5 dagen | 214 € |
+| 5 nachten, 6 dagen | 262 € |
 
 De uiteindelijke prijs hangt af van je data en je noden: Malau bevestigt je die. De coworking heeft 3 bureaus; vanaf 4 personen, of als je groep samen wil werken, voegen we [een zaal](/sejours/salles) toe aan je offerte.
 
@@ -81,15 +80,15 @@ De uiteindelijke prijs hangt af van je data en je noden: Malau bevestigt je die.
 
 #### Hoeveel kost een werkretraite bij Les 4 Sources?
 
-Van 157 € per persoon voor 2 nachten (bureau en middagmaal inbegrepen) tot 427 € voor 5 nachten in volpension.
+Van 112 € per persoon voor 2 nachten tot 262 € voor 5 nachten, kamer en bureau inbegrepen.
 
 #### Wanneer kan je komen?
 
 In de week: in het weekend zijn de kamers voorbehouden voor groepen.
 
-#### Welke maaltijden zijn voorzien?
+#### Zijn de maaltijden inbegrepen?
 
-Elke dag het middagmaal, en het avondmaal in volpension. Het ontbijt is niet inbegrepen: dat maak je zelf klaar in de gedeelde keuken. De maaltijden worden ter plaatse bereid, met vegetarische en glutenvrije opties. Laat ons je allergieën weten in het formulier.
+Nee: je maakt je maaltijden zelf klaar in de gedeelde keuken.
 
 #### Kan ik alleen of met een groep komen?
 

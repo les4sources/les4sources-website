@@ -2,7 +2,7 @@
 title: "Accommodation and venue hire rates"
 description: "Rates for the holiday houses, bedrooms, bivouac, venue hire and professional kitchen at Les 4 Sources in Yvoir."
 legacyPath: "/en/stays/rates"
-source: "32da9ed4fa1e"
+source: "fae3999d768d"
 coverAlt: "Accommodation and venue hire rates"
 ---
 
@@ -35,7 +35,7 @@ On your own, as a couple, with your family or in a small group, we welcome you *
 
 👉 To rent a bed or a bedroom, get in touch with us at [sejours@les4sources.be](mailto:sejours@les4sources.be).
 
-✍️ Coming to work in peace and quiet? The [work retreat](/sejours/retraite-de-travail) brings together a bedroom, a desk in the coworking space and meals, for 2 to 5 nights.
+✍️ Coming to work in peace and quiet? The [work retreat](/sejours/retraite-de-travail) brings together a bedroom and a desk in the coworking space, for 2 to 5 nights.
 
 ### Camping, in a campervan or motorhome ⛺️
 
@@ -120,7 +120,6 @@ Take Les 4 Sources by storm and hire the entire old farm!
 ## Other rates 💶
 
 - [Each activity page](/activites) includes the **price of that activity**
-- You’ll receive **the bakery**’s prices when your stay is confirmed
 - [Coworking](/coworking) is paid by the day or with a pack, from 15 € a day
 - Want to give someone a stay, a night at the bivouac or an activity? Discover [our gift vouchers](/bons-cadeaux), from 20 €
 - Organising a workshop? See sample prices per participant on [Host your workshop at Les 4 Sources](/organiser-un-stage)

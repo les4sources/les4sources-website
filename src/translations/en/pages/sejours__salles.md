@@ -3,7 +3,7 @@ title: "Our rooms and kitchen"
 seoTitle: "Multi-purpose rooms and professional kitchen in Yvoir"
 description: "Versatile, adaptable spaces for your private and business events, in an old barn glowing with the gentle warmth of natural materials."
 legacyPath: "/en/stays/venue-hire"
-source: "39343870d2a2"
+source: "f19a300a8c48"
 coverAlt: "The large hall at Les 4 Sources"
 ---
 
@@ -25,7 +25,7 @@ Our spaces can be combined as you wish with our professional kitchen and, of cou
 A **majestic hall** in the old Ahinvaux farm, with a bar behind which you’ll find crockery for 80 people. Ideal for a seminar, a conference, a big family meal or workshops around several tables.
 
 - 145 square metres, tiled floor
-- Open onto the entrance hall and the Les 4 Sources grocery shop
+- Open onto the entrance hall
 - From 30 to 80 people
 <!-- /columns -->
 

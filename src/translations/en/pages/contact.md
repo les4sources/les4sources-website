@@ -1,8 +1,8 @@
 ---
 title: "Contact us"
-description: "You can reach Les 4 Sources by email: general information, stays and bookings, and the bakery."
+description: "You can reach Les 4 Sources by email: general information, stays, accommodation, spaces and activities."
 legacyPath: "/en/contact"
-source: "5553d5862a23"
+source: "0962cf1cb2df"
 coverAlt: "Contact us"
 ---
 
@@ -16,10 +16,6 @@ For requests about **stays**, **accommodation**, **spaces** and **activities** a
 
 - ✉️ [sejours@les4sources.be](mailto:sejours@les4sources.be)
 - 📞 [+32 490 46 77 10](tel:+32490467710)
-
-## Bakery 🥖
-
-✉️ [boulangerie@les4sources.be](mailto:boulangerie@les4sources.be)
 
 ## Every email counts 💌
 

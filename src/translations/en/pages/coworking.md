@@ -2,7 +2,7 @@
 title: "Coworking in Yvoir, between Namur and Dinant"
 description: "Three equipped desks in a Natura 2000 clearing in Yvoir, 20 min from Namur and 10 min from Dinant. Packs of 1 to 20 days, from 15 € a day."
 legacyPath: "/en/coworking"
-source: "6e230f5e5fc5"
+source: "c1002c706676"
 coverAlt: "The Les 4 Sources coworking space"
 ---
 
@@ -66,7 +66,7 @@ Each pack is valid for 12 months. You book your days whenever you like, Monday t
 
 ## Need several days in a row? 🌙
 
-A thesis to finish, a book to write, a strategic plan to map out? Stay the night: room, desk and meals, for 2 to 5 nights.
+A thesis to finish, a book to write, a strategic plan to map out? Stay the night: room and desk, for 2 to 5 nights.
 
 <a class="button" href="/sejours/retraite-de-travail">Discover the work retreat</a>
 

@@ -3,7 +3,7 @@ title: "Schenk een stukje open plek in het bos"
 seoTitle: "Cadeaubon natuur in Yvoir, vlak bij Namen"
 description: "Schenk een nacht in een vakantiewoning, een bivak of een ontmoeting met onze 24 ezels in Yvoir, bij Namen. Online cadeaubon vanaf 20 €, 2 jaar geldig."
 legacyPath: "/nl/cadeaubonnen"
-source: "298596692e32"
+source: "894de25455a7"
 coverAlt: "Zonsopgang boven de berijpte open plek van Les 4 Sources"
 ---
 
@@ -22,7 +22,7 @@ Een nacht in de vakantiewoning, een bivak onder de bomen of twee uur met onze ku
 
 <!-- column width="50%" -->
 
-Een open plek van 15 hectare in Natura 2000-gebied, een microboerderij, een kudde van 24 ezels en zuurdesembrood gebakken in een houtoven. Vijf gezinnen wonen hier en ontvangen je.
+Een open plek van 15 hectare in Natura 2000-gebied, een microboerderij en een kudde van 24 ezels. Vijf gezinnen wonen hier en ontvangen je.
 
 Je cadeau steunt een plek die gedragen wordt door een stichting, op 20 minuten van Namen, 10 minuten van Dinant en 1.30 u van Brussel.
 

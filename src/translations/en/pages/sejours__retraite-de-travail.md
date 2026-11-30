@@ -1,14 +1,14 @@
 ---
 title: "Work and writing retreat in Yvoir"
-description: "2 to 5 nights to write, finish your thesis or map out a plan: room, desk and meals in a woodland clearing in Yvoir, between Namur and Dinant."
+description: "2 to 5 nights to write, finish your thesis or map out a plan: room and coworking desk in a woodland clearing in Yvoir, between Namur and Dinant."
 legacyPath: "/en/stays/work-retreat"
-source: "f571096cfab4"
+source: "536cd0fd21ac"
 coverAlt: "People walking along the path that leads to Les 4 Sources, in the valley"
 ---
 
-Two to five nights to move forward on what matters: your thesis, your book, your strategic plan, your next training course. A room, a desk, your meals, and the forest all around.
+Two to five nights to move forward on what matters: your thesis, your book, your strategic plan, your next training course. A room, a desk, and the forest all around.
 
-**On your own or 2 to 6 of you · 2 to 5 nights, on weekdays · from 157 € per person, desk and meals included**
+**On your own or 2 to 6 of you · 2 to 5 nights, on weekdays · from 112 € per person, desk included**
 
 <a class="button" href="#request-your-dates-">Request my dates</a> <a class="button" href="/coworking">Just a quiet day?</a>
 
@@ -32,7 +32,6 @@ For one person or a small group of 2 to 6 who want to cut themselves off from th
 
 - **Your room**, on weekdays, with the shared living spaces (lounge and kitchen).
 - **A desk in the coworking space** every day of your retreat: 24" screen, Ethernet cable, WiFi, printer.
-- **Lunch**, or lunch and dinner on full board, prepared on site with local and organic produce.
 - **Tea and coffee** at the bar.
 - **A breather every day**: the trails starting from the site, the donkeys, the south-facing terrace.
 <!-- /columns -->
@@ -44,11 +43,11 @@ For one person or a small group of 2 to 6 who want to cut themselves off from th
 | 7:30 | You open the shutters onto the clearing and have breakfast at your own pace in the shared kitchen. |
 | 8:30 | Your desk is waiting: screen, coffee, silence. Three hours for the hardest task of the day. |
 | 11:30 | Ten minutes on the south-facing terrace, without your phone. |
-| 12:30 | A meal prepared on site, without having to think about it. |
+| 12:30 | Lunch break, in the shared kitchen. |
 | 13:30 | Your breather for the day: a loop along the trails, or some time with the micro-farm's donkeys. You come back with a clear head. |
 | 14:30 | Proofreading, writing, formatting: the work that goes better after a walk. |
 | 18:00 | You close your laptop. A drink at the country bar, if you feel like it. |
-| 19:00 | Dinner (on full board) or the shared kitchen, then a quiet night. |
+| 19:00 | Dinner in the shared kitchen, then a quiet night. |
 
 <!-- columns -->
 <!-- column width="50%" -->
@@ -66,14 +65,14 @@ For one person or a small group of 2 to 6 who want to cut themselves off from th
 
 ## Your prices 💶
 
-Per person (over 12). **Focus**: room, desk and lunch. **Full board**: the same, plus dinner. A 3-night retreat includes 4 days at the desk: you arrive in the morning and leave in the evening.
+Per person (over 12): room and coworking desk. Meals are not included: you make them yourself in the shared kitchen. A 3-night retreat includes 4 days at the desk: you arrive in the morning and leave in the evening.
 
-| Length | Focus | Full board |
-| --- | --- | --- |
-| 2 nights, 3 days | 157 € | 187 € |
-| 3 nights, 4 days | 220 € | 265 € |
-| 4 nights, 5 days | 289 € | 349 € |
-| 5 nights, 6 days | 352 € | 427 € |
+| Length | Price |
+| --- | --- |
+| 2 nights, 3 days | 112 € |
+| 3 nights, 4 days | 160 € |
+| 4 nights, 5 days | 214 € |
+| 5 nights, 6 days | 262 € |
 
 The final price depends on your dates and your needs: Malau will confirm it. The coworking space has 3 desks; for more than 3 people, or if your group wants to work together, we add [a room](/sejours/salles) to your quote.
 
@@ -81,15 +80,15 @@ The final price depends on your dates and your needs: Malau will confirm it. The
 
 #### How much does a work retreat at Les 4 Sources cost?
 
-From 157 € per person for 2 nights (desk and lunch included) to 427 € for 5 nights on full board.
+From 112 € per person for 2 nights to 262 € for 5 nights, room and desk included.
 
 #### When can I come?
 
 On weekdays: at weekends the rooms are reserved for groups.
 
-#### Which meals are provided?
+#### Are meals included?
 
-Lunch every day, and dinner on full board. Breakfast is not included: you make it yourself in the shared kitchen. Meals are prepared on site, with vegetarian and gluten-free options. Tell us about any allergies in the form.
+No: you make your own meals in the shared kitchen.
 
 #### Can I come on my own or as a group?
 

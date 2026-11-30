@@ -2,7 +2,7 @@
 title: "Coworking in Yvoir, tussen Namen en Dinant"
 description: "Drie ingerichte bureaus op een open plek in Natura 2000-gebied in Yvoir, 20 min van Namen. Pakketten van 1 tot 20 dagen, vanaf 15 € per dag."
 legacyPath: "/nl/coworking"
-source: "6e230f5e5fc5"
+source: "c1002c706676"
 coverAlt: "De coworkingruimte van Les 4 Sources"
 ---
 
@@ -66,7 +66,7 @@ Elk pakket is 12 maanden geldig. Je plant je dagen wanneer je wilt, van maandag 
 
 ## Meerdere dagen na elkaar nodig? 🌙
 
-Een thesis om af te werken, een boek om te schrijven, een strategisch plan om uit te tekenen? Blijf hier slapen: kamer, bureau en maaltijden, van 2 tot 5 nachten.
+Een thesis om af te werken, een boek om te schrijven, een strategisch plan om uit te tekenen? Blijf hier slapen: kamer en bureau, van 2 tot 5 nachten.
 
 <a class="button" href="/sejours/retraite-de-travail">Ontdek de werkretraite</a>
 

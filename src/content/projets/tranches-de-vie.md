@@ -5,6 +5,9 @@ legacyPath: "/projets/tranches-de-vie"
 cover: "../../assets/migration/projets__tranches-de-vie/01-20251115_100710_856d96c6.jpg"
 coverAlt: "Tranches de Vie"
 icon: "🍞"
+# Suspendu le 2026-11-30 (communication boulangerie arrêtée) : retirer ces deux lignes pour réactiver.
+archived: true
+noindex: true
 ---
 
 ### La boulangerie qui raconte une histoire ✨

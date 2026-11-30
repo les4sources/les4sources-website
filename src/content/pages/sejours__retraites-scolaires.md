@@ -60,6 +60,6 @@ Tu es au bon endroit ! Nous proposons des retraites et séjours scolaires incroy
 
 ## Du fun et des découvertes pour tous ! 🎒
 
-Artisanat (soudure à l’arc, objets en palettes ou en acier de récup’), cuisine et pizza party, découverte de la micro-ferme, des étoiles ou du projet, disc-golf, bain d’ânes… Chaque activité s’organise sur demande ou en saison.
+Artisanat (soudure à l’arc, objets en palettes ou en acier de récup’), cuisine, découverte de la micro-ferme, des étoiles ou du projet, disc-golf, bain d’ânes… Chaque activité s’organise sur demande ou en saison.
 
 <a class="button" href="/catalogue">Le catalogue des activités</a>

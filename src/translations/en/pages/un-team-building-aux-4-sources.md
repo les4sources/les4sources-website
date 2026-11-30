@@ -2,7 +2,7 @@
 title: "A team building day at Les 4 Sources?"
 description: "We open our doors for a team building day that makes a change from the usual days in a conference room, in the green setting of Yvoir."
 legacyPath: "/en/team-building"
-source: "a73a6aab9977"
+source: "0ed3bc04f1e2"
 ---
 
 > Planning instead some time for work and reflection with your team? → [A green offsite at Les 4 Sources](/sejours/mises-au-vert)
@@ -46,7 +46,7 @@ No fuss, nothing superfluous: just what it takes for your team to leave with a s
 
 ## Workshops to share with colleagues 👩🏻‍💼
 
-Pizza or camembert party in the wood-fired oven, cooking workshops, making firelighters, presentation of cycle-based governance, tree climbing, disc golf, donkey bathing… Each workshop is organised on request, in season, or is always available.
+Cooking workshops, making firelighters, presentation of cycle-based governance, tree climbing, disc golf, donkey bathing… Each workshop is organised on request, in season, or is always available.
 
 <a class="button" href="/catalogue">The activity catalogue</a>
 

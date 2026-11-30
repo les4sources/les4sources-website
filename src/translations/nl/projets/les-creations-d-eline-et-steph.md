@@ -2,7 +2,7 @@
 title: "Les Créations d’Eline & Steph"
 description: "Les Créations d’Eline & Steph, bij Les 4 Sources in Yvoir: juwelen, etuis, notitieboekjes en beschilderde kiezelstenen."
 legacyPath: "/nl/projecten/les-creations-d-eline-et-steph"
-source: "36238ac1b99a"
+source: "6c9732346a2d"
 coverAlt: "Kiezelstenen beschilderd met blauwe, gouden en paarse mandala’s, uitgestald op een houten plank"
 ---
 
@@ -22,4 +22,4 @@ Armbanden, oorbellen, etuis en notitieboekjes: elke creatie wordt met de hand ge
 
 ## Waar vind je ze?
 
-De creaties van Eline en Steph zijn hier ter plaatse te koop, in de kruidenierszaak, en soms op een paar markten.
+De creaties van Eline en Steph zijn hier ter plaatse te koop, en soms op een paar markten.

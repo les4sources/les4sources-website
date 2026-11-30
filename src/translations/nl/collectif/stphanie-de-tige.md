@@ -1,17 +1,15 @@
 ---
 title: "Stéphanie de Tiège"
-description: "Stéphanie is de bakker - met haar project Tranches de Vie - en de kok van Les 4 Sources. Ze bakt levend brood en kookt inspirerende maaltijden."
+description: "Stéphanie de Tiège is een van de bewoners van Les 4 Sources in Yvoir."
 legacyPath: "/nl/collectief/stphanie-de-tige"
-source: "acc058c95b47"
+source: "7297019d2bd6"
 role: "Bewoner"
 ---
 
 <!-- columns -->
 <!-- column width="50%" -->
 
-Stéphanie is de bakker - met haar project *Tranches de Vie* - en de kok van Les 4 Sources. Ze bakt levend brood en kookt inspirerende maaltijden.
-
-→ [Tranches de Vie](https://tranchesdevie.les4sources.be)
+Stéphanie de Tiège is een van de bewoners van Les 4 Sources in Yvoir.
 
 ··· [stephanie@les4sources.be](mailto:stephanie@les4sources.be)
 

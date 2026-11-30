@@ -2,7 +2,7 @@
 title: "Time with family or friends at Les 4 Sources"
 description: "Holiday houses for up to 23 people, halls for large groups, the professional kitchen and workshops to enjoy with family or friends."
 legacyPath: "/en/stays/with-family-or-friends"
-source: "75bf80836c77"
+source: "c6dda4223d7b"
 coverAlt: "Time with family or friends at Les 4 Sources"
 ---
 
@@ -49,6 +49,6 @@ As the kitchens in the holiday houses aren't very big, the professional kitchen 
 
 ## Workshops to enjoy with family or friends 🎒
 
-Pizza or camembert party, cooking workshops, making firelighters or seed bombs, a visit to the micro-farm, tree climbing, disc golf, donkey bathing… Each activity is organised on request, in season, or is always available.
+Cooking workshops, making firelighters or seed bombs, a visit to the micro-farm, tree climbing, disc golf, donkey bathing… Each activity is organised on request, in season, or is always available.
 
 <a class="button" href="/catalogue">The activities catalogue</a>

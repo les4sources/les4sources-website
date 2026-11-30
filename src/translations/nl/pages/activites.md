@@ -2,7 +2,7 @@
 title: "Onze activiteiten"
 description: "Zin om van de gebaande paden af te wijken en je team, je vrienden of je familie een originele uitstap te bezorgen?"
 legacyPath: "/nl/activiteiten"
-source: "3bc8580e4125"
+source: "e95e1986ff6f"
 coverAlt: "Een groepsactiviteit bij Les 4 Sources"
 ---
 
@@ -16,8 +16,6 @@ De volgende activiteiten zijn beschikbaar en vraag je aan bij je reservering. Aa
 
 - [🍃 Een rondleiding langs het project van Les 4 Sources](/catalogue/decouverte-du-projet-des-4-sources)
 - [🫏 Ezelbad](/catalogue/temps-avec-le-troupeau-d-anes)
-- [🍕 Pizza Party voor groepen](/catalogue/pizza-ou-camembert-party)
-- [🧀 Camembert Party voor groepen](/catalogue/camembert-party)
 
 ## Op aanvraag 🖐🏻
 
@@ -37,8 +35,6 @@ De volgende activiteiten worden op aanvraag georganiseerd, afhankelijk van de be
 - [🐷 Bezoek aan de microboerderij voor toekomstige veehouders](/catalogue/visite-de-la-micro-ferme-pour-les-futurs-leveurs)
 - [🌀 Voorstelling van het bestuur in cycli](/catalogue/prsentation-de-la-gouvernance-par-cycle)
 - [🖐🏻 Samen klussen](/catalogue/chantier-participatif)
-- [🥖 Workshop zuurdesembrood](/catalogue/atelier-fabrication-de-pizza-1)
-- [🍕 Workshop pizza](/catalogue/atelier-pizza)
 - [🥧 Kookworkshops (zoet of hartig)](/catalogue/ateliers-cuisine-sucr-ou-sal)
 
 ## Alleen in het seizoen 🌤️
