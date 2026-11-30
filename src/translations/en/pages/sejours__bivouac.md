@@ -3,7 +3,7 @@ title: "Bivouac, campervans and motorhomes"
 seoTitle: "Bivouac, campervan and motorhome, Namur to Dinant"
 description: "Pitch your tent or hammock, or park your campervan in a Natura 2000 clearing in Yvoir, between Namur and Dinant. From 7,5 € a night."
 legacyPath: "/en/stays/bivouac"
-source: "26487007a006"
+source: "6e35612a23c6"
 coverAlt: "A tent pitched in the woods at Les 4 Sources"
 ---
 
@@ -41,7 +41,7 @@ Five households live on site: you're pitching your tent at people's home, not on
 Walking the GR 126 or cycling through the Meuse valley? Pitch your tent or hang your hammock in the woods, have a hot shower and set off again the next day.
 
 - **Tent or hammock** in the woods: 7,5 € a night per person, from April to October
-- **Travelling light?** We'll rent you a hammock, tarp and sleeping mat for 10 €
+- **Travelling light?** We'll rent you a hammock, tarp and sleeping mat for 10 € a night
 - **From Yvoir, Crupet or Bauche**, and through the Tricointe state forest
 - **Stage markers**: Jambes station → Les 4 Sources, 24.4 km via the GR 126; Les 4 Sources → Dinant station, 16.5 km; Yvoir station, 25 min by bike
 
@@ -91,7 +91,7 @@ No breakfast is delivered: bring your own coffee, or come and have one at the ba
 
 | | Tent or hammock | Hammock hire | Campervan or motorhome |
 | --- | --- | --- | --- |
-| **Price** | 7,5 € a night, per person | 10 € (hammock, tarp and sleeping mat) | 15 € a night, per vehicle |
+| **Price** | 7,5 € a night, per person | 10 € a night (hammock, tarp and sleeping mat) | 15 € a night, per vehicle |
 | **Included** | Toilets, showers and the terrace cooker | | Electric hook-up, toilets and showers |
 | **When** | From April to October | With your night in a hammock | All year round |
 

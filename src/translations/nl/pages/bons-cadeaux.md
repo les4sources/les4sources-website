@@ -3,7 +3,7 @@ title: "Schenk een stukje open plek in het bos"
 seoTitle: "Cadeaubon natuur in Yvoir, vlak bij Namen"
 description: "Schenk een nacht in een vakantiewoning, een bivak of een ontmoeting met onze 24 ezels in Yvoir, bij Namen. Online cadeaubon vanaf 20 €, 2 jaar geldig."
 legacyPath: "/nl/cadeaubonnen"
-source: "64402e29a509"
+source: "894de25455a7"
 coverAlt: "Zonsopgang boven de berijpte open plek van Les 4 Sources"
 ---
 
@@ -36,7 +36,7 @@ De bon heeft een waarde in euro, geen vaste inhoud: wie hem krijgt, kiest zelf w
 | Jouw bon | Een idee | De details |
 | --- | --- | --- |
 | **50 €** | Het [discgolf](/catalogue/initiation-au-disc-golf)materiaal voor een spelletje met het gezin of met vrienden | Huur: 50 € |
-| **50 €** | Twee nachten in een hangmat voor twee, materiaal inbegrepen, op het [bivak](/sejours/bivouac) | 2 nachten × 2 personen × 7,50 € + 2 hangmatkits à 10 € |
+| **50 €** | Een nacht in een hangmat voor twee, materiaal inbegrepen, op het [bivak](/sejours/bivouac) | 2 personen × 7,50 € + 2 hangmatkits à 10 € per nacht |
 | **100 €** | Een nacht in een kamer, op een weekdag, voor een gezin van vier | 2 volwassenen à 35 € + 2 kinderen van 3 tot 12 jaar à 15 € |
 | **150 €** | De [ontmoeting met de ezelkudde](/catalogue/temps-avec-le-troupeau-d-anes), tot 12 personen, en daarna een nacht in de tent voor vier | 120 € + 4 × 7,50 € |
 | **150 €** | Twee nachten in een kamer, op weekdagen, voor een koppel | 2 nachten × 2 × 35 € = 140 € |

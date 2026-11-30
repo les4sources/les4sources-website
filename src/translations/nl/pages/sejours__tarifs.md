@@ -2,7 +2,7 @@
 title: "Tarieven voor logies en zalen"
 description: "Tarieven voor de vakantiewoningen, kamers, het bivak, de zaalverhuur en de professionele keuken van Les 4 Sources in Yvoir."
 legacyPath: "/nl/verblijven/tarieven"
-source: "c8083df13aa3"
+source: "fae3999d768d"
 coverAlt: "Tarieven voor logies en zalen"
 ---
 
@@ -22,7 +22,7 @@ Kosten, schoonmaak en taksen inbegrepen. Zelf mee te brengen: beddengoed, badhan
 
 - Beddengoed voor een eenpersoonsbed: 10 €
 - Beddengoed voor een tweepersoonsbed: 20 €
-- Een kruiwagen brandhout (Chevêche en Grand-Duc): 10 €
+- Brandhout (Chevêche en Grand-Duc): één kruiwagen inbegrepen, daarna 10 € per kruiwagen
 - Hond: 50 €/verblijf en maximaal 2 honden
 
 ### Bedden en kamers, met toegang tot de gedeelde ruimtes 🛌
@@ -49,7 +49,7 @@ Alleen, met z’n tweeën, met het gezin of in een klein groepje: we ontvangen j
 ✔️ Buitenkeuken
 
 - 7,5 €/nacht/persoon
-- Huur van hangmat/tarp/isolatiematje: 10 €
+- Huur van hangmat/tarp/isolatiematje: 10 €/nacht
 
 <!-- column width="50%" -->
 

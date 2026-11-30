@@ -42,7 +42,7 @@ Cinq foyers vivent sur le lieu : tu poses ta tente chez des gens, pas dans un ca
 Tu marches sur le GR 126 ou tu roules dans la vallée de la Meuse ? Plante ta tente ou accroche ton hamac dans le bois, prends une douche chaude et repars le lendemain.
 
 - **Tente ou hamac** dans le bois : 7,5 € la nuit par personne, d'avril à octobre
-- **Tu voyages léger ?** On te loue hamac, tarp et matelas isolant pour 10 €
+- **Tu voyages léger ?** On te loue hamac, tarp et matelas isolant pour 10 € la nuit
 - **Depuis Yvoir, Crupet ou Bauche**, et par la forêt domaniale de Tricointe
 - **Étapes repères** : gare de Jambes → 4 Sources, 24,4 km par le GR 126 ; 4 Sources → gare de Dinant, 16,5 km ; gare d'Yvoir, 25 min à vélo
 
@@ -92,7 +92,7 @@ Pas de petit-déjeuner livré : prévois ton café, ou viens le prendre au bar.
 
 | | Tente ou hamac | Location de hamac | Van ou camping-car |
 | --- | --- | --- | --- |
-| **Prix** | 7,5 € la nuit, par personne | 10 € (hamac, tarp et matelas isolant) | 15 € la nuit, par véhicule |
+| **Prix** | 7,5 € la nuit, par personne | 10 € la nuit (hamac, tarp et matelas isolant) | 15 € la nuit, par véhicule |
 | **Compris** | Sanitaires et cuisinière de la terrasse | | Raccord électrique, sanitaires |
 | **Quand** | D'avril à octobre | Avec ta nuit en hamac | Toute l'année |
 
