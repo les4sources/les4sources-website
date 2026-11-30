@@ -1,28 +1,15 @@
 ---
-import { displayDescription } from "@lib/text";
-import { isPastEvent } from "@lib/events";
 import type { GetStaticPaths } from "astro";
-import { getCollection, render, type CollectionEntry } from "astro:content";
-import BaseLayout from "@layouts/BaseLayout.astro";
-import PageHero from "@components/ui/PageHero.astro";
-import Prose from "@components/ui/Prose.astro";
-import ReservationBand from "@components/ui/ReservationBand.astro";
-import SectionNav from "@components/ui/SectionNav.astro";
-import Temoignages from "@components/ui/Temoignages.astro";
-import ActivitesDuPublic from "@components/ui/ActivitesDuPublic.astro";
-import Section from "@components/ds/Section.astro";
+import { getCollection, type CollectionEntry } from "astro:content";
+import ContentPage from "@/views/ContentPage.astro";
 import { pathOf, visible } from "@lib/content";
 import { isReservedPath } from "@lib/routes";
-import { sectionOf } from "@lib/nav";
-import { PUBLICS_OF_PAGE } from "@lib/publics";
-import { breadcrumbs, campground, faqPage } from "@lib/seo";
-import { faqFromMarkdown } from "@lib/faq";
-import { site } from "@lib/site";
 
 /**
- * Attrape-tout des pages éditoriales. La route vient TOUJOURS du `legacyPath`
- * de l'entrée, jamais de son nom de fichier — c'est ce qui garantit que les
- * URLs du site actuel répondent à l'identique.
+ * Attrape-tout des pages éditoriales françaises. La route vient TOUJOURS du
+ * `legacyPath` de l'entrée, jamais de son nom de fichier — c'est ce qui
+ * garantit que les URLs du site actuel répondent à l'identique. Les versions
+ * NL et EN sont servies par src/pages/nl/ et src/pages/en/.
  */
 export const getStaticPaths: GetStaticPaths = async () => {
   const pages = visible(await getCollection("pages"));
@@ -40,159 +27,6 @@ interface Props {
 }
 
 const { entry } = Astro.props;
-const { Content } = await render(entry);
-const d = entry.data;
-
-/**
- * Colonne éditoriale à 760 px par défaut. Les pages qui portent des colonnes,
- * une grille tarifaire ou un embed pleine largeur (le calendrier Claudy des
- * disponibilités) prennent toute la largeur du site : les serrer les casserait.
- */
-const body = entry.body ?? "";
-const wide =
-  /<!--\s*(columns|mosaic)/.test(body) ||
-  /^[ \t]*\|/m.test(body) ||
-  /<table/i.test(body) ||
-  /embed-iframe|embed-tally|embed-form/.test(body);
-
-/**
- * Les pages qui vendent un séjour ou un espace se terminent toutes par la même
- * invitation à réserver : l'ancien site la copiait dans chaque page, le gabarit
- * la rend une fois. Les pages d'information (règles, conditions, coworking, qui
- * se réserve par e-mail) n'en ont pas.
- */
-const RESERVATION_PAGES = new Set([
-  "/sejours/hebergements-yvoir",
-  "/sejours/salles",
-  "/sejours/bivouac",
-  "/sejours/tarifs",
-  "/sejours/disponibilites",
-  "/sejours/sejours",
-  "/sejours/retraites-scolaires",
-  "/sejours/mises-au-vert",
-  "/sejours/en-famille-aux-4-sources",
-  "/anniversaire",
-  "/mariage-champetre",
-  "/un-team-building-aux-4-sources",
-  "/activites",
-]);
-const withReservation = RESERVATION_PAGES.has(pathOf(entry));
-
-/** Une page par public liste en bas les activités de son ou ses publics. */
-const publicsOfPage = PUBLICS_OF_PAGE[pathOf(entry)];
-
-/**
- * Une page de rubrique (À propos…) montre les autres pages de sa rubrique dans
- * une colonne de droite de 240 px ; le texte garde sa colonne de lecture, ou
- * la largeur restante pour une page à colonnes.
- */
-const section = sectionOf(pathOf(entry));
-
-// Fil d'Ariane dérivé du chemin réel (une page profonde = un fil d'Ariane).
-const segments = pathOf(entry).split("/").filter(Boolean);
-// Libellés des sections du site actuel ; à défaut, le segment est humanisé (majuscule, tirets → espaces).
-const CRUMB_LABELS: Record<string, string> = {
-  sejours: "Séjours",
-  "hebergements-yvoir": "Hébergements",
-  evenements: "Événements",
-  catalogue: "Catalogue",
-  collectif: "Collectif",
-  projets: "Projets",
-  "a-propos": "À propos",
-  agenda: "Agenda",
-};
-const humanise = (seg: string) => {
-  const s = seg.replace(/-/g, " ");
-  return s.charAt(0).toUpperCase() + s.slice(1);
-};
-const crumbs = [
-  { label: "Accueil", href: "/" },
-  ...segments.map((seg, i) => ({
-    label: i === segments.length - 1 ? d.title : (CRUMB_LABELS[seg] ?? humanise(seg)),
-    href: `/${segments.slice(0, i + 1).join("/")}`,
-  })),
-];
-
-const siteUrl = (Astro.site ?? new URL(site.url)).href.replace(/\/$/, "");
-// Les trois pages /agenda/… héritées de Super sont des événements de 2024 :
-// leur date (propriété Notion) s'affiche en sur-titre, et « a eu lieu » dit
-// qu'on ne s'y inscrit plus, même si le texte migré parle encore d'inscription.
-const agendaDate = pathOf(entry).startsWith("/agenda/") ? d.properties["Date (fr)"] : undefined;
-const agendaPast = agendaDate ? isPastEvent({ start: d.properties.Date }) : false;
-const eyebrow = agendaDate ? (agendaPast ? `${agendaDate} · a eu lieu` : agendaDate) : undefined;
-
-// Une section « Questions fréquentes » dans le corps devient un FAQPage.
-const faq = faqFromMarkdown(entry.body);
-const jsonld = [
-  ...(crumbs.length > 2 ? [breadcrumbs(crumbs.map((c) => ({ name: c.label, url: `${siteUrl}${c.href}` })))] : []),
-  ...(faq.length > 0 ? [faqPage(faq)] : []),
-  ...(pathOf(entry) === "/sejours/bivouac" ? [bivouacSchema()] : []),
-];
-
-/** Le bivouac est aussi un Campground : tarifs et équipements confirmés par Michael (2026-11-29). */
-function bivouacSchema() {
-  return campground({
-    name: "Bivouac, vans et camping-cars des 4 Sources",
-    description: d.description,
-    url: `${siteUrl}/sejours/bivouac`,
-    image: d.cover ? `${siteUrl}${d.cover.src}` : undefined,
-    amenities: ["Douche", "WC", "Électricité pour les vans", "Brasero"],
-    offers: [
-      { name: "Tente ou hamac", price: 7.5, unitText: "la nuit, par personne" },
-      { name: "Location de hamac, tarp et matelas isolant", price: 10, unitText: "la location" },
-      { name: "Van ou camping-car avec raccord électrique", price: 15, unitText: "la nuit, par véhicule" },
-    ],
-    petsAllowed: true,
-    checkinTime: "14:00",
-    checkoutTime: "12:00",
-  });
-}
 ---
 
-<BaseLayout
-  title={d.seoTitle ?? d.title}
-  description={d.description}
-  ogImage={d.cover ?? d.ogImage}
-  noindex={d.noindex}
-  jsonld={jsonld}
->
-  <PageHero
-    title={d.title}
-    lead={displayDescription(d.description, d.generatedDescription)}
-    cover={d.cover}
-    coverAlt={d.coverAlt}
-    pole={d.pole}
-    eyebrow={eyebrow}
-    crumbs={crumbs}
-    narrow={!wide}
-  />
-
-  {
-    section ? (
-      <Section class="pt-10">
-        <div class="grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_240px] lg:gap-16">
-          <Prose width={wide ? "full" : "prose"}>
-            <Content />
-          </Prose>
-          <div>
-            <SectionNav section={section} current={pathOf(entry)} />
-          </div>
-        </div>
-      </Section>
-    ) : (
-      <Section narrow={!wide} class="pt-10">
-        {/* Les embeds sont rendus À LEUR PLACE dans le corps Markdown (voir
-            scripts/migrate/lib/transform.ts) — ne pas les répéter ici. */}
-        <Prose width={wide ? "full" : "prose"}>
-          <Content />
-        </Prose>
-      </Section>
-    )
-  }
-
-  {publicsOfPage && <ActivitesDuPublic {...publicsOfPage} />}
-
-  <Temoignages path={pathOf(entry)} />
-
-  {withReservation && <ReservationBand />}
-</BaseLayout>
+<ContentPage entry={entry} frPath={pathOf(entry)} />

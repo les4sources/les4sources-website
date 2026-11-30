@@ -171,6 +171,13 @@
     align-items: center;
     gap: 10px;
   }
+  /* Entre 1 080 et 1 180 px, les libellés néerlandais remplissent la barre :
+     le choix de langue reste dans le menu ☰. */
+  @media (min-width: 1080px) and (max-width: 1179.98px) {
+    .l4s-header-lang {
+      display: none;
+    }
+  }
   .l4s-header-portal {
     display: none;
   }

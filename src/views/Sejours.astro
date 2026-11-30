@@ -1,0 +1,329 @@
+---
+import { Image } from "astro:assets";
+import type { CollectionEntry } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Button from "@components/ds/Button.astro";
+import Card from "@components/ds/Card.astro";
+import Lead from "@components/ds/Lead.astro";
+import PoleTag from "@components/ds/PoleTag.astro";
+import Section from "@components/ds/Section.astro";
+import PageMenu from "@components/ui/PageMenu.astro";
+import ReservationBand from "@components/ui/ReservationBand.astro";
+import Temoignages from "@components/ui/Temoignages.astro";
+import Toc from "@components/sejours/Toc.astro";
+import PlanDuLieu from "@components/sejours/PlanDuLieu.astro";
+import { pick } from "@lib/i18n";
+import { localizer } from "@lib/translations";
+
+import cover from "@assets/migration/sejours/01-20240825_122817_01629579_-1.jpg";
+import hebergementsPhoto from "@assets/migration/sejours/02-5b02a02e-c20f-46c8-9763-bbe82859cff4.jpg";
+import sallesPhoto from "@assets/migration/sejours/03-DSC00960.jpg";
+import barPhoto from "@assets/migration/sejours/05-_G0A3514_-1.jpg";
+import boisPhoto from "@assets/migration/sejours/06-20250719_150904_3017005B_-1.jpg";
+import baladesPhoto from "@assets/migration/sejours/07-randonnees-yvoir.jpg";
+
+/**
+ * Le hub des séjours et locations (/sejours, /nl/verblijven, /en/stays),
+ * d'après `design/ui_kits/Sejours.jsx` : étiquette de pôle, titre, chapeau,
+ * sommaire collant à gauche et sections en cartes. Le texte français est celui
+ * de la page migrée, au mot près ; le néerlandais et l'anglais sont ceux de sa
+ * traduction (src/translations/<langue>/pages/sejours.md).
+ *
+ * `entry` est la page `pages` « /sejours », française ou traduite (fusionnée).
+ */
+interface Props {
+  entry: CollectionEntry<"pages">;
+}
+
+const { entry } = Astro.props;
+const locale = Astro.locals.locale;
+const href = await localizer(locale);
+const d = entry.data;
+// Une description fabriquée pour le référencement n'est pas du texte de page.
+const generatedDescription =
+  (d as { generatedDescription?: boolean }).generatedDescription === true;
+
+const t = pick(locale, {
+  fr: {
+    pole: "Séjours et locations",
+    hebergements: "Nos hébergements",
+    salles: "Nos salles et la cuisine",
+    bar: "Le Bar des 4 Sources",
+    bois: "Le bois des 4 Sources",
+    balades: "Les balades des 4 Sources",
+    services: "Nos autres services",
+    venir: "Alors, envie de venir aux 4 Sources ?",
+    tarifs: "Tarifs des hébergements et salles",
+    dispos: "Disponibilités",
+    demande: "Faire une demande de séjour",
+    menu: "Préparer ton séjour 🧭",
+    hebergementsText: [
+      "<b>2 hébergements</b> pour venir en famille, entre collègues ou entre ami·es jusqu’à 23 personnes. En semaine, des <b>chambres et lits</b> accessibles dès 35€ par personne (et même 15€ par enfant).",
+      "🏕️ À la belle saison, un <b>espace pour camper</b> seul·e ou en groupe de 25 personnes et des espaces pour poser un hamac.",
+    ],
+    sallesText: [
+      "<b>Des espaces polyvalents pour 10 à 80 personnes</b>, pour tes conférences, ateliers et autres événements enrichissants.",
+      "Notamment <b>notre petite salle</b>, idéale pour une journée de mise au vert, une formation, une réunion, un conseil d’administration ou un atelier en cercle.",
+    ],
+    barAlt: "La terrasse du bar des 4 Sources",
+    barText: [
+      "Notre magnifique terrasse plein sud et son tilleul centenaire, entourée de 360° de pleine nature, dispose d’un <a href=\"/le-bar-des-4-sources\">bar champêtre</a> ouvert du lever au coucher du soleil.",
+      "La terrasse <b>est un espace partagé par toutes les personnes de passage sur le lieu</b> (personnes hébergées, locataires de salles, participant·es à des activités, promeneur·euses).",
+      "Elle est accessible à pied, à cheval ou à vélo.",
+    ],
+    barLink: "Le bar des 4 Sources",
+    boisAlt: "Le bois des 4 Sources",
+    boisText: [
+      "Avec ta location, tu peux demander l’accès à notre petit bois privé de 1,5 hectare. Accessible par le sentier qui traverse nos prairies, il se trouve à 5 minutes à pied de ton logement. De quoi faire un feu de camp, réaliser des cabanes avec tes enfants, passer du temps en nature et te ressourcer.",
+      "Envoie un e-mail à <a href=\"mailto:sejours@les4sources.be\">sejours@les4sources.be</a> ou demande le jour même à la personne qui t’accueille s’il est accessible ou s’il y a déjà une activité qui s’y passe durant ton séjour.",
+    ],
+    baladesAlt: "Les balades au départ des 4 Sources",
+    baladesText: [
+      "Tu trouveras dans chaque gîte <b>un carnet de randonnées</b> pour explorer la région, que tu sois plus <i>« petite balade digestive »</i> entre deux activités ou <i>« challenge grande rando »</i>.",
+      "Adepte de la marche, tu peux aussi <a href=\"/a-propos/acces-ahinvaux\">rejoindre Les 4 Sources à pied</a> depuis la gare d’Yvoir ou de Godinne.",
+    ],
+    servicesList: [
+      "<b>Besoin de délicieux repas ?</b> Demande-nous notre listing de traiteurs partageant la philosophie des 4 Sources.",
+      "Sur demande, profite du four au feu de bois le mardi soir et le vendredi soir, après la cuisson des pains, et <b><a href=\"/catalogue/pizza-ou-camembert-party\">organise ta Pizza/Camembert Party</a></b> <b>🍕</b>",
+      "Un grand <b>barbecue</b> est à la disposition des locataires des espaces (hébergements et salles) sur la terrasse. Le matériel est disponible, mais il faut prévoir du charbon de bois.",
+    ],
+  },
+  nl: {
+    pole: "Verblijven en verhuur",
+    hebergements: "Onze logies",
+    salles: "Onze zalen en de keuken",
+    bar: "De bar van Les 4 Sources",
+    bois: "Het bos van Les 4 Sources",
+    balades: "De wandelingen van Les 4 Sources",
+    services: "Onze andere diensten",
+    venir: "Zin om naar Les 4 Sources te komen?",
+    tarifs: "Tarieven van de logies en zalen",
+    dispos: "Beschikbaarheid",
+    demande: "Een verblijf aanvragen",
+    menu: "Je verblijf voorbereiden 🧭",
+    hebergementsText: [
+      "<b>2 logies</b> om te komen met het gezin, met collega’s of met vrienden, tot 23 personen. Op weekdagen zijn er <b>kamers en bedden</b> vanaf 35€ per persoon (en zelfs 15€ per kind).",
+      "🏕️ In het mooie seizoen is er een <b>kampeerplek</b> voor jezelf of voor een groep tot 25 personen, en plekjes om een hangmat op te hangen.",
+    ],
+    sallesText: [
+      "<b>Polyvalente ruimtes voor 10 tot 80 personen</b>, voor je conferenties, workshops en andere verrijkende evenementen.",
+      "Vooral <b>onze kleine zaal</b> is ideaal voor een dagje offsite in het groen, een opleiding, een vergadering, een raad van bestuur of een workshop in een kring.",
+    ],
+    barAlt: "Het terras van de bar van Les 4 Sources",
+    barText: [
+      "Ons prachtige terras op het zuiden met zijn eeuwenoude linde, omringd door 360° pure natuur, heeft een <a href=\"/le-bar-des-4-sources\">landelijke bar</a> die open is van zonsopgang tot zonsondergang.",
+      "Het terras <b>wordt gedeeld door iedereen die op de plek langskomt</b> (gasten die hier overnachten, zaalhuurders, deelnemers aan activiteiten, wandelaars).",
+      "Je kunt er te voet, te paard of met de fiets naartoe.",
+    ],
+    barLink: "De bar van Les 4 Sources",
+    boisAlt: "Het bos van Les 4 Sources",
+    boisText: [
+      "Bij je huur kun je toegang vragen tot ons kleine privébos van 1,5 hectare. Je bereikt het via het pad door onze weiden, op 5 minuten wandelen van je logies. Ideaal om een kampvuur te maken, hutten te bouwen met je kinderen, tijd door te brengen in de natuur en op te laden.",
+      "Stuur een e-mail naar <a href=\"mailto:sejours@les4sources.be\">sejours@les4sources.be</a> of vraag op de dag zelf aan de persoon die je ontvangt of het bos toegankelijk is, of dat er al een activiteit plaatsvindt tijdens je verblijf.",
+    ],
+    baladesAlt: "Wandelingen vanuit Les 4 Sources",
+    baladesText: [
+      "In elke vakantiewoning vind je <b>een wandelboekje</b> om de streek te verkennen, of je nu eerder een <i>‘klein verteringswandelingetje’</i> tussen twee activiteiten wilt of een <i>‘grote wandeluitdaging’</i>.",
+      "Voor wandelliefhebbers: je kunt Les 4 Sources ook <a href=\"/a-propos/acces-ahinvaux\">te voet bereiken</a> vanaf het station van Yvoir of Godinne.",
+    ],
+    servicesList: [
+      "<b>Zin in heerlijke maaltijden?</b> Vraag ons onze lijst van traiteurs die de filosofie van Les 4 Sources delen.",
+      "Op aanvraag kun je de houtoven gebruiken op dinsdag- en vrijdagavond, na het bakken van de broden, en <b><a href=\"/catalogue/pizza-ou-camembert-party\">je eigen Pizza/Camembert Party organiseren</a></b> <b>🍕</b>",
+      "Op het terras staat een grote <b>barbecue</b> ter beschikking van wie de ruimtes huurt (logies en zalen). Het materiaal is er, maar je moet zelf houtskool meebrengen.",
+    ],
+  },
+  en: {
+    pole: "Stays and hire",
+    hebergements: "Our accommodation",
+    salles: "Our rooms and the kitchen",
+    bar: "The Les 4 Sources bar",
+    bois: "The Les 4 Sources woods",
+    balades: "Walks from Les 4 Sources",
+    services: "Our other services",
+    venir: "So, would you like to come to Les 4 Sources?",
+    tarifs: "Accommodation and room rates",
+    dispos: "Availability",
+    demande: "Request a stay",
+    menu: "Plan your stay 🧭",
+    hebergementsText: [
+      "<b>2 holiday houses</b> to come with family, colleagues or friends, up to 23 people. On weekdays, <b>bedrooms and beds</b> are available from 35€ per person (and even 15€ per child).",
+      "🏕️ In the warmer months, there is a <b>camping area</b> for you alone or a group of 25 people, and spots to hang a hammock.",
+    ],
+    sallesText: [
+      "<b>Multi-purpose spaces for 10 to 80 people</b>, for your conferences, workshops and other enriching events.",
+      "In particular <b>our small room</b>, ideal for a green away day, a training session, a meeting, a board meeting or a workshop in a circle.",
+    ],
+    barAlt: "The terrace of the Les 4 Sources bar",
+    barText: [
+      "Our beautiful south-facing terrace with its hundred-year-old lime tree, surrounded by 360° of open countryside, has a <a href=\"/le-bar-des-4-sources\">country bar</a> open from sunrise to sunset.",
+      "The terrace <b>is shared by everyone passing through</b> (guests staying here, people hiring rooms, activity participants, walkers).",
+      "You can reach it on foot, on horseback or by bike.",
+    ],
+    barLink: "The Les 4 Sources bar",
+    boisAlt: "The Les 4 Sources woods",
+    boisText: [
+      "With your booking, you can ask for access to our small private woodland of 1.5 hectares. Reached by the path across our meadows, it is a 5-minute walk from where you are staying. Perfect for a campfire, building dens with your children, spending time in nature and recharging.",
+      "Send an e-mail to <a href=\"mailto:sejours@les4sources.be\">sejours@les4sources.be</a> or ask the person welcoming you on the day whether it is open, or whether an activity is already taking place there during your stay.",
+    ],
+    baladesAlt: "Walks from Les 4 Sources",
+    baladesText: [
+      "In each holiday house you will find <b>a walking guide</b> to explore the area, whether you are more of a <i>“gentle after-lunch stroll”</i> between two activities or a <i>“big hike challenge”</i>.",
+      "Keen walkers can also <a href=\"/a-propos/acces-ahinvaux\">reach Les 4 Sources on foot</a> from Yvoir or Godinne station.",
+    ],
+    servicesList: [
+      "<b>Fancy delicious meals?</b> Ask us for our list of caterers who share the Les 4 Sources philosophy.",
+      "On request, enjoy the wood-fired oven on Tuesday and Friday evenings, after the bread is baked, and <b><a href=\"/catalogue/pizza-ou-camembert-party\">organise your own Pizza/Camembert Party</a></b> <b>🍕</b>",
+      "A large <b>barbecue</b> is available on the terrace for those hiring the spaces (accommodation and rooms). The equipment is there, but you need to bring charcoal.",
+    ],
+  },
+});
+
+/** Liens du corps (`<a href="/…">` des textes) : vers la page dans la langue de la page. */
+const html = (s: string) => s.replace(/href="(\/[^"]*)"/g, (_, p: string) => `href="${href(p)}"`);
+
+const toc = [
+  { label: t.hebergements, href: "#hebergements" },
+  { label: t.salles, href: "#salles" },
+  { label: t.bar, href: "#bar" },
+  { label: t.bois, href: "#bois" },
+  { label: t.balades, href: "#balades" },
+  { label: t.services, href: "#services" },
+  { label: t.venir, href: "#venir" },
+  { label: t.tarifs, href: href("/sejours/tarifs") },
+  { label: t.dispos, href: href("/sejours/disponibilites") },
+];
+
+/** Les pages à lire avant de réserver — leur titre et leur chapeau viennent des pages elles-mêmes. */
+const menuPaths = [
+  "/sejours/hebergements-yvoir",
+  "/sejours/salles",
+  "/sejours/bivouac",
+  "/sejours/tarifs",
+  "/sejours/disponibilites",
+  "/sejours/regles-du-lieu",
+  "/sejours/conditions",
+  "/activites",
+];
+---
+
+<BaseLayout
+  title={d.seoTitle ?? d.title}
+  description={d.description}
+  ogImage={d.cover ?? d.ogImage}
+  noindex={d.noindex}
+>
+  <Section narrow class="pb-6">
+    <PoleTag pole="hebergement" picto class="mb-4">{t.pole}</PoleTag>
+    <h1 class="mb-3 font-display text-h1 font-bold">{d.title}</h1>
+    {!generatedDescription && <Lead>{d.description}</Lead>}
+  </Section>
+
+  <Section class="pt-0">
+    <Image
+      src={cover}
+      alt={d.coverAlt ?? ""}
+      widths={[640, 960, 1440]}
+      sizes="(min-width: 1228px) 1180px, 100vw"
+      class="mb-12 block w-full rounded-photo"
+    />
+
+    <div class="grid grid-cols-1 items-start gap-12 lg:grid-cols-[220px_minmax(0,1fr)]">
+      <Toc items={toc} />
+
+      <div class="grid gap-16">
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+          <Card id="hebergements" surface="white" image={hebergementsPhoto} imageAlt={t.hebergements} imageAspect="16/10">
+            <h2 class="mb-3 font-display text-h3 font-bold">
+              <a href={href("/sejours/hebergements-yvoir")}>{t.hebergements}</a>
+            </h2>
+            {t.hebergementsText.map((p, i) => (
+              <p class:list={["font-body text-body", i > 0 && "mt-2.5"]} set:html={html(p)} />
+            ))}
+          </Card>
+
+          <Card id="salles" surface="white" image={sallesPhoto} imageAlt={t.salles} imageAspect="16/10">
+            <h2 class="mb-3 font-display text-h3 font-bold">
+              <a href={href("/sejours/salles")}>{t.salles}</a>
+            </h2>
+            {t.sallesText.map((p, i) => (
+              <p class:list={["font-body text-body", i > 0 && "mt-2.5"]} set:html={html(p)} />
+            ))}
+          </Card>
+        </div>
+
+        <div class="flex flex-wrap gap-3">
+          <Button variant="primary" href={href("/sejours/tarifs")}>{t.tarifs}</Button>
+          <Button variant="secondary" href={href("/sejours/disponibilites")}>{t.dispos}</Button>
+          <Button variant="secondary" href={href("/sejours/sejours")}>{t.demande}</Button>
+        </div>
+
+        <PlanDuLieu />
+
+        <section id="bar">
+          <h2 class="mb-6 font-display text-h2 font-bold">{t.bar}</h2>
+          <div class="grid grid-cols-1 items-center gap-8 md:grid-cols-2">
+            <Image
+              src={barPhoto}
+              alt={t.barAlt}
+              widths={[480, 720, 960]}
+              sizes="(min-width: 768px) 430px, 100vw"
+              class="block aspect-[4/3] w-full rounded-photo object-cover"
+            />
+            <div>
+              {t.barText.map((p, i) => (
+                <p class:list={["font-body text-body", i > 0 && "mt-2.5"]} set:html={html(p)} />
+              ))}
+              <p class="mt-4 font-body text-body">
+                <b><a href={href("/le-bar-des-4-sources")}>{t.barLink}</a></b>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="bois">
+          <h2 class="mb-6 font-display text-h2 font-bold">{t.bois}</h2>
+          {t.boisText.map((p, i) => (
+            <p class:list={["max-w-[68ch] font-body text-body", i > 0 && "mt-2.5"]} set:html={html(p)} />
+          ))}
+          <Image
+            src={boisPhoto}
+            alt={t.boisAlt}
+            widths={[640, 960, 1440]}
+            sizes="(min-width: 1024px) 880px, 100vw"
+            class="mt-6 block aspect-[16/9] w-full rounded-photo object-cover"
+          />
+        </section>
+
+        <section id="balades">
+          <h2 class="mb-6 font-display text-h2 font-bold">{t.balades}</h2>
+          <div class="grid grid-cols-1 items-center gap-8 md:grid-cols-2">
+            <Image
+              src={baladesPhoto}
+              alt={t.baladesAlt}
+              widths={[480, 720, 960]}
+              sizes="(min-width: 768px) 430px, 100vw"
+              class="block aspect-[4/3] w-full rounded-photo object-cover"
+            />
+            <div>
+              {t.baladesText.map((p, i) => (
+                <p class:list={["font-body text-body", i > 0 && "mt-2.5"]} set:html={html(p)} />
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="services">
+          <h2 class="mb-6 font-display text-h2 font-bold">{t.services}</h2>
+          <ul class="m-0 grid max-w-[68ch] list-disc gap-3 pl-6 font-body text-body">
+            {t.servicesList.map((item) => <li set:html={html(item)} />)}
+          </ul>
+        </section>
+        <PageMenu title={t.menu} paths={menuPaths} />
+      </div>
+    </div>
+  </Section>
+
+  <Temoignages path="/sejours" />
+
+  <ReservationBand id="venir" />
+</BaseLayout>

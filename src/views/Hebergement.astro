@@ -1,0 +1,230 @@
+---
+import { displayDescription } from "@lib/text";
+import { getCollection, render, type CollectionEntry } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import CardGrid, { type CardItem } from "@components/ui/CardGrid.astro";
+import Gallery from "@components/ui/Gallery.astro";
+import PageHero from "@components/ui/PageHero.astro";
+import Prose from "@components/ui/Prose.astro";
+import ReservationBand from "@components/ui/ReservationBand.astro";
+import Badge from "@components/ds/Badge.astro";
+import Section from "@components/ds/Section.astro";
+import { byPath, pathOf, visible } from "@lib/content";
+import { fill, pick } from "@lib/i18n";
+import { localize, routeMap, translatedEntries } from "@lib/translations";
+import { breadcrumbs } from "@lib/seo";
+import { site } from "@lib/site";
+
+/**
+ * Une page de la collection `hebergements` (gîte, chambre, photo, fiche de
+ * biodiversité), dans n'importe quelle langue. Arborescence imbriquée
+ * (gîte › chambre) : chaque niveau du chemin d'origine est préservé tel quel.
+ *
+ * `entry` est la page française ou sa traduction fusionnée
+ * (src/lib/translations.ts) ; `frPath` est toujours son chemin français : la
+ * structure (niveau, enfants, parent, fil d'Ariane) se lit sur lui.
+ */
+const BASE = "/sejours/hebergements-yvoir";
+
+interface Props {
+  entry: CollectionEntry<"hebergements">;
+  frPath: string;
+}
+
+const { entry, frPath } = Astro.props;
+const locale = Astro.locals.locale;
+const routes = await routeMap();
+const href = (path: string) => localize(routes, path, locale);
+const { Content } = await render(entry);
+const d = entry.data;
+
+const t = pick(locale, {
+  fr: {
+    home: "Accueil",
+    sejours: "Séjours",
+    hebergements: "Les hébergements",
+    capacity: "{n} personnes",
+    practical: "Infos pratiques",
+    spaces: "Les espaces 🛏️",
+    nature: "Biodiversité 🌿",
+  },
+  nl: {
+    home: "Home",
+    sejours: "Verblijven",
+    hebergements: "De logies",
+    capacity: "{n} personen",
+    practical: "Praktische info",
+    spaces: "De ruimtes 🛏️",
+    nature: "Biodiversiteit 🌿",
+  },
+  en: {
+    home: "Home",
+    sejours: "Stays",
+    hebergements: "Accommodation",
+    capacity: "{n} people",
+    practical: "Practical information",
+    spaces: "The spaces 🛏️",
+    nature: "Biodiversity 🌿",
+  },
+});
+
+const rest = frPath.slice(BASE.length + 1).split("/");
+// Un gîte est au premier niveau ; ce qui est plus profond est une pièce.
+const isLodging = rest.length === 1;
+
+/**
+ * Les pages de la collection dans la langue, chacune avec son chemin français.
+ * En NL/EN, seules les pages traduites : une pièce sans traduction n'est pas listée.
+ */
+const all: { fr: string; entry: CollectionEntry<"hebergements"> }[] =
+  locale === "fr"
+    ? visible(await getCollection("hebergements")).map((e) => ({ fr: pathOf(e), entry: e }))
+    : (await translatedEntries("hebergements", locale))
+        .filter((x) => x.source.data.draft !== true)
+        .map((x) => ({ fr: pathOf(x.source), entry: x.entry }));
+const at = (fr: string) => all.find((x) => x.fr === fr)?.entry;
+
+// Enfants DIRECTS seulement : `<ici>/<un-seul-segment>`. Sans ce garde-fou, les
+// chambres rangées sous une page intermédiaire (`…/la-hulotte-photos/…`)
+// remontaient une seconde fois dans « Les espaces ».
+const children = all
+  .filter(({ fr }) => fr.startsWith(`${frPath}/`) && !fr.slice(frPath.length + 1).includes("/"))
+  .map((x) => x.entry)
+  .sort((a, b) => a.data.title.localeCompare(b.data.title, locale));
+const parent = isLodging ? undefined : at(frPath.slice(0, frPath.lastIndexOf("/")));
+
+// Les fiches de faune et de flore (propriété Notion « Page : Biodiversité »)
+// vivent sous les gîtes sur l'ancien site : elles ne sont pas des pièces, elles
+// ont leur propre bloc sous « Les espaces ». La propriété est celle du français.
+const isBiodiversity = (c: CollectionEntry<"hebergements">) =>
+  c.data.properties.Page === "Biodiversité";
+
+const toItem = (c: CollectionEntry<"hebergements">): CardItem => ({
+  title: c.data.title,
+  href: pathOf(c),
+  // Une description fabriquée ne s'affiche pas : elle ne sert que le SEO.
+  description: displayDescription(c.data.description, c.data.generatedDescription),
+  icon: c.data.icon,
+  image: c.data.cover,
+});
+const childItems = children.filter((c) => !isBiodiversity(c)).map(toItem);
+const natureItems = children.filter(isBiodiversity).map(toItem);
+
+// Les pages pratiques réellement publiées — leur libellé vient de leur titre
+// (traduit en NL/EN ; à défaut de traduction, le titre et la page français).
+const pages = visible(await getCollection("pages"));
+const translatedPages = locale === "fr" ? [] : await translatedEntries("pages", locale);
+const practical = ["/sejours/tarifs", "/sejours/disponibilites", "/sejours/regles-du-lieu", "/sejours/conditions"]
+  .map((path) => {
+    const page = byPath(pages, path);
+    if (!page) return undefined;
+    const tr = translatedPages.find((x) => pathOf(x.source) === pathOf(page));
+    return { label: (tr?.entry ?? page).data.title, href: href(path) };
+  })
+  .filter((l): l is { label: string; href: string } => Boolean(l));
+
+// Fil d'Ariane : Accueil › Séjours › Les hébergements › (chaque niveau) › page.
+// Chaque niveau intermédiaire porte le titre de sa page, jamais un bout d'URL
+// (« photos des hbergements ») ; faute de page, le segment sert de repli.
+const crumbs = [
+  { label: t.home, href: href("/") },
+  { label: t.sejours, href: href("/sejours") },
+  { label: t.hebergements, href: href(BASE) },
+  ...rest.map((seg, i) => {
+    const frHref = `${BASE}/${rest.slice(0, i + 1).join("/")}`;
+    const label = i === rest.length - 1 ? d.title : (at(frHref)?.data.title ?? seg.replace(/-/g, " "));
+    return { label, href: href(frHref) };
+  }),
+];
+
+const siteUrl = (Astro.site ?? new URL(site.url)).href.replace(/\/$/, "");
+const jsonld = [breadcrumbs(crumbs.map((c) => ({ name: c.label, url: `${siteUrl}${c.href}` })))];
+---
+
+<BaseLayout
+  title={d.seoTitle ?? d.title}
+  description={d.description}
+  ogImage={d.cover ?? d.ogImage}
+  noindex={d.noindex}
+  jsonld={jsonld}
+>
+  <PageHero
+    title={d.title}
+    lead={displayDescription(d.description, d.generatedDescription)}
+    cover={d.cover}
+    coverAlt={d.coverAlt}
+    coverPosition={d.coverPosition}
+    pole={d.pole ?? (isBiodiversity(entry) ? "nature" : "hebergement")}
+    crumbs={crumbs}
+    narrow={!isLodging}
+  />
+
+  {
+    isLodging ? (
+      <Section class="pt-10">
+        <div class="grid gap-12 lg:grid-cols-[minmax(0,1fr)_280px]">
+          <div data-lightbox-scope>
+            {d.capacity && (
+              <p class="mb-6">
+                <Badge tone="teal">{fill(t.capacity, { n: d.capacity })}</Badge>
+              </p>
+            )}
+
+            <Prose width="full">
+              <Content />
+            </Prose>
+
+            {d.gallery.length > 0 && (
+              <Gallery images={d.gallery} alt={d.title} class="mt-12" />
+            )}
+          </div>
+
+          <aside class="h-fit lg:sticky lg:top-24">
+            <div class="rounded-photo bg-paper p-6">
+              <h2 class="font-display text-h4 font-bold">{t.practical}</h2>
+              <ul class="mt-4 flex list-none flex-col gap-3 p-0">
+                {practical.map((link) => (
+                  <li>
+                    <a href={link.href} class="font-ui text-ui font-semibold text-teal">
+                      {link.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </aside>
+        </div>
+
+        {childItems.length > 0 && (
+          <div class="mt-16">
+            <h2 class="mb-7 font-display text-h2 font-bold">{t.spaces}</h2>
+            <CardGrid items={childItems} />
+          </div>
+        )}
+
+        {natureItems.length > 0 && (
+          <div class="mt-16">
+            <h2 class="mb-7 font-display text-h2 font-bold">{t.nature}</h2>
+            <CardGrid items={natureItems} />
+          </div>
+        )}
+      </Section>
+    ) : (
+      <Section narrow class="pt-10">
+        <Prose width="full">
+          <Content />
+        </Prose>
+
+        {parent && (
+          <p class="mt-10">
+            <a href={pathOf(parent)} class="font-ui text-ui font-semibold text-teal">
+              ← {parent.data.title}
+            </a>
+          </p>
+        )}
+      </Section>
+    )
+  }
+
+  {isLodging && <ReservationBand />}
+</BaseLayout>

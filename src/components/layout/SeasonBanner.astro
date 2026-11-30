@@ -12,15 +12,21 @@
  * CSS, sans image ni script ; l'animation s'arrête si le visiteur a demandé
  * moins de mouvement.
  */
+import { pick } from "@lib/i18n";
+
 interface Props {
+  /** Chemin FRANÇAIS de la page (le bandeau se tait sur la page qu'il annonce, dans toutes les langues). */
   pathname: string;
 }
 
 const SEASON = {
   until: "2027-01-01T00:00:00+01:00",
   href: "/bons-cadeaux",
-  text: "Noël approche : offre une expérience nature aux 4 Sources",
-  cta: "Découvrir les bons cadeaux 🎁",
+  ...pick(Astro.locals.locale, {
+    fr: { text: "Noël approche : offre une expérience nature aux 4 Sources", cta: "Découvrir les bons cadeaux 🎁" },
+    nl: { text: "Kerstmis komt eraan: geef een natuurbeleving bij Les 4 Sources", cta: "Ontdek de cadeaubonnen 🎁" },
+    en: { text: "Christmas is coming: give a nature experience at Les 4 Sources", cta: "Discover our gift vouchers 🎁" },
+  }),
 };
 
 const { pathname } = Astro.props;

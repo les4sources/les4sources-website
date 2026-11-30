@@ -21,7 +21,7 @@ Contexte long : `ISA.md` (ce qu'il faut atteindre), `docs/CLAUDY.md` (contrat av
 - La route d'une page vient de son champ **`legacyPath`**, jamais de son nom de fichier.
 - **Ne jamais renommer un `legacyPath` publié.** Une URL qui change se traite par une règle 301 dans `public/_redirects`, jamais en éditant le champ.
 - Toute page dont l'URL figure dans `migration/urls.txt` doit répondre à l'identique. `seo:check` affiche le score de parité à chaque exécution.
-- Pas de préfixe de langue : le site est monolingue FR. `/sejours/tarifs`, jamais `/fr/sejours/tarifs`.
+- Le français reste à la racine, sans préfixe : `/sejours/tarifs`, jamais `/fr/sejours/tarifs`. Le néerlandais vit sous `/nl/` et l'anglais sous `/en/`, avec des adresses traduites (voir « Langues » plus bas).
 
 ## Design — les jetons sont la seule porte
 
@@ -51,6 +51,19 @@ Contexte long : `ISA.md` (ce qu'il faut atteindre), `docs/CLAUDY.md` (contrat av
 
 - **Rien d'inventé.** Chaque texte vient de la migration ou de Claudy. Pas de `lorem`, pas de `placeholder`, pas de faux témoignage, pas de fausse adresse — `seo:check` échoue sur ces marqueurs.
 - Une page vide vaut mieux qu'une page remplie de texte plausible.
+
+## Langues (FR, NL, EN)
+
+Michael, 2026-11-30 : tout le site existe en français, néerlandais (Flandre) et anglais (britannique), tutoiement partout.
+
+- **Le français est la source.** Une traduction vit dans `src/translations/<nl|en>/<collection>/`, au même chemin relatif que sa page française, et ne porte que ce qui se traduit (titre, description, corps, `legacyPath` traduit, quelques libellés). Le reste vient de la page française au build (`src/lib/translations.ts`).
+- Le MCP de E (`mcp-contenu/`) n'écrit que le français dans `src/content/` ; il ne voit pas `src/translations/`.
+- Chaque traduction porte `source`, l'empreinte du français traduit. Quand le français change, `seo:check` avertit (sans bloquer). Après avoir retraduit : `bun run i18n stamp <fichier>`. `bun run i18n` liste les traductions périmées.
+- Dans le Markdown traduit, les liens internes gardent le chemin français : le middleware les traduit. Les formulaires Tally passent à leur copie de la langue (`src/lib/forms.ts`).
+- Libellés d'interface : `pick(Astro.locals.locale, { fr, nl, en })` dans le composant même (`src/lib/i18n.ts`). Jamais de texte d'interface en dur hors de `pick`.
+- Pages à fichier dédié : la page est une vue de `src/views/` ; la route française la rend, et ses versions NL/EN sont déclarées dans `src/lib/localized/<domaine>.ts` (adresses des hubs : `STATIC_ROUTES`).
+- Une page sans traduction n'existe qu'en français ; les liens NL/EN vers elle mènent au français. Les événements passés et les textes saisis dans Claudy restent en français.
+- La typographie française (`src/lib/typo.ts`) ne s'applique qu'aux pages françaises.
 
 ## Claudy
 

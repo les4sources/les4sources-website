@@ -1,7 +1,7 @@
 #!/usr/bin/env bun
 /**
  * Garde-fou SEO/GEO — tourne sur le `dist/` produit par `astro build`.
- * Site monolingue FR : aucune notion de locale, aucun hreflang.
+ * Français à la racine, néerlandais sous /nl/, anglais sous /en/.
  *
  * Sort en code 1 dès qu'une ERREUR est trouvée. Les AVERTISSEMENTS s'affichent
  * sans bloquer — on vise quand même zéro.
@@ -16,6 +16,10 @@
  *  - aucune trace de l'ancien hébergement (images.spr.so, super.so, notion.site)
  *  - aucun faux contenu (lorem, placeholder)
  *  - liens internes : voir la note sur la fenêtre de migration plus bas
+ *  - langues : `<html lang>` conforme au chemin, hreflang réciproques vers des
+ *    pages qui existent, ancres (#…) d'une page NL/EN présentes sur la page
+ *  - traductions périmées (le français a changé depuis) : avertissement, jamais
+ *    bloquant — E publie le français sans attendre les traductions
  *
  * Usage : `astro build && bun run scripts/seo-check.ts`
  */
@@ -112,6 +116,9 @@ const migrationComplete = contractedUrls.size > 0 && [...contractedUrls].every((
 const pendingLinks = new Map<string, number>();
 
 const titles = new Map<string, string[]>();
+/** page → { hreflang → URL } annoncés par la page. */
+const hreflangs = new Map<string, Map<string, string>>();
+const LANG_OF = (path: string) => (path === "/nl" || path.startsWith("/nl/") ? "nl-BE" : path === "/en" || path.startsWith("/en/") ? "en" : "fr");
 const descs = new Map<string, string[]>();
 
 function linkOk(href: string): boolean {
@@ -185,6 +192,20 @@ for (const file of htmlFiles) {
     if (lower.includes(word)) err(page, `contenu factice détecté : « ${word} »`);
   }
 
+  // langue de la page, versions annoncées, ancres
+  const lang = html.match(/<html[^>]*\slang="([^"]+)"/)?.[1];
+  if (page !== "/404" && lang !== LANG_OF(page)) err(page, `<html lang="${lang}"> au lieu de "${LANG_OF(page)}"`);
+  const alts = new Map<string, string>();
+  for (const m of html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)) alts.set(m[1]!, m[2]!);
+  if (alts.size) hreflangs.set(page, alts);
+  if (LANG_OF(page) !== "fr") {
+    const ids = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => decode(m[1]!)));
+    for (const m of html.matchAll(/<a\b[^>]*\shref="#([^"]+)"/g)) {
+      const id = decode(m[1]!);
+      if (!ids.has(id)) err(page, `ancre introuvable sur la page → #${id}`);
+    }
+  }
+
   // liens internes
   const hrefs = [...html.matchAll(/<a\b[^>]*\shref=(["'])(.*?)\1/gi)].map((m) => decode(m[2]!));
   for (const h of [...new Set(hrefs)].filter((x) => !linkOk(x))) {
@@ -202,6 +223,30 @@ for (const file of htmlFiles) {
 // liens en attente de migration, agrégés
 for (const [target, count] of [...pendingLinks].sort((a, b) => b[1] - a[1])) {
   warn("(navigation)", `URL du contrat pas encore migrée, citée sur ${count} page(s) → ${target}`);
+}
+
+// hreflang : chaque version annoncée existe et annonce la page en retour
+for (const [page, alts] of hreflangs) {
+  for (const [lang, url] of alts) {
+    const target = new URL(url).pathname.replace(/\/+$/, "") || "/";
+    if (!pages.has(target)) {
+      err(page, `hreflang ${lang} vers une page absente → ${target}`);
+      continue;
+    }
+    if (lang === "x-default") continue;
+    const back = hreflangs.get(target);
+    if (![...(back?.values() ?? [])].some((u) => (new URL(u).pathname.replace(/\/+$/, "") || "/") === page))
+      err(page, `hreflang ${lang} → ${target} ne renvoie pas vers cette page`);
+  }
+}
+
+// traductions périmées : le français a changé depuis la traduction
+{
+  const out = Bun.spawnSync(["bun", "run", "scripts/i18n.ts"]).stdout.toString();
+  const stale = out.match(/^Traductions périmées : (\d+)/m)?.[1];
+  for (const line of out.split("\n").filter((l) => l.startsWith("  périmée ")))
+    warn(line.trim().split(/\s+/)[1]!, "traduction périmée : le français a changé, à retraduire puis `bun run i18n stamp <fichier>`");
+  if (stale === undefined) warn("(i18n)", "état des traductions illisible (scripts/i18n.ts)");
 }
 
 // doublons

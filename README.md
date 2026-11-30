@@ -14,7 +14,7 @@ Site statique du tiers-lieu **Les 4 Sources** (Domaine d'Ahinvaux, Yvoir). Il re
 | Runtime | bun uniquement, TypeScript uniquement |
 | Déploiement | conteneur Docker `bun build` → nginx |
 
-Le site est **monolingue français**, sans préfixe de langue : `/sejours/tarifs`, pas `/fr/sejours/tarifs`.
+Le site est **trilingue** : le français à la racine, sans préfixe (`/sejours/tarifs`, pas `/fr/sejours/tarifs`), le néerlandais sous `/nl/` et l'anglais sous `/en/`, avec des adresses traduites (`/en/stays/rates`). Les traductions vivent dans `src/translations/` ; `bun run i18n` liste celles que le français a rendues périmées (voir CLAUDE.md, « Langues »).
 
 ## Développement local
 

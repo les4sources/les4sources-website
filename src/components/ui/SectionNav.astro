@@ -4,6 +4,7 @@
  * ordinateur, collées sous l'en-tête pendant le défilement ; sous le texte
  * sur mobile. La page courante est marquée (`aria-current="page"`).
  */
+import { fill, pick } from "@lib/i18n";
 import type { NavGroup } from "@lib/nav";
 
 interface Props {
@@ -14,9 +15,10 @@ interface Props {
 
 const { section, current, class: className } = Astro.props;
 const here = current.replace(/\/+$/, "") || "/";
+const label = fill(pick(Astro.locals.locale, { fr: "Rubrique {title}", nl: "Rubriek {title}", en: "Section {title}" }), { title: section.title });
 ---
 
-<nav aria-label={`Rubrique ${section.title}`} class:list={["l4s-sectionnav", className]}>
+<nav aria-label={label} class:list={["l4s-sectionnav", className]}>
   <p class="l4s-overline mb-4">{section.title}</p>
   <ul class="m-0 list-none p-0">
     {

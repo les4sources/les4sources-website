@@ -3,21 +3,31 @@
  * Les activités d'un ou plusieurs publics, en bas de leur page (Michael, 2026-10-23) : la
  * grille se construit depuis le catalogue (`src/lib/publics.ts`), si bien
  * qu'une activité étiquetée pour ce public y apparaît sans retouche de la
- * page. Rien n'est rendu quand le public n'a aucune activité.
+ * page. Rien n'est rendu quand le public n'a aucune activité. Dans la langue
+ * de la page : en NL/EN, les fiches traduites (src/lib/catalogue.ts).
  */
 import Button from "@components/ds/Button.astro";
 import Section from "@components/ds/Section.astro";
 import CardGrid from "@components/ui/CardGrid.astro";
 import { catalogueItems } from "@lib/catalogue";
-import { PUBLICS, type PagePublics } from "@lib/publics";
+import { pick } from "@lib/i18n";
+import { publicLabel, publicSectionTitle, type PagePublics } from "@lib/publics";
+import { localizer } from "@lib/translations";
 
 type Props = PagePublics;
 
 const { publics, title } = Astro.props;
-const items = await catalogueItems(publics);
-const first = PUBLICS[publics[0]];
-const label = publics.map((p) => PUBLICS[p].label).join(" · ");
-const sectionTitle = title ?? first.sectionTitle;
+const locale = Astro.locals.locale;
+const href = await localizer(locale);
+const items = await catalogueItems(publics, locale);
+const first = publics[0];
+const label = publics.map((p) => publicLabel(p, locale)).join(" · ");
+const sectionTitle = title?.[locale] ?? publicSectionTitle(first, locale);
+const t = pick(locale, {
+  fr: { highlight: "activités", more: "Ces activités dans le catalogue" },
+  nl: { highlight: "Activiteiten", more: "Deze activiteiten in de catalogus" },
+  en: { highlight: "Activities", more: "These activities in the catalogue" },
+});
 ---
 
 {
@@ -26,13 +36,13 @@ const sectionTitle = title ?? first.sectionTitle;
       id="activites-du-public"
       overline={label}
       title={`${sectionTitle} 🎒`}
-      highlight="activités"
+      highlight={t.highlight}
       surface="paper"
     >
       <CardGrid items={items} poleHeader />
       <div class="mt-9 flex justify-center">
-        <Button variant="secondary" href={`/catalogue?pour=${first.slug}#activites`}>
-          Ces activités dans le catalogue
+        <Button variant="secondary" href={`${href("/catalogue")}?pour=${first}#activites`}>
+          {t.more}
         </Button>
       </div>
     </Section>

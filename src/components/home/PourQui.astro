@@ -2,10 +2,13 @@
 /**
  * PourQui — les sept publics des 4 Sources, chacun vers sa page (maquette du
  * 2026-10-22). Les photos sont les couvertures des pages visées ; les lignes
- * reprennent le texte de ces pages.
+ * reprennent le texte de ces pages. Libellés dans la langue de la page, liens
+ * vers la traduction de chaque page quand elle existe.
  */
 import Card from "@components/ds/Card.astro";
 import Section from "@components/ds/Section.astro";
+import { pick } from "@lib/i18n";
+import { localizer } from "@lib/translations";
 
 import famille from "@assets/migration/sejours__en-famille-aux-4-sources/01-gite_familial_yvoir_dinant.jpg";
 import amis from "@assets/migration/evenements__pizza-party-juin-2026/03-508613796_1023903979919038_8286032347514294983_n.jpg";
@@ -15,60 +18,65 @@ import mariage from "@assets/migration/mariage-champetre/01-photo-4995726.jpg";
 import stages from "@assets/images/stages/img_8158.jpg";
 import bivouac from "@assets/migration/sejours__bivouac/02-Untitled.jpg";
 
-const publics = [
-  {
-    label: "Familles",
-    line: "Des gîtes jusqu’à 23 personnes et des ateliers à faire en famille",
-    href: "/sejours/en-famille-aux-4-sources",
-    image: famille,
-    alt: "Un gîte familial des 4 Sources",
+const locale = Astro.locals.locale;
+const href = await localizer(locale);
+
+const t = pick(locale, {
+  fr: {
+    overline: "Pour qui ?",
+    title: "Ce que les 4 Sources t’offrent",
+    highlight: "t’offrent",
+    famille: ["Familles", "Des gîtes jusqu’à 23 personnes et des ateliers à faire en famille", "Un gîte familial des 4 Sources"],
+    amis: ["Entre amis", "Pizza Party privée, anniversaire, bivouac sous les arbres", "Une Pizza Party entre amis devant le Bar des 4 Sources"],
+    ecoles: ["Écoles", "Des retraites scolaires en pleine nature", "Une retraite scolaire aux 4 Sources"],
+    equipes: ["Entreprises et associations", "Mises au vert et team buildings, de 6 à 23 personnes", "Une mise au vert aux 4 Sources"],
+    stages: ["Stages et formations", "Ton stage ou ta retraite, de 8 à 48 participant·es", "La petite salle des 4 Sources, chaises en cercle autour d’un tapis"],
+    bivouac: ["Bivouac et vans", "Une nuit en tente, en hamac ou en van, en pleine nature", "Une tente plantée dans le bois des 4 Sources"],
+    mariage: ["Futurs mariés", "Un mariage champêtre au cœur de la clairière", "Un mariage champêtre aux 4 Sources"],
   },
-  {
-    label: "Entre amis",
-    line: "Pizza Party privée, anniversaire, bivouac sous les arbres",
-    href: "/sejours/en-famille-aux-4-sources",
-    image: amis,
-    alt: "Une Pizza Party entre amis devant le Bar des 4 Sources",
+  nl: {
+    overline: "Voor wie?",
+    title: "Wat Les 4 Sources je te bieden heeft",
+    highlight: "te bieden heeft",
+    famille: ["Gezinnen", "Vakantiewoningen tot 23 personen en workshops om met het gezin te doen", "Een gezinsvakantiewoning van Les 4 Sources"],
+    amis: ["Met vrienden", "Privé-Pizza Party, verjaardag, bivak onder de bomen", "Een Pizza Party met vrienden voor de bar van Les 4 Sources"],
+    ecoles: ["Scholen", "Schoolverblijven midden in de natuur", "Een schoolverblijf bij Les 4 Sources"],
+    equipes: ["Bedrijven en verenigingen", "Offsites in het groen en teambuildings, van 6 tot 23 personen", "Een offsite in het groen bij Les 4 Sources"],
+    stages: ["Workshops en opleidingen", "Je workshop of retraite, van 8 tot 48 deelnemers", "De kleine zaal van Les 4 Sources, stoelen in een kring rond een tapijt"],
+    bivouac: ["Bivak en vans", "Een nacht in een tent, een hangmat of een van, midden in de natuur", "Een tent opgezet in het bos van Les 4 Sources"],
+    mariage: ["Toekomstige bruidsparen", "Een landelijke bruiloft in het hart van de open plek", "Een landelijke bruiloft bij Les 4 Sources"],
   },
-  {
-    label: "Écoles",
-    line: "Des retraites scolaires en pleine nature",
-    href: "/sejours/retraites-scolaires",
-    image: ecoles,
-    alt: "Une retraite scolaire aux 4 Sources",
+  en: {
+    overline: "Who is it for?",
+    title: "What Les 4 Sources has to offer you",
+    highlight: "to offer you",
+    famille: ["Families", "Holiday houses for up to 23 people and workshops to enjoy as a family", "A family holiday house at Les 4 Sources"],
+    amis: ["With friends", "Private Pizza Party, birthday, bivouac under the trees", "A Pizza Party with friends in front of the 4 Sources Bar"],
+    ecoles: ["Schools", "School trips in the heart of nature", "A school trip at Les 4 Sources"],
+    equipes: ["Companies and associations", "Green offsites and team buildings, for 6 to 23 people", "A green offsite at Les 4 Sources"],
+    stages: ["Workshops and training", "Your workshop or retreat, for 8 to 48 participants", "The small hall at Les 4 Sources, chairs in a circle around a rug"],
+    bivouac: ["Bivouac and vans", "A night in a tent, a hammock or a van, in the heart of nature", "A tent pitched in the woods at Les 4 Sources"],
+    mariage: ["Couples getting married", "A country wedding in the heart of the clearing", "A country wedding at Les 4 Sources"],
   },
-  {
-    label: "Entreprises et associations",
-    line: "Mises au vert et team buildings, de 6 à 23 personnes",
-    href: "/sejours/mises-au-vert",
-    image: equipes,
-    alt: "Une mise au vert aux 4 Sources",
-  },
-  {
-    label: "Stages et formations",
-    line: "Ton stage ou ta retraite, de 8 à 48 participant·es",
-    href: "/organiser-un-stage",
-    image: stages,
-    alt: "La petite salle des 4 Sources, chaises en cercle autour d’un tapis",
-  },
-  {
-    label: "Bivouac et vans",
-    line: "Une nuit en tente, en hamac ou en van, en pleine nature",
-    href: "/sejours/bivouac",
-    image: bivouac,
-    alt: "Une tente plantée dans le bois des 4 Sources",
-  },
-  {
-    label: "Futurs mariés",
-    line: "Un mariage champêtre au cœur de la clairière",
-    href: "/mariage-champetre",
-    image: mariage,
-    alt: "Un mariage champêtre aux 4 Sources",
-  },
-];
+});
+
+const publics = (
+  [
+    ["famille", "/sejours/en-famille-aux-4-sources", famille],
+    ["amis", "/sejours/en-famille-aux-4-sources", amis],
+    ["ecoles", "/sejours/retraites-scolaires", ecoles],
+    ["equipes", "/sejours/mises-au-vert", equipes],
+    ["stages", "/organiser-un-stage", stages],
+    ["bivouac", "/sejours/bivouac", bivouac],
+    ["mariage", "/mariage-champetre", mariage],
+  ] as const
+).map(([key, path, image]) => {
+  const [label, line, alt] = t[key] as [string, string, string];
+  return { label, line, href: href(path), image, alt };
+});
 ---
 
-<Section id="pour-qui" overline="Pour qui ?" title="Ce que les 4 Sources t’offrent" highlight="t’offrent" align="center">
+<Section id="pour-qui" overline={t.overline} title={t.title} highlight={t.highlight} align="center">
   <div class="l4s-snap-row sm:grid sm:grid-cols-3 sm:gap-5 lg:grid-cols-7">
     {
       publics.map((p) => (

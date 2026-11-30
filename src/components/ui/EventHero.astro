@@ -13,7 +13,8 @@ import Photo from "@components/ui/Photo.astro";
 import type { RemoteImage } from "@lib/remote-image";
 import Badge from "@components/ds/Badge.astro";
 import PoleTag from "@components/ds/PoleTag.astro";
-import { pole as resolvePole, type PoleSlug } from "@lib/poles";
+import { pole as resolvePole, poleCategory, type PoleSlug } from "@lib/poles";
+import { pick } from "@lib/i18n";
 
 interface Props {
   title: string;
@@ -32,7 +33,15 @@ interface Props {
 const { title, pole, tag, image, imageAlt = "", dateLine, soldOut = false, past = false } =
   Astro.props;
 
+const locale = Astro.locals.locale;
+const t = pick(locale, {
+  fr: { soldOut: "Complet !", past: "Passé" },
+  nl: { soldOut: "Volzet!", past: "Voorbij" },
+  en: { soldOut: "Full!", past: "Past" },
+});
 const p = resolvePole(pole);
+// En NL et EN, l'étiquette du pôle dans la langue (PoleTag la dit en français).
+const label = tag ?? (locale === "fr" ? undefined : poleCategory(p.slug, locale));
 // Le texte est en teal sur tous les aplats sauf le rouge (Surfaces.jsx).
 const onPanel = p.slug === "hebergement" ? "text-white" : "text-teal";
 const hasImage = Boolean(image);
@@ -59,10 +68,10 @@ const hasImage = Boolean(image);
 
   <div class:list={["l4s-event-hero-panel", p.classes.bg, onPanel]}>
     <div class="flex flex-wrap items-center gap-2">
-      {pole && (tag ? <PoleTag pole={p.slug}>{tag}</PoleTag> : <PoleTag pole={p.slug} />)}
+      {pole && (label ? <PoleTag pole={p.slug}>{label}</PoleTag> : <PoleTag pole={p.slug} />)}
       {/* Une fiche passée dit « Passé », jamais « Complet ! ». */}
-      {soldOut && !past && <Badge tone="danger">Complet !</Badge>}
-      {past && <Badge tone="neutral">Passé</Badge>}
+      {soldOut && !past && <Badge tone="danger">{t.soldOut}</Badge>}
+      {past && <Badge tone="neutral">{t.past}</Badge>}
     </div>
     <h1
       class="mt-3 font-display text-[clamp(26px,4.4vw,40px)] leading-[1.1] font-bold text-current"

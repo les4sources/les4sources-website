@@ -19,7 +19,10 @@ const SITE = process.env.SITE ?? "https://www.les4sources.be";
 /**
  * Retire du sitemap les pages qui se déclarent `noindex` : un sitemap qui
  * propose une page que la page elle-même refuse d'indexer envoie deux signaux
- * contraires aux moteurs. Tourne après @astrojs/sitemap, sur dist/.
+ * contraires aux moteurs. Ajoute aussi à chaque page ses versions FR, NL et EN
+ * (`xhtml:link hreflang`), lues dans les `<link rel="alternate">` que la
+ * page publie elle-même (src/components/seo/SEO.astro) : une seule source.
+ * Tourne après @astrojs/sitemap, sur dist/.
  * @returns {import("astro").AstroIntegration}
  */
 function sitemapWithoutNoindex() {
@@ -38,8 +41,16 @@ function sitemapWithoutNoindex() {
           if (!loc) continue;
           const path = new URL(loc).pathname.replace(/\/$/, "");
           const html = await readFile(`${root}${path.slice(1)}${path ? "/" : ""}index.html`, "utf8").catch(() => "");
-          if (/<meta name="robots" content="[^"]*noindex/.test(html)) out = out.replace(entry, "");
+          if (/<meta name="robots" content="[^"]*noindex/.test(html)) {
+            out = out.replace(entry, "");
+            continue;
+          }
+          const alternates = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"\s*\/?>/g)]
+            .map(([, lang, href]) => `<xhtml:link rel="alternate" hreflang="${lang}" href="${href}"/>`)
+            .join("");
+          if (alternates) out = out.replace(entry, entry.replace("</url>", `${alternates}</url>`));
         }
+        if (!out.includes('xmlns:xhtml=')) out = out.replace("<urlset ", '<urlset xmlns:xhtml="http://www.w3.org/1999/xhtml" ');
         await writeFile(file, out);
         // L'ancien site (Super) publiait son sitemap à /sitemap.xml, et la Search
         // Console le connaît sous cette adresse : on y sert l'index, sitemap valide.
@@ -58,9 +69,11 @@ export default defineConfig({
   // l'espace entre deux éléments en ligne. On garde la compression HTML d'Astro 6.
   compressHTML: true,
 
-  // PAS de bloc i18n : le site est monolingue FR et les URLs sont celles du site
-  // actuel, sans préfixe de langue (/sejours/tarifs, pas /fr/sejours/tarifs).
-  // Les URLs sont un contrat : cf. migration/urls.txt et le champ `legacyPath`.
+  // PAS de bloc i18n Astro : le français reste à la racine, aux URLs du site
+  // actuel (/sejours/tarifs, jamais /fr/sejours/tarifs) — elles sont un contrat,
+  // cf. migration/urls.txt et le champ `legacyPath`. Le néerlandais (/nl/…) et
+  // l'anglais (/en/…) ont des adresses traduites, que le routage i18n d'Astro
+  // ne sait pas produire : src/lib/translations.ts et src/pages/{nl,en}/.
 
   integrations: [
     // Toutes les URLs du site actuel sont dans le sitemap, sauf les pages

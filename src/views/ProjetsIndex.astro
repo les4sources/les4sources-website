@@ -1,0 +1,106 @@
+---
+import { displayDescription } from "@lib/text";
+import { render, type CollectionEntry } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import CardGrid, { type CardItem } from "@components/ui/CardGrid.astro";
+import PageHero from "@components/ui/PageHero.astro";
+import Prose from "@components/ui/Prose.astro";
+import Section from "@components/ds/Section.astro";
+import { listable, pathOf } from "@lib/content";
+import { pick } from "@lib/i18n";
+import { localize, localizedEntries, routeMap } from "@lib/translations";
+
+/**
+ * /projets, dans n'importe quelle langue — le texte migré coiffe la grille ;
+ * les fiches viennent de la collection typée `projets` (ou de ses traductions).
+ * `entry` est la page `/projets` ou sa traduction fusionnée.
+ */
+interface Props {
+  entry?: CollectionEntry<"pages">;
+}
+
+const { entry } = Astro.props;
+const locale = Astro.locals.locale;
+const routes = await routeMap();
+
+// Un corps migré vide ne produit pas de section vide (un blanc de 100 px sous le titre).
+const rendered = entry?.body?.trim() ? await render(entry) : undefined;
+const Content = rendered?.Content;
+
+// En NL/EN, seules les fiches traduites (src/lib/translations.ts).
+const projets = listable(await localizedEntries("projets", locale)).sort((a, b) =>
+  a.data.title.localeCompare(b.data.title, "fr"),
+);
+
+const items: CardItem[] = projets.map((p) => ({
+  title: p.data.title,
+  href: pathOf(p),
+  description: displayDescription(p.data.description, p.data.generatedDescription),
+  icon: p.data.icon,
+  pole: p.data.pole,
+  image: p.data.cover,
+}));
+
+const t = pick(locale, {
+  fr: {
+    home: "Accueil",
+    crumb: "Les projets",
+    title: "Les projets des 4 Sources",
+    description:
+      "Les projets qui se déploient sur le tiers-lieu des 4 Sources, à Yvoir : Semisto, la boulangerie, la ferronnerie et les autres.",
+    cards: "Les fiches projets 🎴",
+    empty: "Les fiches projets arrivent bientôt.",
+  },
+  nl: {
+    home: "Home",
+    crumb: "De projecten",
+    title: "De projecten van Les 4 Sources",
+    description:
+      "De projecten die zich ontplooien op de derde plek Les 4 Sources in Yvoir: Semisto, de bakkerij, de smederij en de andere.",
+    cards: "De projectfiches 🎴",
+    empty: "De projectfiches komen binnenkort.",
+  },
+  en: {
+    home: "Home",
+    crumb: "The projects",
+    title: "The Les 4 Sources projects",
+    description:
+      "The projects growing on the Les 4 Sources community space in Yvoir: Semisto, the bakery, the ironworks and the others.",
+    cards: "Project pages 🎴",
+    empty: "Project pages are coming soon.",
+  },
+});
+
+const title = entry?.data.title ?? t.title;
+const description = entry?.data.description ?? t.description;
+---
+
+<BaseLayout
+  title={entry?.data.seoTitle ?? title}
+  description={description}
+  ogImage={entry?.data.cover ?? entry?.data.ogImage}
+  noindex={entry?.data.noindex ?? false}
+>
+  <PageHero
+    title={title}
+    lead={displayDescription(entry?.data.description, entry?.data.generatedDescription)}
+    cover={entry?.data.cover}
+    coverAlt={entry?.data.coverAlt}
+    crumbs={[{ label: t.home, href: localize(routes, "/", locale) }, { label: t.crumb }]}
+  />
+
+  <Section title={t.cards}>
+    <CardGrid items={items} aspect="16/10" empty={t.empty} />
+    {
+      /* Le texte migré ne parle que des projets « sans fiche pour le moment » :
+         il vient après les fiches, pas avant. */
+      Content && (
+        <div class="mt-10">
+          <Prose width="full">
+            <Content />
+          </Prose>
+        </div>
+      )
+    }
+  </Section>
+</BaseLayout>

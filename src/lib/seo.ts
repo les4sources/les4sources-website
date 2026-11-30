@@ -302,6 +302,16 @@ const SECTION_SUFFIXES: [RegExp, string][] = [
   [/^\/catalogue\/./, "Activité aux 4 Sources"],
   [/^\/evenements\/./, "Événement aux 4 Sources"],
   [/^\/sejours\/hebergements-yvoir\/./, "Hébergements aux 4 Sources"],
+  [/^\/nl\/projecten\/./, "Een project van Les 4 Sources"],
+  [/^\/nl\/collectief\/./, "Het collectief van Les 4 Sources"],
+  [/^\/nl\/catalogus\/./, "Activiteit bij Les 4 Sources"],
+  [/^\/nl\/evenementen\/./, "Evenement bij Les 4 Sources"],
+  [/^\/nl\/verblijven\/logies-yvoir\/./, "Logies bij Les 4 Sources"],
+  [/^\/en\/projects\/./, "A Les 4 Sources project"],
+  [/^\/en\/collective\/./, "The Les 4 Sources collective"],
+  [/^\/en\/catalogue\/./, "Activity at Les 4 Sources"],
+  [/^\/en\/events\/./, "Event at Les 4 Sources"],
+  [/^\/en\/stays\/accommodation-yvoir\/./, "Stay at Les 4 Sources"],
 ];
 
 /** Titre nettoyé pour le document : sans emoji, espaces refermés. */

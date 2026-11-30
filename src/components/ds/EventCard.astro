@@ -22,18 +22,22 @@
  *
  * La carte remplit sa cellule (`h-full`) : dans une grille, toutes les cartes
  * d'une rangée ont la même hauteur, quelle que soit la longueur du titre.
+ *
+ * La langue est celle de la page (`Astro.locals.locale`) : badge « Complet ! »
+ * et étiquette du pôle la suivent ; titre et date arrivent déjà traduits.
  */
 import type { ImageMetadata } from "astro";
 import { getImage } from "astro:assets";
 import Badge from "./Badge.astro";
 import Card from "./Card.astro";
 import PoleTag from "./PoleTag.astro";
-import type { PoleSlug } from "@lib/poles";
+import { pick } from "@lib/i18n";
+import { poleCategory, type PoleSlug } from "@lib/poles";
 import { isRemoteImage, type RemoteImage } from "@lib/remote-image";
 
 interface Props {
   title: string;
-  /** Date déjà formatée en français ("samedi 12 septembre"). */
+  /** Date déjà formatée dans la langue de la page ("samedi 12 septembre"). */
   date: string;
   pole?: PoleSlug;
   image?: ImageMetadata | RemoteImage | string;
@@ -58,6 +62,8 @@ const {
 } = Astro.props;
 
 const Heading = headingLevel === 4 ? "h4" : "h3";
+const locale = Astro.locals.locale;
+const t = pick(locale, { fr: { soldOut: "Complet !" }, nl: { soldOut: "Volzet!" }, en: { soldOut: "Full!" } });
 
 // La photo est rendue ici plutôt que par Card : un `alt=""` passé en
 // expression sortirait en attribut nu (`alt`), écrit en toutes lettres il
@@ -117,8 +123,8 @@ const plain = typeof image === "string" ? image : undefined;
     ) : null
   }
   <div class="mb-2.5 flex flex-wrap items-center gap-2">
-    <PoleTag pole={pole} />
-    {soldOut && <Badge tone="danger">Complet !</Badge>}
+    {locale === "fr" ? <PoleTag pole={pole} /> : <PoleTag pole={pole}>{poleCategory(pole, locale)}</PoleTag>}
+    {soldOut && <Badge tone="danger">{t.soldOut}</Badge>}
   </div>
 
   <Heading class="mb-1.5 font-display text-h4 font-bold">

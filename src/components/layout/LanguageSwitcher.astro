@@ -1,0 +1,219 @@
+---
+/**
+ * Sélecteur de langue : FR · NL · EN. Chaque lien mène à la même page dans
+ * l'autre langue ; une page sans traduction mène à l'accueil de cette langue
+ * (jamais à une 404). La langue courante n'est pas un lien.
+ *
+ * `compact` (en-tête) : un bouton rond à globe, de la taille du ☰, qui déplie
+ * les trois langues — la barre n'a pas la place pour trois codes côte à côte
+ * à côté des libellés néerlandais. Sinon (menu, pied de page) : les trois
+ * codes en ligne.
+ */
+import { HTML_LANG, LOCALES, LOCALE_NAME, pick } from "@lib/i18n";
+import { alternatesOf, localize, routeMap } from "@lib/translations";
+
+interface Props {
+  class?: string;
+  compact?: boolean;
+}
+
+const { class: className, compact = false } = Astro.props;
+const locale = Astro.locals.locale;
+const routes = await routeMap();
+const pathname = Astro.url.pathname.replace(/\/+$/, "") || "/";
+const alternates = alternatesOf(routes, pathname);
+const targets = LOCALES.map((l) => ({
+  locale: l,
+  href: l === locale ? undefined : (alternates[l] ?? localize(routes, "/", l)),
+}));
+const t = pick(locale, {
+  fr: { label: "Langue", choose: "Choisir la langue" },
+  nl: { label: "Taal", choose: "Taal kiezen" },
+  en: { label: "Language", choose: "Choose the language" },
+});
+---
+
+{
+  compact ? (
+    <details class:list={["l4s-lang-menu", className]} data-l4s-lang-menu>
+      <summary aria-label={`${t.choose} (${LOCALE_NAME[locale]})`} title={t.choose}>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="8.5" />
+          <path d="M3.5 12h17M12 3.5c2.4 2.5 3.6 5.3 3.6 8.5s-1.2 6-3.6 8.5M12 3.5C9.6 6 8.4 8.8 8.4 12s1.2 6 3.6 8.5" />
+        </svg>
+        <span class="l4s-lang-code">{locale.toUpperCase()}</span>
+      </summary>
+      <nav aria-label={t.label}>
+        <ul>
+          {targets.map((x) =>
+            x.href ? (
+              <li>
+                <a href={x.href} hreflang={HTML_LANG[x.locale]} lang={HTML_LANG[x.locale]}>
+                  {LOCALE_NAME[x.locale]}
+                </a>
+              </li>
+            ) : (
+              <li>
+                <span aria-current="true">{LOCALE_NAME[x.locale]}</span>
+              </li>
+            ),
+          )}
+        </ul>
+      </nav>
+    </details>
+  ) : (
+    <nav aria-label={t.label} class:list={["l4s-lang", className]}>
+      <ul>
+        {targets.map((x) => (
+          <li>
+            {x.href ? (
+              <a href={x.href} hreflang={HTML_LANG[x.locale]} lang={HTML_LANG[x.locale]} title={LOCALE_NAME[x.locale]}>
+                {x.locale.toUpperCase()}
+              </a>
+            ) : (
+              <span aria-current="true" title={LOCALE_NAME[x.locale]}>
+                {x.locale.toUpperCase()}
+              </span>
+            )}
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}
+
+<script>
+  // Le menu déplié se referme au clic ailleurs et sur Échap.
+  for (const menu of document.querySelectorAll<HTMLDetailsElement>("[data-l4s-lang-menu]")) {
+    document.addEventListener("click", (e) => {
+      if (menu.open && !menu.contains(e.target as Node)) menu.open = false;
+    });
+    menu.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && menu.open) {
+        menu.open = false;
+        menu.querySelector("summary")?.focus();
+      }
+    });
+  }
+</script>
+
+<style>
+  .l4s-lang ul {
+    display: flex;
+    align-items: center;
+    gap: 0.125rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .l4s-lang a,
+  .l4s-lang span {
+    display: inline-block;
+    border-radius: var(--radius-sm);
+    padding: 0.25rem 0.4rem;
+    font-family: var(--font-ui);
+    font-size: var(--text-small);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    line-height: 1;
+  }
+  .l4s-lang a {
+    color: var(--color-ink-soft);
+    text-decoration: none;
+    transition: color 150ms;
+  }
+  .l4s-lang a:hover {
+    color: var(--color-teal);
+    text-decoration: underline;
+    text-decoration-color: var(--color-highlight);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+  .l4s-lang span {
+    color: var(--color-teal);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+
+  /* ── Variante compacte (en-tête) ─────────────────────────────────── */
+  .l4s-lang-menu {
+    position: relative;
+  }
+  .l4s-lang-menu summary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    height: var(--control-h-md);
+    min-width: var(--control-h-md);
+    padding-inline: 8px;
+    border: 1.5px solid var(--color-line);
+    border-radius: var(--radius-pill);
+    background: var(--color-white);
+    color: var(--color-teal);
+    cursor: pointer;
+    list-style: none;
+    transition: border-color 150ms;
+  }
+  .l4s-lang-menu summary::-webkit-details-marker {
+    display: none;
+  }
+  .l4s-lang-menu summary:hover,
+  .l4s-lang-menu[open] summary {
+    border-color: var(--color-teal);
+  }
+  .l4s-lang-menu svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+  }
+  /* Le code de la langue courante : lu par les lecteurs d'écran via le libellé. */
+  .l4s-lang-code {
+    font-family: var(--font-ui);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  .l4s-lang-menu nav {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    z-index: 10;
+    min-width: 11rem;
+    padding: 6px;
+    border-radius: var(--radius-md);
+    background: var(--color-white);
+    box-shadow:
+      0 0 0 1px var(--color-line-soft),
+      var(--shadow-md);
+  }
+  .l4s-lang-menu ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .l4s-lang-menu a,
+  .l4s-lang-menu li > span {
+    display: block;
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+    color: var(--color-teal);
+    font-family: var(--font-ui);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.2;
+    text-decoration: none;
+  }
+  .l4s-lang-menu a:hover {
+    background: var(--color-surface);
+  }
+  .l4s-lang-menu li > span {
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+</style>
