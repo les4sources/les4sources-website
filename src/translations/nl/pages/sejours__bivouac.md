@@ -3,7 +3,7 @@ title: "Bivak, campervans en motorhomes"
 seoTitle: "Bivak, campervan en motorhome tussen Namen en Dinant"
 description: "Zet je tent of hangmat op, of parkeer je campervan op een Natura 2000-open plek in Yvoir, tussen Namen en Dinant. Vanaf 7,5 € per nacht."
 legacyPath: "/nl/verblijven/bivak"
-source: "871176c62c98"
+source: "7c0ca511b3ad"
 coverAlt: "Een tent tussen de bomen van het bos van Les 4 Sources"
 ---
 
@@ -41,7 +41,7 @@ Er wonen vijf gezinnen op het domein: je zet je tent op bij mensen thuis, niet o
 Wandel je de GR 126 of fiets je door de Maasvallei? Zet je tent op of hang je hangmat op in het bos, neem een warme douche en trek de volgende dag weer verder.
 
 - **Tent of hangmat** in het bos: 7,5 € per nacht per persoon, van april tot oktober
-- **Reis je licht?** We verhuren je een hangmat, tarp en isolatiemat voor 10 €
+- **Reis je licht?** We verhuren je een hangmat, tarp en isolatiemat voor 10 € per nacht
 - **Vanuit Yvoir, Crupet of Bauche**, en door het staatsbos van Tricointe
 - **Richtpunten voor je etappe**: station Jambes → Les 4 Sources, 24,4 km via de GR 126; Les 4 Sources → station Dinant, 16,5 km; station Yvoir, 25 min met de fiets
 
@@ -93,7 +93,7 @@ Er wordt geen ontbijt gebracht: neem je eigen koffie mee, of kom hem drinken in 
 
 | | Tent of hangmat | Huur van een hangmat | Campervan of motorhome |
 | --- | --- | --- | --- |
-| **Prijs** | 7,5 € per nacht, per persoon | 10 € (hangmat, tarp en isolatiemat) | 15 € per nacht, per voertuig |
+| **Prijs** | 7,5 € per nacht, per persoon | 10 € per nacht (hangmat, tarp en isolatiemat) | 15 € per nacht, per voertuig |
 | **Inbegrepen** | Sanitair en kookfornuis op het terras | | Elektriciteitsaansluiting, sanitair |
 | **Wanneer** | Van april tot oktober | Bij je nacht in de hangmat | Het hele jaar |
 

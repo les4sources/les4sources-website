@@ -2,7 +2,7 @@
 title: "Accommodation and venue hire rates"
 description: "Rates for the holiday houses, bedrooms, bivouac, venue hire and professional kitchen at Les 4 Sources in Yvoir."
 legacyPath: "/en/stays/rates"
-source: "482c1f1ab152"
+source: "32da9ed4fa1e"
 coverAlt: "Accommodation and venue hire rates"
 ---
 
@@ -22,7 +22,7 @@ Utilities, cleaning and taxes included. Please bring: bed linen, bath towels, te
 
 - Bed linen for a single bed: 10 €
 - Bed linen for a double bed: 20 €
-- A wheelbarrow of logs (Chevêche and Grand-Duc): 10 €
+- Logs (Chevêche and Grand-Duc): one wheelbarrow included, then 10 € per wheelbarrow
 - Dog: 50 €/stay, maximum 2 dogs
 
 ### Beds and bedrooms, with access to the shared spaces 🛌
@@ -49,7 +49,7 @@ On your own, as a couple, with your family or in a small group, we welcome you *
 ✔️ Outdoor kitchen
 
 - 7,5 €/night/person
-- Hammock/tarp/sleeping mat hire: 10 €
+- Hammock/tarp/sleeping mat hire: 10 €/night
 
 <!-- column width="50%" -->
 

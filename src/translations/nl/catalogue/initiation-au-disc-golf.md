@@ -2,7 +2,7 @@
 title: "Initiatie discgolf"
 description: "Ontdek discgolf, een boeiend spel dat de precisie van golf combineert met de geest van frisbee, en beleef een onvergetelijk moment met vrienden of familie…"
 legacyPath: "/nl/catalogus/initiatie-discgolf"
-source: "cdcf003d4438"
+source: "e28782c76c62"
 coverAlt: "Initiatie discgolf"
 ---
 
@@ -21,6 +21,8 @@ Na een korte uitleg over de regels van discgolf ben je klaar om eraan te beginne
 | **Duur van de activiteit** | **Tussen 5 en 15 personen** | Mee te brengen |
 | --- | --- | --- |
 | 2u30 | 16€/persoon | comfortabele kledij (voor buiten) |
+
+**Huur van het materiaal** voor een spelletje met het gezin of met vrienden: 50 €.
 
 > 💁 Voor meer info en om te reserveren, stuur ons een e-mail naar [contact@les4sources.be](mailto:contact@les4sources.be). **Zin om voor of na de activiteit ter plaatse te overnachten?** Ontdek [onze logies](/sejours/hebergements-yvoir)
 
