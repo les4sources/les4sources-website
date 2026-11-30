@@ -33,6 +33,8 @@ Après une brève introduction aux règles du disc-golf, tu seras prêt·e à te
 | --- | --- | --- |
 | 2h30 | 16€/personne | vêtements confortables (pour l’extérieur) |
 
+**Location du matériel** pour une partie en famille ou entre ami·es : 50 €.
+
 > 💁 Pour plus d’informations et pour réserver, envoie-nous un e-mail à [contact@les4sources.be](mailto:contact@les4sources.be). **Envie de loger sur place avant ou après l’activité ?** Découvre [nos hébergements](/sejours/hebergements-yvoir)
 
 ## D’autres activités à découvrir

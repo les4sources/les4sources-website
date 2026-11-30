@@ -22,7 +22,7 @@ Charges, nettoyage et taxes compris. À emporter avec toi : draps de lit, essuie
 
 - Draps de lit pour lit simple : 10 €
 - Draps de lit pour lit double : 20 €
-- Une brouette de bûches (Chevêche et Grand-Duc) : 10 €
+- Bûches (Chevêche et Grand-Duc) : une brouette incluse, puis 10 € la brouette
 - Chien : 50 €/séjour et maximum 2 chiens
 
 ### Lits et chambres, avec accès aux espaces partagés 🛌
@@ -49,7 +49,7 @@ Seul·e, en couple, en famille ou en petits groupes, nous t’accueillons **en s
 ✔️ Cuisine extérieure
 
 - 7,5 €/nuit/personne
-- Location hamac/tarp/matelas isolant : 10 €
+- Location hamac/tarp/matelas isolant : 10 €/nuit
 
 <!-- column width="50%" -->
 
