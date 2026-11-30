@@ -13,20 +13,27 @@
  * le focus au bouton ☰, le défilement de la page est verrouillé sans saut
  * (scrollbar-gutter dans global.css). En mouvement réduit, aucune glissade.
  */
-import { HEADER_CTA, footerGroups } from "@lib/nav";
+import { headerCta, footerGroups } from "@lib/nav";
+import { pick } from "@lib/i18n";
+import { localize, routeMap } from "@lib/translations";
+import LanguageSwitcher from "./LanguageSwitcher.astro";
 import { site } from "@lib/site";
 import { POLES, type PoleSlug } from "@lib/poles";
 import Button from "@components/ds/Button.astro";
 import PoleIcon from "@components/ds/PoleIcon.astro";
 
-const groups = footerGroups();
-/** Le picto de chaque rubrique : la famille de la charte qui lui correspond. */
-const PICTO: Record<string, PoleSlug> = {
-  Séjours: "hebergement",
-  "Aux 4 Sources": "convivialite",
-  Découvrir: "nature",
-  "À propos": "vie-collective",
-};
+const locale = Astro.locals.locale;
+const routes = await routeMap();
+const groups = footerGroups(locale, routes);
+const cta = headerCta(locale);
+/** Le picto de chaque rubrique (dans l'ordre du pied de page) : la famille de la charte qui lui correspond. */
+const PICTO: (PoleSlug | undefined)[] = ["hebergement", undefined, "nature", "vie-collective"];
+const t = pick(locale, {
+  fr: { dialog: "Menu du site", close: "Fermer le menu", portal: "Espace client", full: "Menu complet", home: "Accueil", bookings: "Réservations" },
+  nl: { dialog: "Websitemenu", close: "Menu sluiten", portal: "Klantenzone", full: "Volledig menu", home: "Home", bookings: "Reservaties" },
+  en: { dialog: "Site menu", close: "Close the menu", portal: "Customer area", full: "Full menu", home: "Home", bookings: "Bookings" },
+});
+const home = localize(routes, "/", locale);
 
 const current = Astro.url.pathname.replace(/\/+$/, "") || "/";
 const isCurrent = (path: string) => path === current;
@@ -38,25 +45,26 @@ const telHref = `tel:${site.phone.replace(/\s+/g, "")}`;
   class="l4s-menu"
   role="dialog"
   aria-modal="true"
-  aria-label="Menu du site"
+  aria-label={t.dialog}
   data-l4s-menu
   inert
 >
   <div class="l4s-menu-top">
-    <button type="button" class="l4s-menu-close" data-l4s-menu-close aria-label="Fermer le menu">
+    <button type="button" class="l4s-menu-close" data-l4s-menu-close aria-label={t.close}>
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <path d="M6 6l12 12M18 6 6 18" />
       </svg>
     </button>
-    <a href={site.portalUrl} rel="noopener" class="l4s-menu-portal">Espace client</a>
+    <a href={site.portalUrl} rel="noopener" class="l4s-menu-portal">{t.portal}</a>
+    <LanguageSwitcher class="l4s-menu-lang" />
   </div>
 
-  <nav aria-label="Menu complet" class="l4s-menu-body">
-    <a href="/" class="l4s-menu-home" aria-current={isCurrent("/") ? "page" : undefined}>Accueil</a>
+  <nav aria-label={t.full} class="l4s-menu-body">
+    <a href={home} class="l4s-menu-home" aria-current={isCurrent(home) ? "page" : undefined}>{t.home}</a>
 
     {
-      groups.map((group) => {
-        const slug = PICTO[group.title];
+      groups.map((group, i) => {
+        const slug = PICTO[i];
         return (
           <section class="l4s-menu-group">
             <h2 class="l4s-menu-heading">
@@ -87,9 +95,9 @@ const telHref = `tel:${site.phone.replace(/\s+/g, "")}`;
   </nav>
 
   <div class="l4s-menu-foot">
-    <Button variant="highlight" size="lg" href={HEADER_CTA.href} fullWidth>{HEADER_CTA.label}</Button>
+    <Button variant="highlight" size="lg" href={cta.href} fullWidth>{cta.label}</Button>
     <p>
-      Réservations : <a href={telHref}>{site.phone}</a><br />
+      {t.bookings}{locale === "fr" ? " :" : ":"} <a href={telHref}>{site.phone}</a><br />
       <a href={`mailto:${site.emailSejours}`}>{site.emailSejours}</a>
     </p>
   </div>

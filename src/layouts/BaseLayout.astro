@@ -11,6 +11,8 @@ import NewsletterBand from "@components/ds/NewsletterBand.astro";
 import { documentTitle as buildDocumentTitle, organization, tidyTitle } from "@lib/seo";
 import { site } from "@lib/site";
 import { lengthenDescription } from "@lib/text";
+import { HTML_LANG, pick } from "@lib/i18n";
+import { frenchPathOf } from "@lib/translations";
 
 interface Props {
   /** Titre de la page (`seoTitle ?? title` du contenu) — nettoyé et situé par `documentTitle()`. */
@@ -39,6 +41,10 @@ const {
 } = Astro.props;
 
 const pathname = Astro.url.pathname.replace(/\/+$/, "") || "/";
+const locale = Astro.locals.locale;
+/** Le chemin français de la page : les règles « sauf sur telle page » valent dans toutes les langues. */
+const frPath = await frenchPathOf(pathname);
+const t = pick(locale, { fr: { skip: "Aller au contenu" }, nl: { skip: "Naar de inhoud" }, en: { skip: "Skip to content" } });
 // <title> : sans emoji, suffixe de section ou de marque s'il tient en 60 caractères.
 // og:title : le titre nettoyé seul — les réseaux affichent déjà le nom du site.
 const docTitle = documentTitle ?? buildDocumentTitle(title, pathname);
@@ -55,7 +61,7 @@ const metaDescription = lengthenDescription(description, content);
 ---
 
 <!doctype html>
-<html lang="fr">
+<html lang={HTML_LANG[locale]}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -144,17 +150,17 @@ const metaDescription = lengthenDescription(description, content);
     <a
       href="#main"
       class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-md focus:bg-teal focus:px-4 focus:py-2 focus:text-cream"
-      >Aller au contenu</a
+      >{t.skip}</a
     >
     {/* La page entière glisse vers la droite quand le menu s'ouvre (MenuDrawer). */}
     <div class="l4s-page">
-      <SeasonBanner pathname={pathname} />
+      <SeasonBanner pathname={frPath} />
       <Header />
       <main id="main">
         <Fragment set:html={content} />
       </main>
       {/* La page /newsletter est le formulaire : pas de bande en double. */}
-      {pathname !== "/newsletter" && <NewsletterBand />}
+      {frPath !== "/newsletter" && <NewsletterBand />}
       <Footer />
     </div>
     <MenuDrawer />
@@ -190,7 +196,7 @@ const metaDescription = lengthenDescription(description, content);
           e.preventDefault();
           var frame = document.createElement("iframe");
           frame.src = link.getAttribute("data-yt");
-          frame.title = link.getAttribute("data-yt-title") || "Vidéo";
+          frame.title = link.getAttribute("data-yt-title") || (document.documentElement.lang === "fr" ? "Vidéo" : "Video");
           frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
           frame.allowFullscreen = true;
           frame.className = "yt-frame";

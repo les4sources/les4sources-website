@@ -5,9 +5,15 @@
 #
 # `pages` = les legacyPath où le témoignage s'affiche ; `home` = il fait partie
 # de la sélection de la page d'accueil.
+#
+# `quote_nl` / `quote_en` = traduction de la citation (NL de Flandre, EN
+# britannique), affichée sur les pages néerlandaises et anglaises ;
+# la signature reste celle d'origine.
 
 - id: olivier-focus-jardin-foret
   quote: "La semaine avec Semisto aux 4 Sources est riche en informations, partage de savoirs et d’expériences. Le travail que j’ai réalisé sur mon projet, accompagné des formateurs, m’a permis de revenir avec un plan relativement défini que j’ai de suite partagé avec ma famille. Convaincus, nous avons démarré la transformation avant l’hiver."
+  quote_nl: "De week met Semisto bij Les 4 Sources zit vol informatie en het delen van kennis en ervaringen. Het werk dat ik met de begeleiding van de opleiders aan mijn project heb gedaan, liet me terugkeren met een vrij duidelijk plan, dat ik meteen met mijn gezin heb gedeeld. Overtuigd zijn we nog voor de winter met de omvorming begonnen."
+  quote_en: "The week with Semisto at Les 4 Sources is rich in information and in sharing knowledge and experience. The work I did on my project, with the trainers alongside me, meant I came back with a fairly clear plan, which I shared with my family straight away. Convinced, we started the transformation before winter."
   author: "Olivier"
   newsletter: { campaign: 3, month: "2026-02" }
   pages:
@@ -16,6 +22,8 @@
 
 - id: anso-jo-halte-balade
   quote: "Merci pour ce lieu magique qui nous permet une douce halte sur notre balade !"
+  quote_nl: "Bedankt voor deze magische plek, waar we tijdens onze wandeling even zalig konden halt houden!"
+  quote_en: "Thank you for this magical place, which gave us a gentle stop on our walk!"
   author: "AnSo & Jo"
   newsletter: { campaign: 6, month: "2026-03" }
   home: true
@@ -25,6 +33,8 @@
 
 - id: delphine-groupe-formation
   quote: "Un moment magique pour tout le groupe de notre formation. Merci d'avoir pensé et concrétisé ce lieu qui était en résonance avec nos valeurs profondes."
+  quote_nl: "Een magisch moment voor de hele groep van onze opleiding. Bedankt om deze plek te bedenken en waar te maken, een plek die resoneerde met onze diepste waarden."
+  quote_en: "A magical time for our whole training group. Thank you for dreaming up and creating this place, which resonated with our deepest values."
   author: "Delphine & co"
   newsletter: { campaign: 7, month: "2026-04" }
   pages:
@@ -34,6 +44,8 @@
 
 - id: madeleine-logement-groupe
   quote: "Très chouette logement pour un groupe, propre, avec de l'espace pour que chacun s'y sente bien, mais aussi de beaux espaces pour se réunir tous ensemble. N'hésitez pas, allez-y !"
+  quote_nl: "Heel fijn verblijf voor een groep: proper, met ruimte zodat iedereen zich er goed voelt, maar ook met mooie ruimtes om allemaal samen te komen. Niet twijfelen, gewoon gaan!"
+  quote_en: "A really lovely place for a group: clean, with room for everyone to feel at ease, and lovely spaces to get together as well. Don't hesitate, go for it!"
   author: "Madeleine"
   newsletter: { campaign: 14, month: "2026-06" }
   home: true
@@ -43,6 +55,8 @@
 
 - id: team-odoo-anes
   quote: "Merci pour l'accueil chaleureux et la découverte de ce cadre magnifique ! Nous voilà ressourcés grâce à tout l'amour que les ânes ont à offrir ! Nous reviendrons !"
+  quote_nl: "Bedankt voor het warme onthaal en voor de ontdekking van deze prachtige omgeving! We zijn helemaal opgeladen dankzij alle liefde die de ezels te bieden hebben! We komen terug!"
+  quote_en: "Thank you for the warm welcome and for letting us discover this beautiful setting! We're recharged thanks to all the love the donkeys have to give! We'll be back!"
   author: "La team Odoo"
   newsletter: { campaign: 18, month: "2026-07" }
   home: true
@@ -53,6 +67,8 @@
 
 - id: martine-atelier-pizza
   quote: "Très belle matinée au vert avec l'équipe Brabant Hesbaye de la Fondation Rurale de Wallonie. Très contents d'avoir fait ensemble l'atelier Pizza !"
+  quote_nl: "Heel mooie ochtend in het groen met het team Brabant Hesbaye van de Fondation Rurale de Wallonie. Heel blij dat we samen de pizzaworkshop hebben gedaan!"
+  quote_en: "A lovely morning in the countryside with the Brabant Hesbaye team from the Fondation Rurale de Wallonie. Very happy to have done the pizza workshop together!"
   author: "Martine"
   newsletter: { campaign: 26, month: "2026-09" }
   pages:
@@ -62,6 +78,8 @@
 
 - id: institut-sainte-marie-huy
   quote: "Un tout grand merci pour l'accueil dans ce lieu incroyable. Merci d'avoir accueilli nos 18 ados. Ils repartent ressourcés et plus curieux qu'avant leur arrivée."
+  quote_nl: "Heel erg bedankt voor het onthaal op deze ongelooflijke plek. Bedankt om onze 18 tieners te ontvangen. Ze vertrekken opgeladen en nieuwsgieriger dan bij hun aankomst."
+  quote_en: "A huge thank you for welcoming us to this incredible place. Thank you for hosting our 18 teenagers. They are leaving recharged and more curious than when they arrived."
   author: "Amélie, Marie-Line et Aurélie, pour l'Institut Sainte-Marie Huy"
   newsletter: { campaign: 28, month: "2026-10" }
   pages:

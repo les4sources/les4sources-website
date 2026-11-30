@@ -13,6 +13,7 @@ import type { ImageMetadata } from "astro";
 import PoleIcon from "@components/ds/PoleIcon.astro";
 import PoleTag from "@components/ds/PoleTag.astro";
 import { isPole, pole as resolvePole } from "@lib/poles";
+import { pick } from "@lib/i18n";
 
 export interface CardItem {
   title: string;
@@ -49,13 +50,17 @@ interface Props {
 
 const { items, empty, aspect = "4/3", columns = 3, poleHeader = false, class: className } =
   Astro.props;
-
+const t = pick(Astro.locals.locale, {
+  fr: { empty: "Rien à afficher pour le moment." },
+  nl: { empty: "Voorlopig niets om te tonen." },
+  en: { empty: "Nothing to show for now." },
+});
 
 ---
 
 {
   items.length === 0 ? (
-    <p class="font-body text-ink-2">{empty ?? "Rien à afficher pour le moment."}</p>
+    <p class="font-body text-ink-2">{empty ?? t.empty}</p>
   ) : (
     <ul
       class:list={[

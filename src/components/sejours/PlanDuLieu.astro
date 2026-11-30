@@ -23,102 +23,232 @@ import terrassePhoto from "@assets/migration/sejours/05-_G0A3514_-1.jpg";
 import barPhoto from "@assets/migration/le-bar-des-4-sources/01-IMG_2199.jpg";
 import baladesPhoto from "@assets/migration/sejours/07-randonnees-yvoir.jpg";
 
-interface Spot {
-  id: string;
+import { pick } from "@lib/i18n";
+import { localizer } from "@lib/translations";
+
+type SpotId = "hebergements" | "salles" | "terrasse" | "bar" | "sentier" | "parking";
+
+interface SpotText {
   label: string;
-  /** Rectangle de l'étiquette dans la photo, en % : gauche, haut, largeur, hauteur. */
-  box: [number, number, number, number];
   paragraphs: string[];
-  photo?: ImageMetadata;
   photoAlt?: string;
-  href: string;
   cta: string;
 }
 
-const spots: Spot[] = [
-  {
-    id: "hebergements",
-    label: "Hébergements",
-    box: [37.6, 19.2, 12.6, 4.6],
-    paragraphs: [
-      "<b>2 hébergements</b> pour venir en famille, entre collègues ou entre ami·es jusqu’à 23 personnes. En semaine, des <b>chambres et lits</b> accessibles dès 35€ par personne (et même 15€ par enfant).",
-      "🏕️ À la belle saison, un <b>espace pour camper</b> seul·e ou en groupe de 25 personnes et des espaces pour poser un hamac.",
-    ],
-    photo: hebergementsPhoto,
-    photoAlt: "Nos hébergements",
-    href: "/sejours/hebergements-yvoir",
-    cta: "Nos hébergements",
-  },
-  {
-    id: "salles",
-    label: "Salles",
-    box: [71.8, 32.8, 6.6, 4.4],
-    paragraphs: [
-      "<b>Des espaces polyvalents pour 10 à 80 personnes</b>, pour tes conférences, ateliers et autres événements enrichissants.",
-      "Notamment <b>notre petite salle</b>, idéale pour une journée de mise au vert, une formation, une réunion, un conseil d’administration ou un atelier en cercle.",
-    ],
-    photo: sallesPhoto,
-    photoAlt: "Nos salles et la cuisine",
-    href: "/sejours/salles",
-    cta: "Nos salles et la cuisine",
-  },
-  {
-    id: "terrasse",
-    label: "Terrasse partagée",
-    box: [32.4, 41.6, 11.8, 3.6],
-    paragraphs: [
-      "La terrasse <b>est un espace partagé par toutes les personnes de passage sur le lieu</b> (personnes hébergées, locataires de salles, participant·es à des activités, promeneur·euses).",
-      "Elle est accessible à pied, à cheval ou à vélo.",
-    ],
-    photo: terrassePhoto,
-    photoAlt: "La terrasse du bar des 4 Sources",
-    href: "/sejours/regles-du-lieu",
-    cta: "Règles du lieu",
-  },
-  {
-    id: "bar",
-    label: "Bar des 4 Sources",
-    box: [47.9, 49.8, 11.2, 3.6],
-    paragraphs: [
-      "Notre magnifique terrasse plein sud et son tilleul centenaire, entourée de 360° de pleine nature, dispose d’un <b>bar champêtre</b> ouvert du lever au coucher du soleil.",
-    ],
-    photo: barPhoto,
-    photoAlt: "Le bar des 4 Sources",
-    href: "/le-bar-des-4-sources",
-    cta: "Le bar des 4 Sources",
-  },
-  {
-    id: "sentier",
-    label: "Sentier de randonnée",
-    box: [54.6, 58.9, 13.2, 3.6],
-    paragraphs: [
-      "Tu trouveras dans chaque gîte <b>un carnet de randonnées</b> pour explorer la région, que tu sois plus <i>« petite balade digestive »</i> entre deux activités ou <i>« challenge grande rando »</i>.",
-      "Télécharge notre carte de randonnées au départ des 4 Sources, avec des balades et randos adaptées aux familles et aux aventuriers.",
-    ],
-    photo: baladesPhoto,
-    photoAlt: "Les balades au départ des 4 Sources",
-    href: "/carte-de-balades-vallee-du-bocq",
-    cta: "Télécharger la carte",
-  },
-  {
-    id: "parking",
-    label: "Parking",
-    box: [13.4, 63.6, 6.2, 3.6],
-    paragraphs: [
-      "Depuis les villages d'accès que sont Yvoir et Crupet, suis les panneaux indiquant <i>« Domaine d'Ahinvaux »</i> et engage-toi dans la petite route en graviers qui serpente à travers les bois jusqu'aux pâtures et au parking du lieu.",
-    ],
-    href: "/a-propos/acces-ahinvaux",
-    cta: "Accéder aux 4 Sources",
-  },
-];
+interface Spot extends SpotText {
+  id: SpotId;
+  /** Rectangle de l'étiquette dans la photo, en % : gauche, haut, largeur, hauteur. */
+  box: [number, number, number, number];
+  photo?: ImageMetadata;
+  href: string;
+}
 
+const locale = Astro.locals.locale;
+const href = await localizer(locale);
+
+/** Les textes de chaque espace, dans les trois langues (NL/EN : ceux des pages traduites). */
+const t = pick<{ ui: { section: string; alt: string; hint: string; chips: string }; spots: Record<SpotId, SpotText> }>(locale, {
+  fr: {
+    ui: {
+      section: "Plan du lieu",
+      alt: "Vue aérienne du site : hébergements, salles, terrasse partagée, bar des 4 Sources, sentier de randonnée, parking et jardin",
+      hint: "Choisis un espace",
+      chips: "Espaces du lieu",
+    },
+    spots: {
+      hebergements: {
+        label: "Hébergements",
+        paragraphs: [
+          "<b>2 hébergements</b> pour venir en famille, entre collègues ou entre ami·es jusqu’à 23 personnes. En semaine, des <b>chambres et lits</b> accessibles dès 35€ par personne (et même 15€ par enfant).",
+          "🏕️ À la belle saison, un <b>espace pour camper</b> seul·e ou en groupe de 25 personnes et des espaces pour poser un hamac.",
+        ],
+        photoAlt: "Nos hébergements",
+        cta: "Nos hébergements",
+      },
+      salles: {
+        label: "Salles",
+        paragraphs: [
+          "<b>Des espaces polyvalents pour 10 à 80 personnes</b>, pour tes conférences, ateliers et autres événements enrichissants.",
+          "Notamment <b>notre petite salle</b>, idéale pour une journée de mise au vert, une formation, une réunion, un conseil d’administration ou un atelier en cercle.",
+        ],
+        photoAlt: "Nos salles et la cuisine",
+        cta: "Nos salles et la cuisine",
+      },
+      terrasse: {
+        label: "Terrasse partagée",
+        paragraphs: [
+          "La terrasse <b>est un espace partagé par toutes les personnes de passage sur le lieu</b> (personnes hébergées, locataires de salles, participant·es à des activités, promeneur·euses).",
+          "Elle est accessible à pied, à cheval ou à vélo.",
+        ],
+        photoAlt: "La terrasse du bar des 4 Sources",
+        cta: "Règles du lieu",
+      },
+      bar: {
+        label: "Bar des 4 Sources",
+        paragraphs: [
+          "Notre magnifique terrasse plein sud et son tilleul centenaire, entourée de 360° de pleine nature, dispose d’un <b>bar champêtre</b> ouvert du lever au coucher du soleil.",
+        ],
+        photoAlt: "Le bar des 4 Sources",
+        cta: "Le bar des 4 Sources",
+      },
+      sentier: {
+        label: "Sentier de randonnée",
+        paragraphs: [
+          "Tu trouveras dans chaque gîte <b>un carnet de randonnées</b> pour explorer la région, que tu sois plus <i>« petite balade digestive »</i> entre deux activités ou <i>« challenge grande rando »</i>.",
+          "Télécharge notre carte de randonnées au départ des 4 Sources, avec des balades et randos adaptées aux familles et aux aventuriers.",
+        ],
+        photoAlt: "Les balades au départ des 4 Sources",
+        cta: "Télécharger la carte",
+      },
+      parking: {
+        label: "Parking",
+        paragraphs: [
+          "Depuis les villages d'accès que sont Yvoir et Crupet, suis les panneaux indiquant <i>« Domaine d'Ahinvaux »</i> et engage-toi dans la petite route en graviers qui serpente à travers les bois jusqu'aux pâtures et au parking du lieu.",
+        ],
+        cta: "Accéder aux 4 Sources",
+      },
+    },
+  },
+  nl: {
+    ui: {
+      section: "Plattegrond van de plek",
+      alt: "Luchtfoto van de plek: logies, zalen, gedeeld terras, bar van Les 4 Sources, wandelpad, parking en tuin",
+      hint: "Kies een ruimte",
+      chips: "Ruimtes van de plek",
+    },
+    spots: {
+      hebergements: {
+        label: "Logies",
+        paragraphs: [
+          "<b>2 logies</b> om te komen met het gezin, met collega’s of met vrienden, tot 23 personen. Op weekdagen zijn er <b>kamers en bedden</b> vanaf 35€ per persoon (en zelfs 15€ per kind).",
+          "🏕️ In het mooie seizoen is er een <b>kampeerplek</b> voor jezelf of voor een groep tot 25 personen, en plekjes om een hangmat op te hangen.",
+        ],
+        photoAlt: "Onze logies",
+        cta: "Onze logies",
+      },
+      salles: {
+        label: "Zalen",
+        paragraphs: [
+          "<b>Polyvalente ruimtes voor 10 tot 80 personen</b>, voor je conferenties, workshops en andere verrijkende evenementen.",
+          "Vooral <b>onze kleine zaal</b> is ideaal voor een dagje offsite in het groen, een opleiding, een vergadering, een raad van bestuur of een workshop in een kring.",
+        ],
+        photoAlt: "Onze zalen en de keuken",
+        cta: "Onze zalen en de keuken",
+      },
+      terrasse: {
+        label: "Gedeeld terras",
+        paragraphs: [
+          "Het terras <b>wordt gedeeld door iedereen die op de plek langskomt</b> (gasten die hier overnachten, zaalhuurders, deelnemers aan activiteiten, wandelaars).",
+          "Je kunt er te voet, te paard of met de fiets naartoe.",
+        ],
+        photoAlt: "Het terras van de bar van Les 4 Sources",
+        cta: "Huisregels",
+      },
+      bar: {
+        label: "Bar van Les 4 Sources",
+        paragraphs: [
+          "Ons prachtige terras op het zuiden met zijn eeuwenoude linde, omringd door 360° pure natuur, heeft een <b>landelijke bar</b> die open is van zonsopgang tot zonsondergang.",
+        ],
+        photoAlt: "De bar van Les 4 Sources",
+        cta: "De bar van Les 4 Sources",
+      },
+      sentier: {
+        label: "Wandelpad",
+        paragraphs: [
+          "In elke vakantiewoning vind je <b>een wandelboekje</b> om de streek te verkennen, of je nu eerder een <i>‘klein verteringswandelingetje’</i> tussen twee activiteiten wilt of een <i>‘grote wandeluitdaging’</i>.",
+          "Download onze wandelkaart met vertrek bij Les 4 Sources, met wandelingen en tochten voor gezinnen en voor avonturiers.",
+        ],
+        photoAlt: "Wandelingen vanuit Les 4 Sources",
+        cta: "Download de kaart",
+      },
+      parking: {
+        label: "Parking",
+        paragraphs: [
+          "Vanuit de toegangsdorpen Yvoir en Crupet volg je de borden <i>“Domaine d'Ahinvaux”</i> en sla je het smalle grindweggetje in dat door de bossen kronkelt tot aan de weides en de parking.",
+        ],
+        cta: "De weg naar Les 4 Sources",
+      },
+    },
+  },
+  en: {
+    ui: {
+      section: "Site map",
+      alt: "Aerial view of the site: accommodation, rooms, shared terrace, Les 4 Sources bar, walking trail, car park and garden",
+      hint: "Choose a space",
+      chips: "Spaces on site",
+    },
+    spots: {
+      hebergements: {
+        label: "Accommodation",
+        paragraphs: [
+          "<b>2 holiday houses</b> to come with family, colleagues or friends, up to 23 people. On weekdays, <b>bedrooms and beds</b> are available from 35€ per person (and even 15€ per child).",
+          "🏕️ In the warmer months, there is a <b>camping area</b> for you alone or a group of 25 people, and spots to hang a hammock.",
+        ],
+        photoAlt: "Our accommodation",
+        cta: "Our accommodation",
+      },
+      salles: {
+        label: "Rooms",
+        paragraphs: [
+          "<b>Multi-purpose spaces for 10 to 80 people</b>, for your conferences, workshops and other enriching events.",
+          "In particular <b>our small room</b>, ideal for a green away day, a training session, a meeting, a board meeting or a workshop in a circle.",
+        ],
+        photoAlt: "Our rooms and the kitchen",
+        cta: "Our rooms and the kitchen",
+      },
+      terrasse: {
+        label: "Shared terrace",
+        paragraphs: [
+          "The terrace <b>is shared by everyone passing through</b> (guests staying here, people hiring rooms, activity participants, walkers).",
+          "You can reach it on foot, on horseback or by bike.",
+        ],
+        photoAlt: "The terrace of the Les 4 Sources bar",
+        cta: "House rules",
+      },
+      bar: {
+        label: "Les 4 Sources bar",
+        paragraphs: [
+          "Our beautiful south-facing terrace with its hundred-year-old lime tree, surrounded by 360° of open countryside, has a <b>country bar</b> open from sunrise to sunset.",
+        ],
+        photoAlt: "The Les 4 Sources bar",
+        cta: "The Les 4 Sources bar",
+      },
+      sentier: {
+        label: "Walking trail",
+        paragraphs: [
+          "In each holiday house you will find <b>a walking guide</b> to explore the area, whether you are more of a <i>“gentle after-lunch stroll”</i> between two activities or a <i>“big hike challenge”</i>.",
+          "Download our walking map starting from Les 4 Sources, with walks and hikes suited to families and adventurers alike.",
+        ],
+        photoAlt: "Walks from Les 4 Sources",
+        cta: "Download the map",
+      },
+      parking: {
+        label: "Car park",
+        paragraphs: [
+          "From the access villages of Yvoir and Crupet, follow the signs for <i>“Domaine d'Ahinvaux”</i> and take the small gravel road that winds through the woods to the pastures and the car park.",
+        ],
+        cta: "Getting to Les 4 Sources",
+      },
+    },
+  },
+});
+
+const layout: Omit<Spot, keyof SpotText>[] = [
+  { id: "hebergements", box: [37.6, 19.2, 12.6, 4.6], photo: hebergementsPhoto, href: "/sejours/hebergements-yvoir" },
+  { id: "salles", box: [71.8, 32.8, 6.6, 4.4], photo: sallesPhoto, href: "/sejours/salles" },
+  { id: "terrasse", box: [32.4, 41.6, 11.8, 3.6], photo: terrassePhoto, href: "/sejours/regles-du-lieu" },
+  { id: "bar", box: [47.9, 49.8, 11.2, 3.6], photo: barPhoto, href: "/le-bar-des-4-sources" },
+  { id: "sentier", box: [54.6, 58.9, 13.2, 3.6], photo: baladesPhoto, href: "/carte-de-balades-vallee-du-bocq" },
+  { id: "parking", box: [13.4, 63.6, 6.2, 3.6], href: "/a-propos/acces-ahinvaux" },
+];
+const spots: Spot[] = layout.map((s) => ({ ...s, ...t.spots[s.id], href: href(s.href) }));
 ---
 
-<section id="plan" class="l4s-plan" data-l4s-plan aria-label="Plan du lieu">
+<section id="plan" class="l4s-plan" data-l4s-plan aria-label={t.ui.section}>
   <div class="relative">
     <Image
       src={plan}
-      alt="Vue aérienne du site : hébergements, salles, terrasse partagée, bar des 4 Sources, sentier de randonnée, parking et jardin"
+      alt={t.ui.alt}
       widths={[640, 960, 1440]}
       sizes="(min-width: 1024px) 880px, 100vw"
       class="block w-full rounded-photo"
@@ -138,9 +268,9 @@ const spots: Spot[] = [
   </div>
 
   <p class="mt-5 mb-3 font-ui text-overline font-bold tracking-[0.08em] text-ink-2 uppercase" data-plan-hint hidden>
-    Choisis un espace
+    {t.ui.hint}
   </p>
-  <div class="flex flex-wrap gap-2" role="group" aria-label="Espaces du lieu">
+  <div class="flex flex-wrap gap-2" role="group" aria-label={t.ui.chips}>
     {
       spots.map((s) => (
         <a href={s.href} class="l4s-plan-chip" data-spot={s.id} data-chip>

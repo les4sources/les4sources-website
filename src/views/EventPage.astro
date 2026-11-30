@@ -1,0 +1,495 @@
+---
+import { getEntry, render, type CollectionEntry } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Breadcrumbs from "@components/ui/Breadcrumbs.astro";
+import EventHero from "@components/ui/EventHero.astro";
+import EventPractical from "@components/ui/EventPractical.astro";
+import PageMenu from "@components/ui/PageMenu.astro";
+import Prose from "@components/ui/Prose.astro";
+import VideoFacade from "@components/ui/VideoFacade.astro";
+import Button from "@components/ds/Button.astro";
+import Section from "@components/ds/Section.astro";
+import EventGrid from "@components/home/EventGrid.astro";
+import { eventItems } from "@components/home/events";
+import { siteData } from "@lib/data";
+import {
+  currentYearBrussels,
+  expiresAt,
+  formatDate,
+  formatDateRange,
+  formatDateShort,
+  upcomingEvents,
+} from "@lib/content";
+import {
+  eventPole,
+  filterWeather,
+  isPastEvent,
+  otherDates as seriesDates,
+  parsePriceEuros,
+  registrationLabel,
+  schemaDate,
+  showsWeather,
+  stripTranslatedSoldOut,
+  timeLabel as buildTimeLabel,
+} from "@lib/events";
+import { fill, pick } from "@lib/i18n";
+import { ogImage } from "@lib/og";
+import { pole as resolvePole, type PoleSlug } from "@lib/poles";
+import EventBody from "@/pages/evenements/_EventBody.astro";
+import { claudyImage, claudyOgImage } from "@lib/remote-image";
+import { event as eventSchema, breadcrumbs, documentTitle, eventDocumentTitle, tidyTitle } from "@lib/seo";
+import { site } from "@lib/site";
+import { localize, routeMap } from "@lib/translations";
+import { youtubeVideo } from "@lib/youtube";
+import { cardTitle, seoDescription } from "@lib/text";
+import type { MergedEvent } from "@lib/claudy";
+
+/**
+ * Fiche d'un événement, quelle que soit sa source : un événement publié dans
+ * Claudy l'emporte sur son homologue migré de même slug ; une fiche migrée sans
+ * homologue reste servie (son URL est un contrat).
+ *
+ * Ce que la page doit dire en trois secondes, à une famille ou un groupe
+ * d'ami·es qui arrive de Facebook ou de Google : quoi, quand, où, combien,
+ * s'il reste de la place, et comment s'inscrire. D'où le héros (thématique,
+ * titre, date), la carte pratique collante avec le bouton, le fichier agenda
+ * et le partage, puis le corps de la fiche. Une fiche passée le dit ; une fiche
+ * complète renvoie aux autres dates de la même série.
+ *
+ * En NL et EN (src/lib/localized/events.ts), `translation` est la fiche
+ * traduite fusionnée avec la française : titre, description, corps, horaires,
+ * tarif, lieu et libellé du bouton viennent d'elle ; ce qu'elle ne traduit pas
+ * (type d'événement, catégorie Claudy) n'est pas affiché plutôt qu'en français.
+ * Le fichier .ics reste français.
+ */
+interface Props {
+  event: MergedEvent;
+  /** La fiche traduite (NL, EN) ; absente en français. */
+  translation?: CollectionEntry<"evenements">;
+}
+
+const { event, translation } = Astro.props;
+const locale = Astro.locals.locale;
+const routes = await routeMap();
+const href = (frPath: string) => localize(routes, frPath, locale);
+const t = pick(locale, {
+  fr: {
+    home: "Accueil",
+    events: "Les événements",
+    cancelled: "Cet événement est annulé.",
+    tookPlace: "Cet événement a eu lieu {when}.",
+    on: "le {date}",
+    nextEvents: "Voir les prochains rendez-vous →",
+    full: "complet",
+    practical: "Pratique pour ta venue 🧭",
+    soon: "Prochainement aux 4 Sources ⛅",
+  },
+  nl: {
+    home: "Home",
+    events: "Evenementen",
+    cancelled: "Dit evenement is geannuleerd.",
+    tookPlace: "Dit evenement vond plaats {when}.",
+    on: "op {date}",
+    nextEvents: "Bekijk de volgende afspraken →",
+    full: "volzet",
+    practical: "Praktisch voor je bezoek 🧭",
+    soon: "Binnenkort bij Les 4 Sources ⛅",
+  },
+  en: {
+    home: "Home",
+    events: "Events",
+    cancelled: "This event has been cancelled.",
+    tookPlace: "This event took place {when}.",
+    on: "on {date}",
+    nextEvents: "See upcoming events →",
+    full: "full",
+    practical: "Practical info for your visit 🧭",
+    soon: "Coming up at Les 4 Sources ⛅",
+  },
+});
+const agendaHref = href("/agenda");
+
+// Corps de page : le HTML public de Claudy, sinon le Markdown de la fiche migrée.
+const legacy = event.legacyId ? await getEntry("evenements", event.legacyId) : undefined;
+const rendered = translation ? await render(translation) : legacy ? await render(legacy) : undefined;
+const Content = rendered?.Content;
+// Une traduction rend son propre corps, jamais le HTML français de Claudy.
+const bodyHtml = translation ? undefined : event.descriptionHtml;
+
+/**
+ * Ce que la traduction traduit vraiment : la fusion recouvre les données
+ * françaises (src/lib/translations.ts), une valeur identique à la française
+ * n'a pas été traduite.
+ */
+const frProps: Record<string, string> = legacy?.data.properties ?? {};
+const tr = translation?.data;
+const own = <T,>(value: T | undefined, french: T | undefined): T | undefined =>
+  value !== undefined && value !== french ? value : undefined;
+const ownProps: Record<string, string> = tr
+  ? Object.fromEntries(Object.entries(tr.properties ?? {}).filter(([k, v]) => v !== frProps[k]))
+  : frProps;
+
+// L'image publiée dans Claudy l'emporte (c'est le choix de l'éditrice) ; elle
+// est rapatriée et optimisée au build. À défaut, la couverture de la fiche
+// migrée jumelle — une image locale.
+const remoteCover = event.source === "claudy" ? event.image : undefined;
+const remoteHero = await claudyImage(remoteCover?.url, [640, 960, 1440, 1920]);
+const cover = remoteHero ? undefined : legacy?.data.cover;
+const heroImage = remoteHero ?? cover;
+// La vidéo publiée dans Claudy (bande-annonce…), en façade sous la description.
+const video = await youtubeVideo(event.videoUrl);
+// Le pôle de la fiche, sinon celui de sa thématique (Environnement → nature…).
+const poleSlug: PoleSlug = eventPole(event);
+const props: Record<string, string> = ownProps;
+
+// « COMPLET ! » est écrit dans le titre par l'éditrice — c'est la seule source.
+const soldOut = /complet/i.test(event.title);
+const past = isPastEvent(event);
+// Retirée du programme (annulée) : ni inscription, ni « autres dates », ni indexation.
+const withdrawn = event.archived === true && !past;
+const state = past ? "past" : withdrawn ? "withdrawn" : soldOut ? "soldout" : "upcoming";
+// Le titre affiché : sans « COMPLET ! » (le badge le dit), emoji de tête espacé.
+const title = tr
+  ? cardTitle(soldOut ? stripTranslatedSoldOut(tr.title) : tr.title, false)
+  : cardTitle(event.title, soldOut);
+const heroAlt = tr
+  ? (remoteHero ? undefined : own(tr.coverAlt, legacy?.data.coverAlt)) || title
+  : (remoteHero ? remoteCover?.alt : legacy?.data.coverAlt) || event.title;
+const seoTitle = tr ? (own(tr.seoTitle, legacy?.data.seoTitle) ?? tr.title) : (event.seoTitle ?? event.title);
+
+const currentYear = currentYearBrussels();
+const dateLabel = formatDateRange(event.start, event.end, { currentYear, locale });
+const timeLabel = buildTimeLabel(event, props, locale);
+const dateLine = [dateLabel, timeLabel].filter(Boolean).join(" · ");
+// « a eu lieu le vendredi 18 avril » / « a eu lieu du 3 au 5 octobre ».
+const isRange = Boolean(dateLabel) && dateLabel !== formatDate(event.start, { currentYear, locale });
+const pastWhen = dateLabel
+  ? locale === "fr"
+    ? dateLabel.startsWith("du ")
+      ? dateLabel
+      : `le ${dateLabel}`
+    : isRange && locale === "nl"
+      ? dateLabel
+      : isRange
+        ? `from ${dateLabel}`
+        : fill(t.on, { date: dateLabel })
+  : "";
+
+// Lieu : celui de la fiche s'il est ailleurs qu'aux 4 Sources, sinon l'adresse du lieu.
+const elsewhere = event.location && !/4 sources/i.test(event.location) ? event.location : undefined;
+const locationName = (elsewhere && tr ? own(tr.location, legacy?.data.location) : undefined) ?? elsewhere ?? site.name;
+const addressLines = elsewhere
+  ? []
+  : [site.address.streetAddress, `${site.address.postalCode} ${site.address.locality}`];
+const accessHref = elsewhere ? undefined : href("/a-propos/acces-ahinvaux");
+
+// Type d'événement : la propriété de l'éditrice ; pour Claudy, la catégorie si
+// elle ne répète pas déjà l'étiquette du pôle. Une catégorie Claudy est en
+// français : elle ne s'affiche que sur la fiche française.
+const poleCategory = poleSlug ? resolvePole(poleSlug).category : undefined;
+const typeLabel =
+  props["Type d'événement"] ??
+  (!tr && event.source === "claudy" && event.categoryName && event.categoryName !== poleCategory
+    ? event.categoryName
+    : undefined);
+
+const priceText = tr ? (tr.priceText ?? event.priceText) : event.priceText;
+const registration =
+  event.registrationUrl && state === "upcoming"
+    ? {
+        url: event.registrationUrl,
+        label: tr
+          ? registrationLabel({ registrationLabel: own(tr.registrationLabel, legacy?.data.registrationLabel) }, locale)
+          : registrationLabel(event),
+      }
+    : undefined;
+// Le fichier agenda reste français (src/pages/evenements/[slug].ics.ts).
+const icsHref = event.start ? `${event.path}.ics` : undefined;
+
+// Les autres dates de la même série (soudure, pizza party…), à venir.
+const { events } = await siteData();
+const otherDates = seriesDates(events, event)
+  .slice(0, 4)
+  .map((e) => {
+    const date = formatDate(e.start, { currentYear, locale }) ?? cardTitle(e.title, false);
+    // Une autre date déjà complète est annoncée comme telle : on n'y envoie personne pour rien.
+    const full = /complet/i.test(e.title);
+    return { href: href(e.path), label: full ? `${date} · ${t.full}` : date, soldOut: full };
+  });
+
+// Le widget météo du corps : seulement dans la semaine qui précède l'événement.
+const showWeather = showsWeather(event);
+
+// « Prochainement » : les trois prochaines fiches, celle-ci exclue.
+const soon = upcomingEvents(await eventItems(locale))
+  .filter((e) => (e.frPath ?? e.path) !== event.path)
+  .slice(0, 3);
+
+const pagePath = tr ? tr.legacyPath : event.path;
+const crumbs = [
+  { label: t.home, href: href("/") },
+  { label: t.events, href: href("/evenements") },
+  { label: title },
+];
+
+const siteUrlObj = Astro.site ?? new URL(site.url);
+const siteUrl = siteUrlObj.href.replace(/\/$/, "");
+const url = `${siteUrl}${pagePath}`;
+
+// La description SEO doit exister : à défaut de résumé, on la compose des faits réels.
+// Pour Claudy, le résumé suivi de la date : une série dupliquée partage son
+// résumé, la date rend chaque description unique (seoDescription).
+const description = tr
+  ? own(tr.description, legacy?.data.description) || [tr.title, dateLabel].filter(Boolean).join(" — ")
+  : event.source === "claudy"
+    ? seoDescription(event.description || event.title, dateLabel)
+    : event.description ||
+      [event.title, dateLabel, event.location].filter(Boolean).join(" — ") ||
+      `${event.title} aux 4 Sources, à Yvoir.`;
+
+/**
+ * `<title>` : la date suit le titre (comme `eventDocumentTitle`), dans la
+ * langue de la page, tant que l'ensemble tient en 60 caractères.
+ */
+const TITLE_MAX = 60;
+function localizedDocumentTitle(raw: string): string {
+  const base = tidyTitle(raw);
+  const date = formatDateShort(event.start, { locale });
+  const month = date?.split(" ")[1];
+  const dated = date && !(month && base.toLowerCase().includes(month.toLowerCase())) ? `${base} · ${date}` : base;
+  return documentTitle(dated.length <= TITLE_MAX ? dated : base, pagePath);
+}
+const docTitle = tr ? localizedDocumentTitle(seoTitle) : eventDocumentTitle(seoTitle, event.start, Astro.url.pathname);
+
+// Image absolue pour le JSON-LD et Open Graph : le recadrage 1200 × 630 de la
+// couverture, locale ou rapatriée de Claudy — toujours servi par le site.
+const remoteOg = remoteHero ? await claudyOgImage(remoteCover?.url) : undefined;
+const jsonldImage = cover
+  ? (await ogImage(cover, siteUrlObj))?.url
+  : remoteOg
+    ? new URL(remoteOg, siteUrlObj).href
+    : undefined;
+
+const jsonld = [
+  eventSchema({
+    name: title,
+    description,
+    url,
+    // Sans heure connue, la date seule : jamais un « 01:00 » tiré d'un minuit UTC.
+    startDate: schemaDate(event.start),
+    endDate: schemaDate(event.end),
+    location: event.location,
+    image: jsonldImage,
+    priceText,
+    price: parsePriceEuros(event.priceText ?? event.priceFallback),
+    validFrom: event.publishedAt,
+    soldOut,
+    registrationUrl: event.registrationUrl,
+    pole: event.pole,
+    cancelled: withdrawn,
+  }),
+  breadcrumbs([
+    { name: t.home, url: `${siteUrl}${href("/")}` },
+    { name: t.events, url: `${siteUrl}${href("/evenements")}` },
+    { name: title, url },
+  ]),
+];
+---
+
+
+<BaseLayout
+  title={seoTitle}
+  documentTitle={docTitle}
+  description={description}
+  ogImage={cover ?? remoteOg}
+  type="article"
+  noindex={withdrawn}
+  jsonld={jsonld}
+>
+  <div class="px-6 pt-[clamp(18px,3vw,32px)]">
+    <div class="mx-auto w-full max-w-site">
+      <Breadcrumbs items={crumbs} />
+      <div class="mt-5">
+        <EventHero
+          title={title}
+          pole={poleSlug}
+          image={heroImage}
+          imageAlt={heroAlt}
+          dateLine={dateLine}
+          soldOut={soldOut}
+          past={past}
+        />
+      </div>
+      {
+        withdrawn && (
+          <p class="mt-5 rounded-md bg-paper px-5 py-3 font-ui text-ui text-ink-2">
+            {t.cancelled}{" "}
+            <a href={agendaHref}>{t.nextEvents}</a>
+          </p>
+        )
+      }
+      {
+        past && (
+          <p class="mt-5 rounded-md bg-paper px-5 py-3 font-ui text-ui text-ink-2">
+            {fill(t.tookPlace, { when: pastWhen })}{" "}
+            <a href={agendaHref}>{t.nextEvents}</a>
+          </p>
+        )
+      }
+    </div>
+  </div>
+
+  <Section class="pt-8 lg:pt-10">
+    <div class="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-14">
+      <EventPractical
+        class="self-start lg:sticky lg:top-24 lg:order-2"
+        state={state}
+        dateLabel={dateLabel}
+        timeLabel={timeLabel}
+        locationName={locationName}
+        addressLines={addressLines}
+        accessHref={accessHref}
+        priceText={priceText}
+        typeLabel={typeLabel}
+        registration={registration}
+        icsHref={icsHref}
+        otherDates={otherDates}
+        until={expiresAt(event)}
+      />
+      <div class="min-w-0 lg:order-1">
+        <Prose width="full">
+          {
+            bodyHtml ? (
+              <Fragment set:html={filterWeather(bodyHtml, showWeather)} />
+            ) : Content ? (
+              <EventBody showWeather={showWeather}>
+                <Content />
+              </EventBody>
+            ) : null
+          }
+          {video && <VideoFacade video={video} title={title} />}
+        </Prose>
+      </div>
+    </div>
+  </Section>
+
+  <Section surface="paper">
+    <PageMenu
+      title={t.practical}
+      paths={[
+        "/a-propos/acces-ahinvaux",
+        "/le-bar-des-4-sources",
+        "/carte-de-balades-vallee-du-bocq",
+        "/sejours/hebergements-yvoir",
+      ]}
+    />
+  </Section>
+
+  {
+    soon.length > 0 && (
+      <Section title={t.soon} surface="subtle">
+        <EventGrid items={soon} cols={3} expire />
+      </Section>
+    )
+  }
+
+  {
+    /* Barre collante mobile : la date et le bouton restent sous le pouce tant
+       qu'on lit la fiche ; elle s'efface avec la fin du contenu (sticky, pas
+       fixed), le pied de page reste atteignable. Sur grand écran, c'est la
+       carte pratique collante qui joue ce rôle. Tant que le bouton de la
+       carte pratique est à l'écran, la barre s'efface (fondu et glissement
+       de 180 ms, instantané en mouvement réduit) : pas deux fois le même
+       bouton sous les yeux. */
+    registration && (
+      <div
+        class="l4s-cta-bar sticky bottom-0 z-30 border-t-[1.5px] border-line-soft bg-white px-4 py-3 lg:hidden"
+        data-until={expiresAt(event)}
+        data-cta-bar
+      >
+        <div class="mx-auto flex max-w-site items-center justify-between gap-3">
+          <p class="m-0 min-w-0 font-ui">
+            <span class="block truncate text-[14px] font-bold text-ink">{dateLabel}</span>
+            {timeLabel && <span class="block truncate text-[12px] text-ink-2">{timeLabel}</span>}
+          </p>
+          <Button href={registration.url} rel="noopener" class="shrink-0">
+            {registration.label}
+          </Button>
+        </div>
+      </div>
+    )
+  }
+
+  <style>
+    .l4s-cta-bar {
+      transition:
+        opacity 180ms var(--ease-brand),
+        transform 180ms var(--ease-brand),
+        visibility 0s linear 0s;
+    }
+    .l4s-cta-bar[data-covered] {
+      opacity: 0;
+      transform: translateY(100%);
+      visibility: hidden;
+      pointer-events: none;
+      transition:
+        opacity 180ms var(--ease-brand),
+        transform 180ms var(--ease-brand),
+        visibility 0s linear 180ms;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .l4s-cta-bar,
+      .l4s-cta-bar[data-covered] {
+        transition: none;
+        transform: none;
+      }
+    }
+  </style>
+
+  <script>
+    // Barre collante mobile : masquée tant que le bouton d'inscription de la
+    // carte pratique est visible. Sans IntersectionObserver, elle reste là.
+    const bar = document.querySelector<HTMLElement>("[data-cta-bar]");
+    const register = document.querySelector<HTMLElement>("[data-register]");
+    if (bar && register && "IntersectionObserver" in window) {
+      bar.setAttribute("data-covered", "");
+      new IntersectionObserver((entries) => {
+        const visible = entries.some((entry) => entry.isIntersecting);
+        bar.toggleAttribute("data-covered", visible);
+      }).observe(register);
+    }
+  </script>
+
+  <script>
+    // « Partager » : la feuille de partage native quand elle existe (mobile,
+    // Safari, Chrome), sinon la copie du lien. Sans l'un ni l'autre, le bouton
+    // reste caché — rien de mort dans la page.
+    const button = document.querySelector<HTMLButtonElement>("[data-share]");
+    if (button) {
+      const canShare = typeof navigator.share === "function";
+      const canCopy = Boolean(navigator.clipboard?.writeText);
+      if (canShare || canCopy) {
+        button.hidden = false;
+        const label = button.textContent;
+        button.addEventListener("click", async () => {
+          const url = window.location.href;
+          try {
+            // Le libellé suit la langue de la page (attribut `lang` de <html>).
+            const copied: Record<string, string> = { "nl-BE": "Link gekopieerd!", en: "Link copied!" };
+            if (canShare) {
+              await navigator.share({ title: document.title, url });
+            } else {
+              await navigator.clipboard.writeText(url);
+              button.textContent = copied[document.documentElement.lang] ?? "Lien copié !";
+              window.setTimeout(() => {
+                button.textContent = label;
+              }, 2000);
+            }
+          } catch {
+            // Partage annulé : rien à faire.
+          }
+        });
+      }
+    }
+  </script>
+</BaseLayout>

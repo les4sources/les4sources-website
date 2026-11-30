@@ -1,0 +1,643 @@
+---
+import Photo from "@components/ui/Photo.astro";
+import Slideshow from "@components/ui/Slideshow.astro";
+import { getEntry, type CollectionEntry } from "astro:content";
+import { Image } from "astro:assets";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Button from "@components/ds/Button.astro";
+import Card from "@components/ds/Card.astro";
+import Highlight from "@components/ds/Highlight.astro";
+import Lead from "@components/ds/Lead.astro";
+import Section from "@components/ds/Section.astro";
+import EventGrid from "@components/home/EventGrid.astro";
+import HeroSplit from "@components/home/HeroSplit.astro";
+import PourQui from "@components/home/PourQui.astro";
+import { activityByPath, eventItems } from "@components/home/events";
+import { upcomingEventsWithin } from "@lib/content";
+import { pick } from "@lib/i18n";
+import { localizer } from "@lib/translations";
+import Temoignages from "@components/ui/Temoignages.astro";
+import { homeTemoignages } from "@lib/temoignages";
+
+// Le carrousel du hero : les six photos choisies par Michael le 2026-10-02.
+import heroDrone from "@assets/images/accueil/01-vue-drone-printemps.jpg";
+import heroAnes from "@assets/images/accueil/02-anes-prairie.jpg";
+import heroPains from "@assets/images/accueil/03-pains-four-a-bois.jpg";
+import heroDiscGolf from "@assets/images/accueil/04-disc-golf.jpg";
+import heroReunion from "@assets/images/accueil/05-reunion-sous-le-tilleul.jpg";
+import heroSoudure from "@assets/images/accueil/06-atelier-soudure-dome.jpg";
+import photoPizzaParty from "@assets/migration/evenements__pizza-party-juin-2026/03-508613796_1023903979919038_8286032347514294983_n.jpg";
+import photoVallee from "@assets/migration/a-propos/04-bf56a13f-8f8c-4069-bbc7-829dfc79be7d.jpg";
+import photoRecolte from "@assets/migration/catalogue__chantier-participatif/02-c4d3d572-0fe2-495d-ae66-6244b2bb653a.jpg";
+import photoChambre from "@assets/migration/index/08-5b02a02e-c20f-46c8-9763-bbe82859cff4.jpg";
+import photoGrandeSalle from "@assets/migration/sejours__salles/06-baafa39c-6519-476e-a909-bbeb55345a8a.jpg";
+import photoPetiteSalle from "@assets/migration/sejours__salles/07-location-salle-reunion-yvoir.jpg";
+import photoCercle from "@assets/migration/sejours__salles/03-location-salle-fete-yvoir.jpg";
+import semisto from "@assets/migration/index/09-semisto.jpg";
+import branches from "@assets/migration/index/10-de-branches-en-planches.jpg";
+import pain from "@assets/migration/index/11-pain.jpg";
+import soutienWallonie from "@assets/migration/index/16-WR-complete-inblock-positif.png";
+import soutienCyrys from "@assets/migration/index/17-fondation-cyrys.png";
+
+/**
+ * L'accueil, dans n'importe quelle langue, composé section par section d'après
+ * `design/ui_kits/Home.jsx`, revu avec Michael le 2026-09-08 : le hero appelle
+ * à l'action, la grille « Prochainement » montre les rendez-vous datés des deux
+ * prochains mois (Claudy + collections), la Guinguette, la liste en dur et la
+ * grappe de liens de l'ancien site sont retirées, et sous 640 px les cartes
+ * défilent horizontalement. Le texte restant est celui de la page migrée
+ * (`src/content/pages/index.md`), au mot près ; le sous-titre du hero et les
+ * libellés des boutons viennent de la maquette et des pages existantes.
+ *
+ * `entry` est la page `index` française ou sa traduction fusionnée
+ * (src/lib/translations.ts) : elle donne le titre et la description SEO. Les
+ * textes NL et EN suivent `src/translations/{nl,en}/pages/index.md` ; les
+ * témoignages, repris tels quels de la newsletter française, ne s'affichent
+ * qu'en français.
+ */
+interface Props {
+  entry: CollectionEntry<"pages">;
+}
+
+const { entry } = Astro.props;
+const d = entry.data;
+const locale = Astro.locals.locale;
+const href = await localizer(locale);
+
+const t = pick(locale, {
+  fr: {
+    heroOverline: "Les 4 Sources à Yvoir",
+    heroTitle: "Microferme, lieu de nature et d’accueil, centre d’animation et de formation",
+    heroLead: "Tiers-lieu dans la clairière, entre Namur et Dinant.",
+    heroAlts: [
+      "Les 4 Sources vues du ciel au printemps : la grange, les mares et les prairies",
+      "Deux ânes broutent dans la prairie, au pied des bois",
+      "Des pains au levain tout juste sortis du four à bois",
+      "Une partie de disc-golf devant le Bar des 4 Sources",
+      "Une réunion de travail à l’ombre des arbres, en terrasse",
+      "Un atelier de soudure sous le dôme",
+    ],
+    stays: "Séjours et locations",
+    agenda: "L’agenda des 4 Sources",
+
+    placeOverline: "Le lieu",
+    placeTitle: "Un lieu de nature, d’habitat collectif et d’activités",
+    activitiesAlt: "Une Pizza Party en terrasse, devant le Bar des 4 Sources",
+    activitiesTitle: "Lieu d’activités",
+    activitiesP1: "Un lieu où vivre des expériences innovantes et inspirantes en famille, entre ami·e·s ou entre collègues.",
+    activitiesP2:
+      "Tu trouveras des activités d’artisanat, de ressourcement, de réflexion ou de chantier collectif : bain d’ânes, grimpe encadrée dans les arbres, initiation au disc-golf ou à la soudure à l’arc, Pizza Party au four à bois… Des moments dépaysants et inspirants, hors du commun et hors du temps.",
+    activitiesLink: "Nos activités",
+    natureAlt: "La vallée boisée autour des 4 Sources",
+    natureTitle: "Lieu de nature",
+    natureP1: "Une clairière de 15 hectares où l’accueil de la biodiversité fait partie intégrante de l’ADN du projet.",
+    natureP2:
+      "Au fil de l’année, la clairière se peuple : crapauds en mars, alytes accoucheurs, couleuvres helvétiques et anax empereurs en août, salamandres tachetées en novembre… Les espèces observées par les naturalistes sont régulièrement enregistrées sur Observations.be, et tu peux toi aussi y noter tes observations.",
+    natureLink: "La biodiversité aux 4 Sources",
+    collectiveAlt: "Des mains ramassent des pommes à la récolte du verger",
+    collectiveTitle: "Lieu de vie collective",
+    collectiveP1: ["Un tiers-lieu sur lequel ", "différents projets", " se déploient et où 5 foyers sont installés."],
+    collectiveP2:
+      "Aux 4 Sources se côtoient des projets aux valeurs partagées : jardins-forêts avec Semisto, travail du bois avec De Branches en Planches, pains au levain cuits au feu de bois avec Tranches de Vie… Un collectif de personnes aux profils complémentaires et entrepreneuriaux, entouré de tout un réseau de partenaires.",
+    collectiveLink: "Découvre notre collectif",
+
+    agendaOverline: "Agenda",
+    agendaTitle: "Prochainement aux 4 Sources ⛅",
+    agendaHighlight: "Prochainement",
+
+    staysOverline: "Séjours",
+    staysTitle: "Hébergements, salles polyvalentes et cuisine professionnelle 🏡",
+    staysHighlight: "Hébergements",
+    slideAlts: [
+      "Une chambre d’un gîte des 4 Sources",
+      "La grande salle, sous la charpente de l’ancienne grange",
+      "La petite salle installée pour une réunion",
+      "Un grand cercle réuni dans la grande salle",
+    ],
+    slideLabel: "Choisir une photo des hébergements et des salles",
+    staysLead:
+      "Nos nombreux espaces accueillent tes séjours et activités entre collègues, entre amis ou tout simplement en famille.",
+    gites: ["2 gîtes", "pouvant accueillir jusqu’à 23 personnes"],
+    bigHall: ["une grande salle", "pour 30 à 80 personnes"],
+    smallHall: ["une petite salle", "pour 10 à 30 personnes"],
+    kitchen: ["une", "cuisine professionnelle"],
+    bivouac: ["un bivouac", "pour tentes et hamacs"],
+    allRentals: "Toutes nos locations",
+
+    projectsOverline: "Vie collective",
+    projectsTitle: "Nos projets 🎴",
+    projectsHighlight: "projets",
+    projectsLead: "Aux 4 Sources émergent des projets plein de sens aux valeurs partagées.",
+    semistoText:
+      "Un collectif au service de celles et ceux qui rêvent de jardins-forêts : bureau d’études, formations et pépinière-école",
+    branchesAlt: "De branches en planches",
+    branchesText: "Magnifier n’importe quel morceau de bois pour faire du beau, de l’utile et du durable",
+    painAlt: "Pain",
+    painText: "De délicieux pains au levain cuits au feu de bois tous les vendredis",
+    allProjects: "Tous les projets",
+
+    barTitle: "Randonneur ou cycliste de passage ? 🚵🏻",
+    barName: "Le Bar des 4 Sources",
+    barText:
+      "Le bar des 4 Sources accueille les marcheur·euse·s et cyclistes du lever au coucher du soleil, ainsi que toutes les personnes de passage sur le lieu pour une activité ou une location.",
+    barButton: "Découvrir le bar",
+
+    groupsOverline: "Groupes",
+    groupsTitle: "Nos activités pour groupes 👥",
+    groupsHighlight: "activités",
+    pizzaAlt: "Pizza Party aux 4 Sources",
+    pizzaTitle: "Une Pizza Party pour ton groupe ?",
+    pizzaP1:
+      "C’est possible le mardi soir et le vendredi soir aux 4 Sources ! Par temps plus frais, couple ta Pizza Party privée avec la location de notre petite salle !",
+    pizzaP2:
+      "Révise ton italien et viens chanter Eros Ramazzotti en cuisant de délicieuses pizzas avec tes amis ou ta famille dans notre four à bois.",
+    pizzaBook: "Réserver ma Pizza Party privée",
+    camembert: "Existe aussi en Camembert Party !",
+    allWorkshops: "Tout le catalogue d’ateliers pour groupes",
+    catalogue: "Catalogue des activités",
+    featured: [
+      "🫏 Rencontre avec le troupeau d’ânes",
+      "🪢 Grimpe encadrée dans les arbres",
+      "🤾🏻‍♂️ Initiation au Disc-golf",
+    ],
+
+    supportersTitle: "Nos soutiens 💚",
+    supportersHighlight: "soutiens",
+  },
+  nl: {
+    heroOverline: "Les 4 Sources in Yvoir",
+    heroTitle: "Microboerderij, plek van natuur en gastvrijheid, centrum voor animatie en vorming",
+    heroLead: "Een derde plek op een open plek in het bos, tussen Namen en Dinant.",
+    heroAlts: [
+      "Les 4 Sources in de lente vanuit de lucht: de schuur, de poelen en de weides",
+      "Twee ezels grazen in de weide, aan de rand van het bos",
+      "Zuurdesembroden die net uit de houtoven komen",
+      "Een partijtje discgolf voor de bar van Les 4 Sources",
+      "Een werkvergadering in de schaduw van de bomen, op het terras",
+      "Een lasworkshop onder de koepel",
+    ],
+    stays: "Verblijven en verhuur",
+    agenda: "De agenda van Les 4 Sources",
+
+    placeOverline: "De plek",
+    placeTitle: "Een plek van natuur, samenwonen en activiteiten",
+    activitiesAlt: "Een Pizza Party op het terras, voor de bar van Les 4 Sources",
+    activitiesTitle: "Plek voor activiteiten",
+    activitiesP1: "Een plek om vernieuwende en inspirerende ervaringen te beleven met je gezin, met vrienden of met collega’s.",
+    activitiesP2:
+      "Je vindt er activiteiten rond ambacht, tot rust komen, reflectie of samen klussen: ezelbad, begeleid klimmen in de bomen, kennismaking met discgolf of booglassen, Pizza Party in de houtoven… Momenten die je even uit je dagelijkse leven halen en inspireren, buitengewoon en tijdloos.",
+    activitiesLink: "Onze activiteiten",
+    natureAlt: "De beboste vallei rond Les 4 Sources",
+    natureTitle: "Plek in de natuur",
+    natureP1:
+      "Een open plek van 15 hectare in het bos, waar ruimte maken voor biodiversiteit in het DNA van het project zit.",
+    natureP2:
+      "Doorheen het jaar loopt de open plek vol leven: padden in maart, vroedmeesterpadden, ringslangen en grote keizerlibellen in augustus, vuursalamanders in november… De soorten die natuurkenners waarnemen, worden regelmatig ingevoerd op Observations.be, en ook jij kunt er je waarnemingen noteren.",
+    natureLink: "Biodiversiteit bij Les 4 Sources",
+    collectiveAlt: "Handen rapen appels bij de oogst in de boomgaard",
+    collectiveTitle: "Plek om samen te leven",
+    collectiveP1: ["Een derde plek waar ", "verschillende projecten", " groeien en waar 5 gezinnen wonen."],
+    collectiveP2:
+      "Bij Les 4 Sources bestaan projecten met gedeelde waarden naast elkaar: voedselbossen met Semisto, houtbewerking met De Branches en Planches, zuurdesembroden gebakken op houtvuur met Tranches de Vie… Een collectief van mensen met complementaire en ondernemende profielen, omringd door een heel netwerk van partners.",
+    collectiveLink: "Ontdek ons collectief",
+
+    agendaOverline: "Agenda",
+    agendaTitle: "Binnenkort bij Les 4 Sources ⛅",
+    agendaHighlight: "Binnenkort",
+
+    staysOverline: "Verblijven",
+    staysTitle: "Logies, polyvalente zalen en professionele keuken 🏡",
+    staysHighlight: "Logies",
+    slideAlts: [
+      "Een kamer in een vakantiewoning van Les 4 Sources",
+      "De grote zaal, onder het dakgebinte van de oude schuur",
+      "De kleine zaal, ingericht voor een vergadering",
+      "Een grote kring in de grote zaal",
+    ],
+    slideLabel: "Kies een foto van de logies en de zalen",
+    staysLead:
+      "In onze vele ruimtes ben je welkom voor je verblijven en activiteiten met collega’s, met vrienden of gewoon met het gezin.",
+    gites: ["2 vakantiewoningen", "voor maximaal 23 personen"],
+    bigHall: ["een grote zaal", "voor 30 tot 80 personen"],
+    smallHall: ["een kleine zaal", "voor 10 tot 30 personen"],
+    kitchen: ["een", "professionele keuken"],
+    bivouac: ["een bivak", "voor tenten en hangmatten"],
+    allRentals: "Al onze verhuur",
+
+    projectsOverline: "Samenleven",
+    projectsTitle: "Onze projecten 🎴",
+    projectsHighlight: "projecten",
+    projectsLead: "Bij Les 4 Sources ontstaan zinvolle projecten met gedeelde waarden.",
+    semistoText:
+      "Een collectief ten dienste van wie droomt van voedselbossen: studiebureau, opleidingen en een kwekerij-school",
+    branchesAlt: "De Branches en Planches",
+    branchesText: "Elk stuk hout tot zijn recht laten komen om iets moois, nuttigs en duurzaams te maken",
+    painAlt: "Brood",
+    painText: "Heerlijke zuurdesembroden, elke vrijdag gebakken in de houtoven",
+    allProjects: "Alle projecten",
+
+    barTitle: "Op doortocht als wandelaar of fietser? 🚵🏻",
+    barName: "De bar van Les 4 Sources",
+    barText:
+      "De bar van Les 4 Sources verwelkomt wandelaars en fietsers van zonsopgang tot zonsondergang, en ook iedereen die hier is voor een activiteit of een verhuur.",
+    barButton: "Ontdek de bar",
+
+    groupsOverline: "Groepen",
+    groupsTitle: "Onze activiteiten voor groepen 👥",
+    groupsHighlight: "activiteiten",
+    pizzaAlt: "Pizza Party bij Les 4 Sources",
+    pizzaTitle: "Een Pizza Party voor je groep?",
+    pizzaP1:
+      "Dat kan op dinsdag- en vrijdagavond bij Les 4 Sources! Is het wat frisser, combineer je privé-Pizza Party dan met de huur van onze kleine zaal!",
+    pizzaP2:
+      "Fris je Italiaans op en zing Eros Ramazzotti terwijl je met je vrienden of familie heerlijke pizza’s bakt in onze houtoven.",
+    pizzaBook: "Mijn privé-Pizza Party reserveren",
+    camembert: "Bestaat ook als Camembert Party!",
+    allWorkshops: "De volledige catalogus met workshops voor groepen",
+    catalogue: "Catalogus van de activiteiten",
+    featured: [
+      "🫏 Ontmoeting met de ezelkudde",
+      "🪢 Begeleid klimmen in de bomen",
+      "🤾🏻‍♂️ Kennismaking met discgolf",
+    ],
+
+    supportersTitle: "Wie ons steunt 💚",
+    supportersHighlight: "steunt",
+  },
+  en: {
+    heroOverline: "Les 4 Sources in Yvoir",
+    heroTitle: "Micro-farm, a place of nature and hospitality, a centre for activities and training",
+    heroLead: "A third place in the clearing, between Namur and Dinant.",
+    heroAlts: [
+      "Les 4 Sources from the air in spring: the barn, the ponds and the meadows",
+      "Two donkeys grazing in the meadow, at the edge of the woods",
+      "Sourdough loaves fresh from the wood-fired oven",
+      "A game of disc golf in front of the 4 Sources Bar",
+      "A work meeting in the shade of the trees, on the terrace",
+      "A welding workshop under the dome",
+    ],
+    stays: "Stays and rentals",
+    agenda: "The Les 4 Sources calendar",
+
+    placeOverline: "The place",
+    placeTitle: "A place of nature, shared living and activities",
+    activitiesAlt: "A Pizza Party on the terrace, in front of the 4 Sources Bar",
+    activitiesTitle: "A place for activities",
+    activitiesP1: "A place to enjoy innovative and inspiring experiences with your family, with friends or with colleagues.",
+    activitiesP2:
+      "You’ll find activities in crafts, recharging, reflection or group work projects: donkey bathing, supervised tree climbing, an introduction to disc golf or arc welding, a Pizza Party at the wood-fired oven… Inspiring moments that take you somewhere else, out of the ordinary and out of time.",
+    activitiesLink: "Our activities",
+    natureAlt: "The wooded valley around Les 4 Sources",
+    natureTitle: "A place of nature",
+    natureP1: "A 15-hectare clearing where welcoming biodiversity is part of the project’s DNA.",
+    natureP2:
+      "Through the year, the clearing comes alive: toads in March, midwife toads, barred grass snakes and emperor dragonflies in August, fire salamanders in November… The species spotted by naturalists are regularly recorded on Observations.be, and you can log your own sightings there too.",
+    natureLink: "Biodiversity at Les 4 Sources",
+    collectiveAlt: "Hands gathering apples at the orchard harvest",
+    collectiveTitle: "A place of community life",
+    collectiveP1: ["A third place where ", "various projects", " are taking shape and where 5 households have made their home."],
+    collectiveP2:
+      "At Les 4 Sources, projects with shared values live side by side: food forests with Semisto, woodworking with De Branches en Planches, sourdough bread baked over a wood fire with Tranches de Vie… A collective of people with complementary, entrepreneurial profiles, surrounded by a whole network of partners.",
+    collectiveLink: "Discover our collective",
+
+    agendaOverline: "Calendar",
+    agendaTitle: "Coming up at Les 4 Sources ⛅",
+    agendaHighlight: "Coming up",
+
+    staysOverline: "Stays",
+    staysTitle: "Accommodation, multi-purpose venues and a professional kitchen 🏡",
+    staysHighlight: "Accommodation",
+    slideAlts: [
+      "A bedroom in one of the Les 4 Sources holiday houses",
+      "The large hall, beneath the roof timbers of the old barn",
+      "The small hall set up for a meeting",
+      "A large circle gathered in the large hall",
+    ],
+    slideLabel: "Choose a photo of the accommodation and venues",
+    staysLead: "Our many spaces welcome your stays and activities with colleagues, with friends or simply with your family.",
+    gites: ["2 holiday houses", "sleeping up to 23 people"],
+    bigHall: ["a large hall", "for 30 to 80 people"],
+    smallHall: ["a small hall", "for 10 to 30 people"],
+    kitchen: ["a", "professional kitchen"],
+    bivouac: ["a bivouac", "for tents and hammocks"],
+    allRentals: "Everything we rent out",
+
+    projectsOverline: "Community life",
+    projectsTitle: "Our projects 🎴",
+    projectsHighlight: "projects",
+    projectsLead: "At Les 4 Sources, meaningful projects with shared values are taking root.",
+    semistoText:
+      "A collective serving everyone who dreams of food forests: design office, training courses and a teaching nursery",
+    branchesAlt: "De Branches en Planches",
+    branchesText: "Bringing out the best in any piece of wood to make something beautiful, useful and lasting",
+    painAlt: "Bread",
+    painText: "Delicious sourdough loaves baked in a wood-fired oven every Friday",
+    allProjects: "All projects",
+
+    barTitle: "Walking or cycling through? 🚵🏻",
+    barName: "The 4 Sources Bar",
+    barText:
+      "The 4 Sources bar welcomes walkers and cyclists from sunrise to sunset, as well as anyone visiting for an activity or a rental.",
+    barButton: "Discover the bar",
+
+    groupsOverline: "Groups",
+    groupsTitle: "Our group activities 👥",
+    groupsHighlight: "group activities",
+    pizzaAlt: "Pizza Party at Les 4 Sources",
+    pizzaTitle: "A Pizza Party for your group?",
+    pizzaP1:
+      "It’s possible on Tuesday and Friday evenings at Les 4 Sources! When the weather is cooler, pair your private Pizza Party with hiring our small hall!",
+    pizzaP2:
+      "Brush up your Italian and come and sing Eros Ramazzotti while baking delicious pizzas with your friends or family in our wood-fired oven.",
+    pizzaBook: "Book my private Pizza Party",
+    camembert: "Also available as a Camembert Party!",
+    allWorkshops: "The full catalogue of group workshops",
+    catalogue: "Activity catalogue",
+    featured: ["🫏 Meet the donkey herd", "🪢 Supervised tree climbing", "🤾🏻‍♂️ Introduction to disc golf"],
+
+    supportersTitle: "Our supporters 💚",
+    supportersHighlight: "supporters",
+  },
+});
+
+/** Les rendez-vous datés des deux prochains mois, du plus proche au plus lointain. */
+const upcoming = upcomingEventsWithin(await eventItems(locale), 2);
+
+/** La fiche Pizza Party du catalogue prête sa photo à la section des groupes. */
+const pizzaParty = await activityByPath("/catalogue/pizza-ou-camembert-party", locale);
+/** Sa réservation passe par la page Pizza Party privée de Tranches de Vie. */
+const pizzaBookingUrl = (await getEntry("catalogue", "pizza-ou-camembert-party"))?.data.bookingUrl;
+
+// Les trois activités mises en avant par la page migrée, avec leur photo de fiche.
+const featured = await Promise.all(
+  [
+    "/catalogue/temps-avec-le-troupeau-d-anes",
+    "/catalogue/grimpe-encadree-dans-les-arbres",
+    "/catalogue/initiation-au-disc-golf",
+  ].map(async (path, i) => {
+    const item = await activityByPath(path, locale);
+    return { label: t.featured[i] ?? "", path: href(path), item };
+  }),
+);
+
+/** Les témoignages sont en français (newsletter) : l'accueil NL/EN s'en passe. */
+const temoignages = locale === "fr" ? await homeTemoignages() : [];
+---
+
+<BaseLayout
+  title={d.seoTitle ?? d.title}
+  description={d.description}
+  ogImage={heroDrone}
+  noindex={d.noindex}
+>
+  <HeroSplit
+    overline={t.heroOverline}
+    title={t.heroTitle}
+    lead={t.heroLead}
+    photos={[
+      { src: heroDrone, alt: t.heroAlts[0] ?? "" },
+      { src: heroAnes, alt: t.heroAlts[1] ?? "", position: "70% 50%" },
+      { src: heroPains, alt: t.heroAlts[2] ?? "" },
+      { src: heroDiscGolf, alt: t.heroAlts[3] ?? "" },
+      { src: heroReunion, alt: t.heroAlts[4] ?? "" },
+      { src: heroSoudure, alt: t.heroAlts[5] ?? "", position: "70% 50%" },
+    ]}
+  >
+    <Fragment slot="actions">
+      <Button variant="primary" size="lg" href={href("/sejours")}>{t.stays}</Button>
+      <Button variant="secondary" size="lg" href={href("/agenda")}>{t.agenda}</Button>
+    </Fragment>
+  </HeroSplit>
+
+  <PourQui />
+
+  <Section
+    overline={t.placeOverline}
+    title={t.placeTitle}
+    align="center"
+    surface="paper"
+  >
+    <div class="l4s-rows">
+      <article class="l4s-row">
+        <Image src={photoPizzaParty} alt={t.activitiesAlt} widths={[480, 720, 1080]} sizes="(min-width: 900px) 600px, 100vw" class="l4s-row-photo" />
+        <div>
+          <h3>{t.activitiesTitle}</h3>
+          <p>{t.activitiesP1}</p>
+          <p class="mt-2.5">{t.activitiesP2}</p>
+          <a href={href("/activites")} class="l4s-arrowlink">{t.activitiesLink}</a>
+        </div>
+      </article>
+      <article class="l4s-row">
+        <Image src={photoVallee} alt={t.natureAlt} widths={[480, 720, 1080]} sizes="(min-width: 900px) 600px, 100vw" class="l4s-row-photo" />
+        <div>
+          <h3>{t.natureTitle}</h3>
+          <p>{t.natureP1}</p>
+          <p class="mt-2.5">{t.natureP2}</p>
+          <a href={href("/biodiversite")} class="l4s-arrowlink">{t.natureLink}</a>
+        </div>
+      </article>
+      <article class="l4s-row">
+        <Image src={photoRecolte} alt={t.collectiveAlt} widths={[480, 720, 1080]} sizes="(min-width: 900px) 600px, 100vw" class="l4s-row-photo" />
+        <div>
+          <h3>{t.collectiveTitle}</h3>
+          <p>
+            {t.collectiveP1[0]}<a href={href("/projets")}>{t.collectiveP1[1]}</a>{t.collectiveP1[2]}
+          </p>
+          <p class="mt-2.5">{t.collectiveP2}</p>
+          <a href={href("/notre-collectif")} class="l4s-arrowlink">{t.collectiveLink}</a>
+        </div>
+      </article>
+    </div>
+  </Section>
+
+  <Section overline={t.agendaOverline} title={t.agendaTitle} highlight={t.agendaHighlight} align="center">
+    {upcoming.length > 0 && <EventGrid items={upcoming} cols={4} snap expire />}
+
+    <div class:list={["flex justify-center", upcoming.length > 0 && "mt-9"]}>
+      <Button variant="secondary" href={href("/agenda")}>{t.agenda}</Button>
+    </div>
+  </Section>
+
+  <Section overline={t.staysOverline} title={t.staysTitle} highlight={t.staysHighlight} align="center" surface="paper">
+    <div class="grid grid-cols-1 items-center gap-10 md:grid-cols-[1.1fr_1fr] md:gap-12">
+      <Slideshow
+        slides={[
+          { src: photoChambre, alt: t.slideAlts[0] ?? "" },
+          { src: photoGrandeSalle, alt: t.slideAlts[1] ?? "" },
+          { src: photoPetiteSalle, alt: t.slideAlts[2] ?? "" },
+          { src: photoCercle, alt: t.slideAlts[3] ?? "" },
+        ]}
+        sizes="(min-width: 768px) 560px, 100vw"
+        label={t.slideLabel}
+      />
+
+      <div>
+        <Lead class="mb-5">{t.staysLead}</Lead>
+
+        <ul class="m-0 mb-6 grid list-disc gap-2 pl-6 font-body text-body">
+          <li><b><a href={href("/sejours/hebergements-yvoir")}>{t.gites[0]}</a></b> {t.gites[1]}</li>
+          <li><b><a href={href("/sejours/salles")}>{t.bigHall[0]}</a></b> {t.bigHall[1]}</li>
+          <li><b><a href={href("/sejours/salles")}>{t.smallHall[0]}</a></b> {t.smallHall[1]}</li>
+          <li>{t.kitchen[0]} <b><a href={href("/sejours/salles")}>{t.kitchen[1]}</a></b></li>
+          <li><b><a href={href("/sejours/bivouac")}>{t.bivouac[0]}</a></b> {t.bivouac[1]}</li>
+        </ul>
+
+        <Button variant="primary" href={href("/sejours")}>{t.allRentals}</Button>
+      </div>
+    </div>
+  </Section>
+
+  <Section overline={t.projectsOverline} title={t.projectsTitle} highlight={t.projectsHighlight} align="center">
+    <Lead class="mx-auto -mt-4 mb-10 max-w-[52ch] text-center">{t.projectsLead}</Lead>
+
+    <div class="l4s-snap-row sm:grid sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+      <Card hoverable image={semisto} imageAlt="Semisto" imageAspect="16/10">
+        <h3 class="mb-2 font-display text-h4 font-bold">
+          <a
+            href={href("/projets/semisto")}
+            class="l4s-stretch-link l4s-card-title text-inherit no-underline hover:text-teal-soft">Semisto</a
+          >
+        </h3>
+        <p class="font-body text-small text-ink-2">{t.semistoText}</p>
+      </Card>
+
+      <Card hoverable image={branches} imageAlt={t.branchesAlt} imageAspect="16/10">
+        <h3 class="mb-2 font-display text-h4 font-bold">
+          <a
+            href={href("/projets/de-branches-en-planches")}
+            class="l4s-stretch-link l4s-card-title text-inherit no-underline hover:text-teal-soft"
+            >De Branches en Planches</a
+          >
+        </h3>
+        <p class="font-body text-small text-ink-2">{t.branchesText}</p>
+      </Card>
+
+      <Card hoverable image={pain} imageAlt={t.painAlt} imageAspect="16/10">
+        <h3 class="mb-2 font-display text-h4 font-bold">
+          <a
+            href={href("/projets/tranches-de-vie")}
+            class="l4s-stretch-link l4s-card-title text-inherit no-underline hover:text-teal-soft">Tranches de Vie</a
+          >
+        </h3>
+        <p class="font-body text-small text-ink-2">{t.painText}</p>
+      </Card>
+    </div>
+
+    <div class="mt-9 flex justify-center">
+      <Button variant="secondary" href={href("/projets")}>{t.allProjects}</Button>
+    </div>
+  </Section>
+
+  <Section title={t.barTitle} surface="teal">
+    <div class="grid grid-cols-1 gap-10">
+      <div>
+        <h3 class="mb-2.5 font-display text-h3 font-bold">
+          <Highlight thickness={1}>{t.barName}</Highlight>
+        </h3>
+        <p class="font-body text-body text-white/90">{t.barText}</p>
+        <div class="mt-5">
+          <Button variant="highlight" href={href("/le-bar-des-4-sources")}>{t.barButton}</Button>
+        </div>
+      </div>
+
+    </div>
+  </Section>
+
+  <Section overline={t.groupsOverline} title={t.groupsTitle} highlight={t.groupsHighlight} align="center" surface="paper">
+    <div class="grid grid-cols-1 items-center gap-10 md:grid-cols-[1fr_1.4fr] md:gap-12">
+      {
+        pizzaParty?.cover && (
+          <Photo
+            src={pizzaParty.cover}
+            alt={t.pizzaAlt}
+            widths={[480, 720, 960]}
+            sizes="(min-width: 768px) 470px, 100vw"
+            class="block aspect-[4/3] w-full rounded-photo object-cover"
+          />
+        )
+      }
+
+      <div>
+        <h3 class="mb-2.5 font-display text-h4 font-bold">
+          🍕 <a href={href("/catalogue/pizza-ou-camembert-party")}>{t.pizzaTitle}</a>
+        </h3>
+        <p class="font-body text-body">{t.pizzaP1}</p>
+        <p class="mt-2.5 font-body text-body">{t.pizzaP2}</p>
+        <div class="mt-5 flex flex-wrap gap-3">
+          {
+            pizzaBookingUrl && (
+              <Button variant="primary" href={pizzaBookingUrl} rel="noopener">
+                {t.pizzaBook}
+              </Button>
+            )
+          }
+          <Button variant="secondary" href={href("/catalogue/camembert-party")}>{t.camembert}</Button>
+        </div>
+      </div>
+    </div>
+
+    {/* Les pages par public, autrefois listées ici, sont le bandeau « Pour qui ? » sous le hero. */}
+    <div class="mt-12">
+      <div>
+        <Button
+          variant="secondary"
+          href={href("/activites")}
+          class="h-auto! max-w-full whitespace-normal! py-2.5 text-center leading-snug"
+          >{t.allWorkshops}</Button
+        >
+      </div>
+    </div>
+
+    <div class="mt-12">
+      <p class="l4s-overline mb-4">{t.catalogue}</p>
+      <div class="l4s-snap-row sm:grid sm:grid-cols-3 sm:gap-5">
+        {
+          featured.map((a) => (
+            <Card
+              hoverable
+              image={a.item?.cover}
+              imageAlt={a.label}
+              imageAspect="16/10"
+              pole={a.item?.pole}
+              padding={16}
+            >
+              <p class="font-display text-h4 font-bold">
+                <a
+                  href={a.path}
+                  class="l4s-stretch-link l4s-card-title text-inherit no-underline hover:text-teal-soft"
+                >
+                  {a.label}
+                </a>
+              </p>
+            </Card>
+          ))
+        }
+      </div>
+    </div>
+  </Section>
+
+  {/* Ce que les visiteur·euse·s en disent, repris de la newsletter : après les
+      activités pour groupes (papier), sur fond teinté. */}
+  <Temoignages items={temoignages} align="center" />
+
+  {/* Sur blanc et centrés, comme les autres en-têtes de section : la bande qui
+      suit est celle de la newsletter, sur fond teinté. */}
+  <Section title={t.supportersTitle} highlight={t.supportersHighlight} align="center" class="border-t-[1.5px] border-line-soft">
+    <div class="flex flex-wrap items-center justify-center gap-x-14 gap-y-8 sm:gap-x-20">
+      <Image
+        src={soutienWallonie}
+        alt="Wallonie Relance"
+        widths={[240, 300]}
+        sizes="120px"
+        class="h-auto max-h-[120px] w-auto object-contain"
+      />
+      <Image
+        src={soutienCyrys}
+        alt="Fondation Cyrys"
+        widths={[240, 300]}
+        sizes="120px"
+        class="h-auto max-h-[120px] w-auto object-contain"
+      />
+    </div>
+  </Section>
+</BaseLayout>

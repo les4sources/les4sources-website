@@ -4,14 +4,24 @@ import Button from "@components/ds/Button.astro";
 import Highlight from "@components/ds/Highlight.astro";
 import Section from "@components/ds/Section.astro";
 import { primaryNav } from "@lib/nav";
+import { HTML_LANG } from "@lib/i18n";
+import { routeMap } from "@lib/translations";
 
-const nav = primaryNav();
+const nav = primaryNav("fr", await routeMap());
 
 // Les trois portes d'entrée du site — toutes existent dans la navigation réelle.
 const doors = [
   { label: "L'agenda", href: "/agenda" },
   { label: "Les séjours", href: "/sejours" },
   { label: "Nous contacter", href: "/contact" },
+];
+
+// Une seule 404 sert tout le site : une ligne courte dans chaque autre langue
+// mène à son accueil (pas de ponctuation haute, que la typographie française
+// espacerait).
+const otherLanguages = [
+  { lang: HTML_LANG.nl, text: "Deze pagina bestaat niet.", link: "Naar de Nederlandstalige site", href: "/nl" },
+  { lang: HTML_LANG.en, text: "This page does not exist.", link: "Go to the English site", href: "/en" },
 ];
 ---
 
@@ -27,6 +37,15 @@ const doors = [
     <p class="mt-5 max-w-[560px] font-body text-lead text-white/85">
       Le lien est peut-être ancien, ou la page a changé d'adresse.
     </p>
+    <ul class="m-0 mt-4 list-none space-y-1 p-0 font-ui text-small text-white/85">
+      {
+        otherLanguages.map((o) => (
+          <li lang={o.lang}>
+            {o.text} <a href={o.href} hreflang={o.lang} class="font-semibold text-white">{o.link} →</a>
+          </li>
+        ))
+      }
+    </ul>
 
     <div class="mt-8 flex flex-wrap gap-3">
       {

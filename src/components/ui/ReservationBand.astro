@@ -10,7 +10,9 @@
  */
 import Button from "@components/ds/Button.astro";
 import Section from "@components/ds/Section.astro";
+import { pick } from "@lib/i18n";
 import { site } from "@lib/site";
+import { localizer } from "@lib/translations";
 
 interface Props {
   /** Ajoute les raccourcis Tarifs et Disponibilités (pages séjours). */
@@ -22,13 +24,61 @@ interface Props {
 
 const { practical = true, id, class: className } = Astro.props;
 
-const NEEDS = [
-  "Hébergements",
-  "Salles et/ou cuisine professionnelle",
-  "Espace bivouac et/ou van aménagé",
-  "Activités",
-  "Repas préparés, boulangerie et pizza/camembert parties",
-];
+const locale = Astro.locals.locale;
+const href = await localizer(locale);
+const t = pick(locale, {
+  fr: {
+    title: "Alors, envie de venir aux 4 Sources ?",
+    intro: "Complète notre formulaire pour nous envoyer une demande de réservation. Il te permet de préciser tes besoins :",
+    needs: [
+      "Hébergements",
+      "Salles et/ou cuisine professionnelle",
+      "Espace bivouac et/ou van aménagé",
+      "Activités",
+      "Repas préparés, boulangerie et pizza/camembert parties",
+    ],
+    request: "Faire une demande de séjour",
+    rates: "Tarifs",
+    availability: "Disponibilités",
+    question: "Une question au sujet des séjours ?",
+    contact: "Contacte Malau à",
+    or: "ou au",
+  },
+  nl: {
+    title: "Zin om naar Les 4 Sources te komen?",
+    intro: "Vul ons formulier in om ons een reserveringsaanvraag te sturen. Zo kun je je wensen aangeven:",
+    needs: [
+      "Logies",
+      "Zalen en/of professionele keuken",
+      "Bivakplek en/of ingerichte camper",
+      "Activiteiten",
+      "Bereide maaltijden, bakkerij en pizza-/camembertparty's",
+    ],
+    request: "Een verblijf aanvragen",
+    rates: "Tarieven",
+    availability: "Beschikbaarheid",
+    question: "Een vraag over de verblijven?",
+    contact: "Neem contact op met Malau via",
+    or: "of op",
+  },
+  en: {
+    title: "So, fancy coming to Les 4 Sources?",
+    intro: "Fill in our form to send us a booking request. It lets you tell us what you need:",
+    needs: [
+      "Accommodation",
+      "Venues and/or professional kitchen",
+      "Bivouac area and/or campervan",
+      "Activities",
+      "Prepared meals, bakery and pizza/camembert parties",
+    ],
+    request: "Request a stay",
+    rates: "Rates",
+    availability: "Availability",
+    question: "A question about stays?",
+    contact: "Contact Malau at",
+    or: "or on",
+  },
+});
 
 const telHref = `tel:${site.phone.replace(/\s+/g, "")}`;
 ---
@@ -40,15 +90,14 @@ const telHref = `tel:${site.phone.replace(/\s+/g, "")}`;
       l'en-tête. */}
   <div class="grid grid-cols-1 gap-10 md:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] md:items-center md:gap-14">
     <div>
-      <h2 class="font-display text-h2 font-bold text-white">Alors, envie de venir aux 4 Sources ?</h2>
+      <h2 class="font-display text-h2 font-bold text-white">{t.title}</h2>
       <p class="mt-4 max-w-[60ch] font-body text-body text-white/90">
-        Complète notre formulaire pour nous envoyer une demande de réservation. Il te permet de
-        préciser tes besoins :
+        {t.intro}
       </p>
       <ul class="m-0 mt-5 grid list-none gap-x-6 gap-y-2.5 p-0 font-body text-body text-white sm:grid-cols-2">
         {/* Le ✔️ de la charte est une coche sombre : sur teal elle disparaît.
             Même coche, en jaune surligneur, dessinée en texte. */}
-        {NEEDS.map((need) => (
+        {t.needs.map((need) => (
           <li class="flex gap-2.5">
             <span aria-hidden="true" class="font-ui font-bold text-highlight">✓</span>
             <span>{need}</span>
@@ -59,20 +108,20 @@ const telHref = `tel:${site.phone.replace(/\s+/g, "")}`;
 
     <div class="rounded-photo bg-white/[0.06] p-6 ring-1 ring-white/15 md:p-7">
       <Button variant="highlight" size="lg" href={site.reservationUrl} fullWidth>
-        Faire une demande de séjour
+        {t.request}
       </Button>
       {
         practical && (
           <div class="mt-3 grid grid-cols-2 gap-2.5">
-            <Button variant="inverse" href="/sejours/tarifs" fullWidth>Tarifs</Button>
-            <Button variant="inverse" href="/sejours/disponibilites" fullWidth>Disponibilités</Button>
+            <Button variant="inverse" href={href("/sejours/tarifs")} fullWidth>{t.rates}</Button>
+            <Button variant="inverse" href={href("/sejours/disponibilites")} fullWidth>{t.availability}</Button>
           </div>
         )
       }
       <p class="mt-6 border-t border-white/15 pt-5 font-body text-small text-white/90 [&_a]:text-white">
-        💁 <b class="text-white">Une question au sujet des séjours ?</b> Contacte Malau à <a
+        💁 <b class="text-white">{t.question}</b> {t.contact} <a
           href={`mailto:${site.emailSejours}`}>{site.emailSejours}</a
-        > ou au <a href={telHref} class="whitespace-nowrap">{site.phone}</a>.
+        > {t.or} <a href={telHref} class="whitespace-nowrap">{site.phone}</a>.
       </p>
     </div>
   </div>

@@ -3,13 +3,16 @@
  * Témoignages — « Ils sont passés par ici », la rubrique de la newsletter,
  * reprise sur le site. Les textes viennent de `src/data/temoignages.yaml`, à
  * l'identique de la newsletter d'origine ; rien ne s'affiche quand la page n'en
- * a aucun (jamais de faux témoignage pour remplir).
+ * a aucun (jamais de faux témoignage pour remplir). Dans une page NL ou EN, la
+ * citation est sa traduction (`quote_nl`, `quote_en`), la signature celle d'origine.
  *
- * `path` choisit les témoignages d'une page (son legacyPath) ; `items` passe
- * une sélection déjà faite (la page d'accueil).
+ * `path` choisit les témoignages d'une page (son legacyPath, français ou
+ * traduit) ; `items` passe une sélection déjà faite (la page d'accueil).
  */
 import Section from "@components/ds/Section.astro";
-import { temoignagesFor, type Temoignage } from "@lib/temoignages";
+import { HTML_LANG, pick } from "@lib/i18n";
+import { quoteIn, temoignagesFor, type Temoignage } from "@lib/temoignages";
+import { frenchPathOf } from "@lib/translations";
 
 type Surface = "transparent" | "paper" | "subtle";
 
@@ -22,7 +25,9 @@ interface Props {
 }
 
 const { path, items, surface = "subtle", align = "start", narrow = false } = Astro.props;
-const list = items ?? (path ? await temoignagesFor(path) : []);
+const locale = Astro.locals.locale;
+// Les témoignages sont rangés par chemin français : un chemin traduit y est ramené.
+const list = items ?? (path ? await temoignagesFor(locale === "fr" ? path : await frenchPathOf(path)) : []);
 // Les cartes se détachent du fond : blanches sur fond teinté, papier sur blanc.
 const card = surface === "transparent" ? "bg-paper" : "bg-white";
 const cols =
@@ -31,30 +36,39 @@ const cols =
     : list.length === 2
       ? "grid-cols-1 md:grid-cols-2"
       : "grid-cols-1 md:grid-cols-2 lg:grid-cols-3";
+
+const t = pick(locale, {
+  fr: { overline: "Témoignages", title: "Ils sont passés par ici 💬", highlight: "passés par ici" },
+  nl: { overline: "Getuigenissen", title: "Zij kwamen langs 💬", highlight: "kwamen langs" },
+  en: { overline: "Testimonials", title: "They stopped by 💬", highlight: "stopped by" },
+});
 ---
 
 {
   list.length > 0 && (
     <Section
-      overline="Témoignages"
-      title="Ils sont passés par ici 💬"
-      highlight="passés par ici"
+      overline={t.overline}
+      title={t.title}
+      highlight={t.highlight}
       surface={surface}
       align={align}
       narrow={narrow}
     >
       <div class:list={["grid gap-6", cols]}>
-        {list.map((t) => (
-          <figure class:list={["flex flex-col rounded-photo p-7", card]}>
-            <span aria-hidden="true" class="font-display text-h1 leading-none text-highlight">
-              “
-            </span>
-            <blockquote class="mt-1 flex-1 font-display text-lead italic text-ink">
-              <p>{t.quote}</p>
-            </blockquote>
-            <figcaption class="mt-5 font-ui text-ui font-semibold text-ink-2">— {t.author}</figcaption>
-          </figure>
-        ))}
+        {list.map((item) => {
+          const quote = quoteIn(item, locale);
+          return (
+            <figure class:list={["flex flex-col rounded-photo p-7", card]}>
+              <span aria-hidden="true" class="font-display text-h1 leading-none text-highlight">
+                “
+              </span>
+              <blockquote class="mt-1 flex-1 font-display text-lead italic text-ink" lang={quote.fallback ? HTML_LANG.fr : undefined}>
+                <p>{quote.text}</p>
+              </blockquote>
+              <figcaption class="mt-5 font-ui text-ui font-semibold text-ink-2">— {item.author}</figcaption>
+            </figure>
+          );
+        })}
       </div>
     </Section>
   )
