@@ -67,13 +67,14 @@ const t = pick(locale, {
   },
 });
 
-/** Markdown en ligne de cette page : du gras, rien d'autre. Le texte est échappé. */
+/** Markdown en ligne de cette page : du gras et des liens internes, rien d'autre. Le texte est échappé. */
 const inline = (text: string): string =>
   text
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
-    .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+    .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
+    .replace(/\[([^\]]+)\]\((\/[^)\s"]*)\)/g, '<a href="$2">$1</a>');
 
 const paragraphs = (block: string): string[] =>
   block

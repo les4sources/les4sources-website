@@ -2,7 +2,7 @@
 title: "La Chevêche"
 description: "A unique, characterful home for 8 people, in an eco-village where 5 households live, in a forest clearing."
 legacyPath: "/en/stays/accommodation-yvoir/la-cheveche-holiday-house-8-people"
-source: "598fa30acdcf"
+source: "17d9ea62a42b"
 coverAlt: "La Chevêche"
 ---
 
@@ -49,7 +49,7 @@ Each bedroom has its own shower room with shower, washbasin and toilet.
 
 ### Bed linen
 
-Please bring your own bed linen. If needed, we provide linen for 10 €/bed.
+Please bring your own bed linen. If needed, we provide linen: 10 € per single bed, 20 € per double bed.
 
 ### Arrival and departure
 

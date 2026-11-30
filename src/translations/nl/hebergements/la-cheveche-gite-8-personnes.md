@@ -2,7 +2,7 @@
 title: "La Chevêche"
 description: "Een uniek logies met karakter voor 8 personen, in een ecodorp waar 5 gezinnen wonen, op een open plek omringd door bossen."
 legacyPath: "/nl/verblijven/logies-yvoir/la-cheveche-vakantiewoning-8-personen"
-source: "598fa30acdcf"
+source: "17d9ea62a42b"
 coverAlt: "La Chevêche"
 ---
 
@@ -49,7 +49,7 @@ Elke kamer heeft een eigen douchekamer met douche, lavabo en wc.
 
 ### Beddengoed
 
-We vragen je om je eigen beddengoed mee te brengen. Indien nodig voorzien wij lakens voor 10 €/bed.
+We vragen je om je eigen beddengoed mee te brengen. Indien nodig voorzien wij lakens: 10 € per eenpersoonsbed, 20 € per tweepersoonsbed.
 
 ### Aankomst en vertrek
 

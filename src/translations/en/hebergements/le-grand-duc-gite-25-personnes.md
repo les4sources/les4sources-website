@@ -2,7 +2,7 @@
 title: "Le Grand-Duc"
 description: "A unique, characterful group home for up to 23 people, in an eco-village where 5 households live: 7 bedrooms with shower rooms, over 3 floors."
 legacyPath: "/en/stays/accommodation-yvoir/le-grand-duc-holiday-house-23-people"
-source: "8d1149e121ac"
+source: "82062bbdf72c"
 coverAlt: "Le Grand-Duc"
 ---
 
@@ -48,7 +48,7 @@ Each bedroom has its own shower room with shower, washbasin and toilet.
 
 ### Bed linen
 
-Please bring your own bed linen. If needed, we provide linen for 10 €/bed.
+Please bring your own bed linen. If needed, we provide linen: 10 € per single bed, 20 € per double bed.
 
 ### Arrival and departure
 

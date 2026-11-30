@@ -2,7 +2,7 @@
 title: "Le Grand-Duc"
 description: "Een uniek groepslogies met karakter voor tot 23 personen, in een ecodorp waar 5 gezinnen wonen: 7 kamers met douchekamer, op 3 verdiepingen."
 legacyPath: "/nl/verblijven/logies-yvoir/le-grand-duc-vakantiewoning-23-personen"
-source: "8d1149e121ac"
+source: "82062bbdf72c"
 coverAlt: "Le Grand-Duc"
 ---
 
@@ -48,7 +48,7 @@ Elke kamer heeft een eigen douchekamer met douche, lavabo en wc.
 
 ### Beddengoed
 
-We vragen je om je eigen beddengoed mee te brengen. Indien nodig voorzien wij lakens voor 10 €/bed.
+We vragen je om je eigen beddengoed mee te brengen. Indien nodig voorzien wij lakens: 10 € per eenpersoonsbed, 20 € per tweepersoonsbed.
 
 ### Aankomst en vertrek
 

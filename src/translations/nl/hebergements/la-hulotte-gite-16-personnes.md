@@ -2,7 +2,7 @@
 title: "La Hulotte"
 description: "Een uniek logies met karakter voor 15 personen, in een ontmoetingsplek waar 5 gezinnen wonen, op een open plek omringd door bossen."
 legacyPath: "/nl/verblijven/logies-yvoir/la-hulotte-vakantiewoning-15-personen"
-source: "717b3158ed0e"
+source: "c5c11a759bcc"
 coverAlt: "La Hulotte"
 ---
 
@@ -38,7 +38,7 @@ Elke kamer heeft een eigen douchekamer met douche, lavabo en wc.
 
 ### Beddengoed
 
-We vragen je om je eigen beddengoed mee te brengen. Indien nodig voorzien wij lakens voor 10 €/bed.
+We vragen je om je eigen beddengoed mee te brengen. Indien nodig voorzien wij lakens: 10 € per eenpersoonsbed, 20 € per tweepersoonsbed.
 
 ### Aankomst en vertrek
 
