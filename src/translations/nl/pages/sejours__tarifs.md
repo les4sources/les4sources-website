@@ -2,7 +2,7 @@
 title: "Tarieven voor logies en zalen"
 description: "Tarieven voor de vakantiewoningen, kamers, het bivak, de zaalverhuur en de professionele keuken van Les 4 Sources in Yvoir."
 legacyPath: "/nl/verblijven/tarieven"
-source: "482c1f1ab152"
+source: "c8083df13aa3"
 coverAlt: "Tarieven voor logies en zalen"
 ---
 
@@ -35,7 +35,7 @@ Alleen, met z’n tweeën, met het gezin of in een klein groepje: we ontvangen j
 
 👉 Wil je een bed of een kamer huren? Neem contact met ons op via [sejours@les4sources.be](mailto:sejours@les4sources.be).
 
-✍️ Kom je in alle rust werken? De [werkretraite](/sejours/retraite-de-travail) combineert een kamer, een bureau in de coworking en maaltijden, voor 2 tot 5 nachten.
+✍️ Kom je in alle rust werken? De [werkretraite](/sejours/retraite-de-travail) combineert een kamer en een bureau in de coworking, voor 2 tot 5 nachten.
 
 ### Kamperen, met een ingerichte van of een mobilhome ⛺️
 
@@ -120,7 +120,6 @@ Neem Les 4 Sources helemaal in en huur de hele oude boerderij!
 ## Andere tarieven 💶
 
 - [Elke activiteitenpagina](/activites) vermeldt het **tarief van die activiteit**
-- De tarieven van **de bakkerij** krijg je bij de bevestiging van je verblijf
 - De [coworking](/coworking) betaal je per dag of met een pakket, vanaf 15 € per dag
 - Wil je een verblijf, een nacht in het bivak of een activiteit cadeau doen? Ontdek [onze cadeaubonnen](/bons-cadeaux), vanaf 20 €
 - Organiseer je een workshop? Voorbeeldprijzen per deelnemer vind je op [Organiseer je workshop bij Les 4 Sources](/organiser-un-stage)

@@ -3,7 +3,7 @@ title: "Bivak, campervans en motorhomes"
 seoTitle: "Bivak, campervan en motorhome tussen Namen en Dinant"
 description: "Zet je tent of hangmat op, of parkeer je campervan op een Natura 2000-open plek in Yvoir, tussen Namen en Dinant. Vanaf 7,5 € per nacht."
 legacyPath: "/nl/verblijven/bivak"
-source: "871176c62c98"
+source: "26487007a006"
 coverAlt: "Een tent tussen de bomen van het bos van Les 4 Sources"
 ---
 
@@ -83,8 +83,6 @@ Scouts, jongeren, vrienden op uitstap, gasten van een [bruiloft](/mariage-champe
 - 🔥 **Een vuurkorf** voor je kampvuur ’s avonds
 - 🔌 **Elektriciteit** voor de campervans
 - ☕ **[De landelijke bar](/le-bar-des-4-sources)**, open van zonsopgang tot zonsondergang op het terras pal op het zuiden
-- 🥖 **Het zuurdesembrood van [Tranches de Vie](/projets/tranches-de-vie)**, elke vrijdag gebakken in de houtoven
-- 🍕 **Een [Pizza Party](/catalogue/pizza-ou-camembert-party)** mogelijk op dinsdag- en vrijdagavond
 
 Er wordt geen ontbijt gebracht: neem je eigen koffie mee, of kom hem drinken in de bar.
 <!-- /columns -->
@@ -180,7 +178,7 @@ Een stuk weide ontvangt de tenten van groepen, tot 25 personen. Het bivak telt i
 
 #### Waar kan ik eten kopen?
 
-Er wordt geen ontbijt gebracht. De bar is open van zonsopgang tot zonsondergang, het brood van Tranches de Vie komt op vrijdag uit de oven, en een Pizza Party is mogelijk op dinsdag- en vrijdagavond.
+Er wordt geen ontbijt gebracht. De bar is open van zonsopgang tot zonsondergang.
 
 ## Reserveer je nacht 📩
 

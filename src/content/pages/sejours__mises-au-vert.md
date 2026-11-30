@@ -1,7 +1,7 @@
 ---
-title: "Ta mise au vert tout compris, à 20 minutes de Namur"
+title: "Ta mise au vert à 20 minutes de Namur"
 seoTitle: "Mise au vert près de Namur : forfaits 1 à 3 jours"
-description: "Salle, repas cuisinés sur place, gîte et balade avec nos ânes à Yvoir, près de Namur. Un prix par personne, sans surprise, pour 6 à 23 personnes."
+description: "Salle, gîte et balade avec nos ânes à Yvoir, près de Namur. Un prix par personne, sans surprise, pour 6 à 23 personnes."
 legacyPath: "/sejours/mises-au-vert"
 cover: "../../assets/migration/sejours__mises-au-vert/01-img_4040.jpg"
 coverAlt: "Une équipe en réunion dans la petite salle des 4 Sources"
@@ -12,7 +12,7 @@ embeds:
     title: "Demande de devis pour une mise au vert"
 ---
 
-15 hectares de nature classés Natura 2000, entre Namur (20 min) et Dinant (10 min), à 1 h 30 de Bruxelles. Tu choisis ton forfait, on s'occupe de la salle, des repas, du gîte et de l'activité : ton équipe n'a plus qu'à travailler, et à souffler.
+15 hectares de nature classés Natura 2000, entre Namur (20 min) et Dinant (10 min), à 1 h 30 de Bruxelles. Tu choisis ton forfait, on s'occupe de la salle, du gîte et de l'activité : ton équipe n'a plus qu'à travailler, et à souffler.
 
 <a class="button" href="#nos-trois-forfaits-">Voir les forfaits</a> <a class="button" href="#demander-ton-devis-">Demander un devis</a>
 
@@ -45,7 +45,7 @@ On accueille des équipes de **6 à 23 personnes** qui ont besoin de sortir du b
 
 ## Nos trois forfaits 🌿
 
-Prix en semaine, par personne, TVAC : hébergement, repas, salle, pauses, draps et activité compris. Le prix exact dépend de la taille de ton groupe, la grille complète est juste en dessous.
+Prix en semaine, par personne, TVAC : hébergement, salle, pauses, draps et activité compris, hors repas. Le prix exact dépend de la taille de ton groupe, la grille complète est juste en dessous.
 
 <!-- columns -->
 <!-- column width="33%" -->
@@ -56,10 +56,9 @@ Prix en semaine, par personne, TVAC : hébergement, repas, salle, pauses, draps 
 
 - Petite salle de travail équipée
 - Pauses du matin et de l'après-midi
-- Repas de midi cuisiné sur place
 - Balade avec un âne (2 h)
 
-**Dès 52 € par personne**
+**Dès 35 € par personne**
 
 <a class="button" href="https://tally.so/r/5XxogN?forfait=1%20jour">Demander un devis pour ce forfait</a>
 
@@ -73,11 +72,10 @@ Prix en semaine, par personne, TVAC : hébergement, repas, salle, pauses, draps 
 
 - 1 nuit en gîte, draps compris
 - Petite salle 2 jours + soirée
-- Midi, souper, midi
 - 4 pauses
 - Balade avec un âne (2 h)
 
-**Dès 157 € par personne**
+**Dès 105 € par personne**
 
 <a class="button" href="https://tally.so/r/5XxogN?forfait=2%20jours">Demander un devis pour ce forfait</a>
 
@@ -89,11 +87,10 @@ Prix en semaine, par personne, TVAC : hébergement, repas, salle, pauses, draps 
 
 - 2 nuits en gîte, draps compris
 - Petite salle 3 jours + 2 soirées
-- 5 repas (3 midis, 2 soupers)
 - 6 pauses
 - Balade avec un âne + un 2e atelier ou un temps libre
 
-**Dès 266 € par personne**
+**Dès 180 € par personne**
 
 <a class="button" href="https://tally.so/r/5XxogN?forfait=3%20jours">Demander un devis pour ce forfait</a>
 
@@ -101,22 +98,21 @@ Prix en semaine, par personne, TVAC : hébergement, repas, salle, pauses, draps 
 
 ## Comparer les forfaits 📋
 
-Dès 79 € par personne et par jour, tout compris.
+Dès 35 € par personne et par jour, hors repas.
 
 |  | 1 jour | 2 jours (1 nuit) | 3 jours (2 nuits) |
 | --- | --- | --- | --- |
 | Horaires | 9 h → 17 h | J1 9 h 30 → J2 17 h | J1 9 h 30 → J3 16 h |
 | Nuits en gîte | — | 1 | 2 |
 | Salle de travail | 1 jour | 2 jours + soirée | 3 jours + 2 soirées |
-| Repas | 1 midi | 2 midis, 1 souper | 3 midis, 2 soupers |
 | Pauses | 2 | 4 | 6 |
 | Draps | — | Compris | Compris |
 | Activité | Balade avec un âne | Balade avec un âne | Balade avec un âne + 2e atelier ou temps libre |
-| **6 à 10 personnes** | **75 €** | **193 €** | **322 €** |
-| **11 à 15 personnes** | **55 €** | **163 €** | **272 €** |
-| **16 à 23 personnes** | **52 €** | **157 €** | **266 €** |
+| **6 à 10 personnes** | **58 €** | **141 €** | **236 €** |
+| **11 à 15 personnes** | **38 €** | **111 €** | **186 €** |
+| **16 à 23 personnes** | **35 €** | **105 €** | **180 €** |
 
-*Prix par personne, en semaine, TVAC (TVA à 0 %). Le petit-déjeuner n’est pas compris : chaque gîte a sa cuisine équipée. Le week-end et pour plus de 23 personnes, on te fait un devis sur mesure.*
+*Prix par personne, en semaine, TVAC (TVA à 0 %). Les repas ne sont pas compris : chaque gîte a sa cuisine équipée, et on peut te transmettre notre liste de traiteurs. Le week-end et pour plus de 23 personnes, on te fait un devis sur mesure.*
 
 ## À quoi ressemble ta mise au vert ? 🗓️
 
@@ -124,18 +120,18 @@ C'est un exemple : tu gardes la main sur ton programme, on s'adapte.
 
 ### La journée au vert
 
-- **9 h** accueil café · **9 h 30** temps de travail · **10 h 45** pause · **12 h 30** repas de midi
+- **9 h** accueil café · **9 h 30** temps de travail · **10 h 45** pause · **12 h 30** pause de midi
 - **14 h** balade avec un âne · **16 h** pause et travail de clôture · **17 h** départ
 
 ### Le 24 h au vert
 
-- **Jour 1** : 9 h 30 accueil café et travail · 12 h 30 midi · 14 h balade avec un âne · 16 h 30 pause, installation au gîte, travail · 19 h souper · soirée en salle jusqu'à 23 h
+- **Jour 1** : 9 h 30 accueil café et travail · 12 h 30 midi · 14 h balade avec un âne · 16 h 30 pause, installation au gîte, travail · soirée en salle jusqu'à 23 h
 - **Jour 2** : 9 h travail · 10 h 45 pause · 11 h gîte libéré · 12 h 30 midi · 14 h travail de clôture · 15 h 30 pause · 17 h départ
 
 ### La longue mise au vert
 
 - **Jour 1** : comme le jour 1 du 24 h au vert
-- **Jour 2** : 9 h travail · 12 h 30 midi · 14 h deuxième atelier ou temps libre sur les sentiers · 16 h 30 travail · 19 h souper
+- **Jour 2** : 9 h travail · 12 h 30 midi · 14 h deuxième atelier ou temps libre sur les sentiers · 16 h 30 travail
 - **Jour 3** : 9 h travail et décisions · 11 h gîte libéré · 12 h 30 midi · 14 h clôture · 16 h départ
 
 ![Pause sur la terrasse](../../assets/migration/sejours__mises-au-vert/04-img_6987.jpg)
@@ -149,7 +145,6 @@ Deux heures dehors avec notre troupeau de 24 ânes. Ton équipe apprend à appro
 
 ### Envie d'ajouter quelque chose ?
 
-- [Pizza Party au feu de bois](/catalogue/pizza-ou-camembert-party), le mardi ou le vendredi soir
 - [Grimpe encadrée dans les arbres](/catalogue/grimpe-encadree-dans-les-arbres)
 - [Un tour à la découverte du projet des 4 Sources](/catalogue/decouverte-du-projet-des-4-sources)
 - [Présentation de la gouvernance par cycle](/catalogue/prsentation-de-la-gouvernance-par-cycle)
@@ -164,7 +159,7 @@ Deux heures dehors avec notre troupeau de 24 ânes. Ton équipe apprend à appro
 ## Le lieu 🏡
 
 <!-- columns -->
-<!-- column width="33%" -->
+<!-- column width="50%" -->
 
 ### Trois gîtes
 
@@ -174,7 +169,7 @@ Deux heures dehors avec notre troupeau de 24 ânes. Ton équipe apprend à appro
 
 On choisit le gîte selon la taille de ton groupe.
 
-<!-- column width="33%" -->
+<!-- column width="50%" -->
 
 ### Deux salles
 
@@ -183,15 +178,9 @@ On choisit le gîte selon la taille de ton groupe.
 
 Terrasse plein sud, bar et sentiers en accès libre.
 
-<!-- column width="33%" -->
-
-### Une cuisine sur place
-
-Les repas sont cuisinés aux 4 Sources, **végétariens et sans gluten de base**. Pour les autres régimes, dis-le dans ta demande : on s'adapte.
-
 <!-- /columns -->
 
-Tu viens seul·e ou à 2-6 pour avancer sur un projet de fond ? Découvre la [retraite de travail](/sejours/retraite-de-travail) : chambre, bureau et repas, de 2 à 5 nuits.
+Tu viens seul·e ou à 2-6 pour avancer sur un projet de fond ? Découvre la [retraite de travail](/sejours/retraite-de-travail)  : chambre et bureau, de 2 à 5 nuits.
 
 ![Travail en groupe dans la grande salle](../../assets/migration/sejours__mises-au-vert/05-img_4049.jpg)
 
@@ -203,7 +192,7 @@ Une mise au vert, c'est un moment hors-bureau que s'offre une équipe pour prend
 
 ### Que comprend exactement le prix ?
 
-La salle de travail, les repas et les pauses du forfait, l'activité, et pour les forfaits avec nuit le gîte et les draps. Le prix est par personne, en semaine, TVAC (TVA à 0 %). Les options (Pizza Party, grimpe, ateliers) s'ajoutent au devis.
+La salle de travail, les pauses du forfait, l'activité, et pour les forfaits avec nuit le gîte et les draps. Les repas ne sont pas compris. Le prix est par personne, en semaine, TVAC (TVA à 0 %). Les options (grimpe, ateliers) s'ajoutent au devis.
 
 ### Combien de personnes pouvez-vous accueillir ?
 
@@ -220,10 +209,6 @@ Oui. Change le programme, ajoute un atelier, prolonge d'une nuit : indique-le da
 ### Faut-il une voiture pour venir ?
 
 Non. La gare d'Yvoir (ligne Namur–Dinant) est à 1 h 10 à pied. Une navette est possible sur demande, selon disponibilités.
-
-### Et si certaines personnes ont des régimes alimentaires particuliers ?
-
-Les repas sont végétariens et sans gluten de base. Pour les autres allergies ou régimes (vegan, sans lactose…), préviens-nous dans ta demande : on s'adapte.
 
 ### Peut-on venir avec notre propre facilitateur ou facilitatrice ?
 

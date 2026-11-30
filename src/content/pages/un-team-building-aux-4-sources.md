@@ -46,7 +46,7 @@ Pas de chichi, pas de superflu : juste ce qu'il faut pour que ton équipe repart
 
 ## Des ateliers à faire entre collègues 👩🏻‍💼
 
-Pizza ou camembert party au four à bois, ateliers cuisine, fabrication d’allume-feux, présentation de la gouvernance par cycle, grimpe dans les arbres, disc-golf, bain d’ânes… Chaque atelier s’organise sur demande, en saison ou est toujours disponible.
+Ateliers cuisine, fabrication d’allume-feux, présentation de la gouvernance par cycle, grimpe dans les arbres, disc-golf, bain d’ânes… Chaque atelier s’organise sur demande, en saison ou est toujours disponible.
 
 <a class="button" href="/catalogue">Le catalogue des activités</a>
 

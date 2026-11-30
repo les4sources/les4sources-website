@@ -67,7 +67,7 @@ Chaque pack est valable 12 mois. Tu poses tes journées quand tu veux, du lundi 
 
 ## Besoin de plusieurs jours d'affilée ? 🌙
 
-Une thèse à boucler, un livre à écrire, un plan stratégique à poser ? Reste dormir sur place : chambre, bureau et repas, de 2 à 5 nuits.
+Une thèse à boucler, un livre à écrire, un plan stratégique à poser ? Reste dormir sur place : chambre et bureau, de 2 à 5 nuits.
 
 <a class="button" href="/sejours/retraite-de-travail">Découvrir la retraite de travail</a>
 

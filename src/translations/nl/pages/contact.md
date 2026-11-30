@@ -1,8 +1,8 @@
 ---
 title: "Contacteer ons"
-description: "Je bereikt Les 4 Sources per e-mail: algemene informatie, verblijven en reservaties, en de bakkerij."
+description: "Je bereikt Les 4 Sources per e-mail: algemene informatie, verblijven, logies, ruimtes en activiteiten."
 legacyPath: "/nl/contact"
-source: "5553d5862a23"
+source: "0962cf1cb2df"
 coverAlt: "Contacteer ons"
 ---
 
@@ -16,10 +16,6 @@ Voor vragen over **verblijven**, **logies**, **ruimtes** en **activiteiten** bij
 
 - ✉️ [sejours@les4sources.be](mailto:sejours@les4sources.be)
 - 📞 [+32 490 46 77 10](tel:+32490467710)
-
-## Bakkerij 🥖
-
-✉️ [boulangerie@les4sources.be](mailto:boulangerie@les4sources.be)
 
 ## Elke e-mail telt 💌
 

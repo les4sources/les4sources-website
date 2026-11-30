@@ -2,7 +2,7 @@
 title: "Les Créations d’Eline & Steph"
 description: "Les Créations d’Eline & Steph, at Les 4 Sources in Yvoir: jewellery, pouches, notebooks and hand-painted pebbles."
 legacyPath: "/en/projects/les-creations-d-eline-et-steph"
-source: "36238ac1b99a"
+source: "6c9732346a2d"
 coverAlt: "Pebbles painted with blue, gold and purple mandalas, displayed on a wooden shelf"
 ---
 
@@ -22,4 +22,4 @@ Bracelets, earrings, pouches and notebooks: each creation is handmade as a one-o
 
 ## Where to find them
 
-Eline and Steph’s creations are on sale on site, at the grocery shop, and sometimes at a few markets.
+Eline and Steph’s creations are on sale on site, and sometimes at a few markets.

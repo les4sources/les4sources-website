@@ -1,13 +1,13 @@
 ---
-title: "Jouw all-in offsite in het groen, op 20 minuten van Namen"
+title: "Jouw offsite in het groen, op 20 minuten van Namen"
 seoTitle: "Offsite in het groen bij Namen: formules van 1 tot 3 dagen"
-description: "Zaal, maaltijden ter plaatse gekookt, vakantiewoning en een wandeling met onze ezels in Yvoir, bij Namen. Eén prijs per persoon, voor 6 tot 23 personen."
+description: "Zaal, vakantiewoning en een wandeling met onze ezels in Yvoir, bij Namen. Eén prijs per persoon, voor 6 tot 23 personen."
 legacyPath: "/nl/verblijven/offsite-in-het-groen"
-source: "c5dd8f44616f"
+source: "36c4ff34d938"
 coverAlt: "Een team in vergadering in de kleine zaal van Les 4 Sources"
 ---
 
-15 hectare beschermde Natura 2000-natuur, tussen Namen (20 min) en Dinant (10 min), op 1 u 30 van Brussel. Jij kiest je formule, wij zorgen voor de zaal, de maaltijden, de vakantiewoning en de activiteit: je team hoeft alleen nog te werken, en op adem te komen.
+15 hectare beschermde Natura 2000-natuur, tussen Namen (20 min) en Dinant (10 min), op 1 u 30 van Brussel. Jij kiest je formule, wij zorgen voor de zaal, de vakantiewoning en de activiteit: je team hoeft alleen nog te werken, en op adem te komen.
 
 <a class="button" href="#onze-drie-formules-">Bekijk de formules</a> <a class="button" href="#vraag-je-offerte-aan-">Vraag een offerte</a>
 
@@ -40,7 +40,7 @@ We ontvangen teams van **6 tot 23 personen** die even weg moeten van kantoor om 
 
 ## Onze drie formules 🌿
 
-Prijzen op weekdagen, per persoon, btw inbegrepen: logies, maaltijden, zaal, pauzes, beddengoed en activiteit inbegrepen. De exacte prijs hangt af van de grootte van je groep, het volledige overzicht staat hieronder.
+Prijzen op weekdagen, per persoon, btw inbegrepen: logies, zaal, pauzes, beddengoed en activiteit inbegrepen, maaltijden niet inbegrepen. De exacte prijs hangt af van de grootte van je groep, het volledige overzicht staat hieronder.
 
 <!-- columns -->
 <!-- column width="33%" -->
@@ -51,10 +51,9 @@ Prijzen op weekdagen, per persoon, btw inbegrepen: logies, maaltijden, zaal, pau
 
 - Kleine, uitgeruste werkzaal
 - Pauze in de voormiddag en in de namiddag
-- Middagmaal ter plaatse gekookt
 - Wandeling met een ezel (2 u)
 
-**Vanaf 52 € per persoon**
+**Vanaf 35 € per persoon**
 
 <a class="button" href="https://tally.so/r/5XxogN?forfait=1%20dag">Vraag een offerte voor deze formule</a>
 
@@ -68,11 +67,10 @@ Prijzen op weekdagen, per persoon, btw inbegrepen: logies, maaltijden, zaal, pau
 
 - 1 nacht in een vakantiewoning, beddengoed inbegrepen
 - Kleine zaal 2 dagen + avond
-- Middagmaal, avondmaal, middagmaal
 - 4 pauzes
 - Wandeling met een ezel (2 u)
 
-**Vanaf 157 € per persoon**
+**Vanaf 105 € per persoon**
 
 <a class="button" href="https://tally.so/r/5XxogN?forfait=2%20dagen">Vraag een offerte voor deze formule</a>
 
@@ -84,11 +82,10 @@ Prijzen op weekdagen, per persoon, btw inbegrepen: logies, maaltijden, zaal, pau
 
 - 2 nachten in een vakantiewoning, beddengoed inbegrepen
 - Kleine zaal 3 dagen + 2 avonden
-- 5 maaltijden (3 middagmalen, 2 avondmalen)
 - 6 pauzes
 - Wandeling met een ezel + een 2e workshop of vrije tijd
 
-**Vanaf 266 € per persoon**
+**Vanaf 180 € per persoon**
 
 <a class="button" href="https://tally.so/r/5XxogN?forfait=3%20dagen">Vraag een offerte voor deze formule</a>
 
@@ -96,22 +93,21 @@ Prijzen op weekdagen, per persoon, btw inbegrepen: logies, maaltijden, zaal, pau
 
 ## De formules vergeleken 📋
 
-Vanaf 79 € per persoon per dag, alles inbegrepen.
+Vanaf 35 € per persoon per dag, maaltijden niet inbegrepen.
 
 |  | 1 dag | 2 dagen (1 nacht) | 3 dagen (2 nachten) |
 | --- | --- | --- | --- |
 | Uren | 9 u → 17 u | Dag 1 9.30 u → dag 2 17 u | Dag 1 9.30 u → dag 3 16 u |
 | Nachten in vakantiewoning | — | 1 | 2 |
 | Werkzaal | 1 dag | 2 dagen + avond | 3 dagen + 2 avonden |
-| Maaltijden | 1 middagmaal | 2 middagmalen, 1 avondmaal | 3 middagmalen, 2 avondmalen |
 | Pauzes | 2 | 4 | 6 |
 | Beddengoed | — | Inbegrepen | Inbegrepen |
 | Activiteit | Wandeling met een ezel | Wandeling met een ezel | Wandeling met een ezel + 2e workshop of vrije tijd |
-| **6 tot 10 personen** | **75 €** | **193 €** | **322 €** |
-| **11 tot 15 personen** | **55 €** | **163 €** | **272 €** |
-| **16 tot 23 personen** | **52 €** | **157 €** | **266 €** |
+| **6 tot 10 personen** | **58 €** | **141 €** | **236 €** |
+| **11 tot 15 personen** | **38 €** | **111 €** | **186 €** |
+| **16 tot 23 personen** | **35 €** | **105 €** | **180 €** |
 
-*Prijs per persoon, op weekdagen, btw inbegrepen (btw aan 0 %). Het ontbijt is niet inbegrepen: elke vakantiewoning heeft een uitgeruste keuken. Voor het weekend en voor meer dan 23 personen maken we een offerte op maat.*
+*Prijs per persoon, op weekdagen, btw inbegrepen (btw aan 0 %). De maaltijden zijn niet inbegrepen: elke vakantiewoning heeft een uitgeruste keuken, en we kunnen je onze lijst van traiteurs bezorgen. Voor het weekend en voor meer dan 23 personen maken we een offerte op maat.*
 
 ## Hoe ziet jouw offsite in het groen eruit? 🗓️
 
@@ -119,19 +115,19 @@ Dit is een voorbeeld: jij houdt je programma in handen, wij passen ons aan.
 
 ### De dag in het groen
 
-- **9 u** onthaal met koffie · **9.30 u** werkmoment · **10.45 u** pauze · **12.30 u** middagmaal
+- **9 u** onthaal met koffie · **9.30 u** werkmoment · **10.45 u** pauze · **12.30 u** middagpauze
 - **14 u** wandeling met een ezel · **16 u** pauze en afsluitend werkmoment · **17 u** vertrek
 
 ### 24 uur in het groen
 
-- **Dag 1**: 9.30 u onthaal met koffie en werk · 12.30 u middagmaal · 14 u wandeling met een ezel · 16.30 u pauze, installatie in de vakantiewoning, werk · 19 u avondmaal · avond in de zaal tot 23 u
-- **Dag 2**: 9 u werk · 10.45 u pauze · 11 u vakantiewoning vrijgemaakt · 12.30 u middagmaal · 14 u afsluitend werkmoment · 15.30 u pauze · 17 u vertrek
+- **Dag 1**: 9.30 u onthaal met koffie en werk · 12.30 u middagpauze · 14 u wandeling met een ezel · 16.30 u pauze, installatie in de vakantiewoning, werk · avond in de zaal tot 23 u
+- **Dag 2**: 9 u werk · 10.45 u pauze · 11 u vakantiewoning vrijgemaakt · 12.30 u middagpauze · 14 u afsluitend werkmoment · 15.30 u pauze · 17 u vertrek
 
 ### De lange offsite in het groen
 
 - **Dag 1**: zoals dag 1 van 24 uur in het groen
-- **Dag 2**: 9 u werk · 12.30 u middagmaal · 14 u tweede workshop of vrije tijd op de paden · 16.30 u werk · 19 u avondmaal
-- **Dag 3**: 9 u werk en beslissingen · 11 u vakantiewoning vrijgemaakt · 12.30 u middagmaal · 14 u afsluiting · 16 u vertrek
+- **Dag 2**: 9 u werk · 12.30 u middagpauze · 14 u tweede workshop of vrije tijd op de paden · 16.30 u werk
+- **Dag 3**: 9 u werk en beslissingen · 11 u vakantiewoning vrijgemaakt · 12.30 u middagpauze · 14 u afsluiting · 16 u vertrek
 
 ![Pauze op het terras](../../../assets/migration/sejours__mises-au-vert/04-img_6987.jpg)
 
@@ -144,7 +140,6 @@ Twee uur buiten met onze kudde van 24 ezels. Je team leert een ezel benaderen, b
 
 ### Zin om iets toe te voegen?
 
-- [Pizza Party bij het houtvuur](/catalogue/pizza-ou-camembert-party), op dinsdag- of vrijdagavond
 - [Begeleid boomklimmen](/catalogue/grimpe-encadree-dans-les-arbres)
 - [Een rondleiding om het project van Les 4 Sources te ontdekken](/catalogue/decouverte-du-projet-des-4-sources)
 - [Voorstelling van het bestuur in cycli](/catalogue/prsentation-de-la-gouvernance-par-cycle)
@@ -159,7 +154,7 @@ Twee uur buiten met onze kudde van 24 ezels. Je team leert een ezel benaderen, b
 ## De plek 🏡
 
 <!-- columns -->
-<!-- column width="33%" -->
+<!-- column width="50%" -->
 
 ### Drie vakantiewoningen
 
@@ -169,7 +164,7 @@ Twee uur buiten met onze kudde van 24 ezels. Je team leert een ezel benaderen, b
 
 We kiezen de vakantiewoning volgens de grootte van je groep.
 
-<!-- column width="33%" -->
+<!-- column width="50%" -->
 
 ### Twee zalen
 
@@ -178,15 +173,9 @@ We kiezen de vakantiewoning volgens de grootte van je groep.
 
 Terras op het zuiden, bar en vrij toegankelijke paden.
 
-<!-- column width="33%" -->
-
-### Een keuken ter plaatse
-
-De maaltijden worden bij Les 4 Sources gekookt, **standaard vegetarisch en glutenvrij**. Voor andere diëten vermeld je het in je aanvraag: wij passen ons aan.
-
 <!-- /columns -->
 
-Kom je alleen of met 2 tot 6 om door te werken aan een groot project? Ontdek de [werkretraite](/sejours/retraite-de-travail): kamer, bureau en maaltijden, van 2 tot 5 nachten.
+Kom je alleen of met 2 tot 6 om door te werken aan een groot project? Ontdek de [werkretraite](/sejours/retraite-de-travail): kamer en bureau, van 2 tot 5 nachten.
 
 ![Groepswerk in de grote zaal](../../../assets/migration/sejours__mises-au-vert/05-img_4049.jpg)
 
@@ -198,7 +187,7 @@ Een offsite in het groen is een moment weg van kantoor dat een team zichzelf gun
 
 ### Wat zit er precies in de prijs?
 
-De werkzaal, de maaltijden en pauzes van de formule, de activiteit en, voor de formules met overnachting, de vakantiewoning en het beddengoed. De prijs is per persoon, op weekdagen, btw inbegrepen (btw aan 0 %). Opties (Pizza Party, klimmen, workshops) komen bij de offerte.
+De werkzaal, de pauzes van de formule, de activiteit en, voor de formules met overnachting, de vakantiewoning en het beddengoed. De maaltijden zijn niet inbegrepen. De prijs is per persoon, op weekdagen, btw inbegrepen (btw aan 0 %). Opties (klimmen, workshops) komen bij de offerte.
 
 ### Hoeveel personen kunnen jullie ontvangen?
 
@@ -215,10 +204,6 @@ Ja. Verander het programma, voeg een workshop toe, blijf een nacht langer: verme
 ### Heb je een auto nodig om te komen?
 
 Nee. Het station van Yvoir (lijn Namen–Dinant) ligt op 1 u 10 te voet. Een pendeldienst is mogelijk op aanvraag, volgens beschikbaarheid.
-
-### En als sommige mensen een speciaal dieet volgen?
-
-De maaltijden zijn standaard vegetarisch en glutenvrij. Voor andere allergieën of diëten (vegan, lactosevrij…) laat je het ons weten in je aanvraag: wij passen ons aan.
 
 ### Mogen we met onze eigen facilitator komen?
 

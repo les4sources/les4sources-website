@@ -3,7 +3,7 @@ title: "Bivouac, campervans and motorhomes"
 seoTitle: "Bivouac, campervan and motorhome, Namur to Dinant"
 description: "Pitch your tent or hammock, or park your campervan in a Natura 2000 clearing in Yvoir, between Namur and Dinant. From 7,5 € a night."
 legacyPath: "/en/stays/bivouac"
-source: "871176c62c98"
+source: "26487007a006"
 coverAlt: "A tent pitched in the woods at Les 4 Sources"
 ---
 
@@ -83,8 +83,6 @@ Scouts, young people, friends on a trip, guests at a [wedding](/mariage-champetr
 - 🔥 **A fire pit** provided for your evening fire
 - 🔌 **Electricity** for campervans
 - ☕ **[The country bar](/le-bar-des-4-sources)**, open from sunrise to sunset on the south-facing terrace
-- 🥖 **Sourdough bread from [Tranches de Vie](/projets/tranches-de-vie)**, baked in the wood-fired oven every Friday
-- 🍕 **A [Pizza Party](/catalogue/pizza-ou-camembert-party)** possible on Tuesday and Friday evenings
 
 No breakfast is delivered: bring your own coffee, or come and have one at the bar.
 <!-- /columns -->
@@ -180,7 +178,7 @@ A stretch of pasture takes group tents, up to 25 people. The bivouac has 30 plac
 
 #### Where can I buy food?
 
-No breakfast is delivered. The bar is open from sunrise to sunset, the Tranches de Vie bread comes out of the oven on Fridays, and a Pizza Party is possible on Tuesday and Friday evenings.
+No breakfast is delivered. The bar is open from sunrise to sunset.
 
 ## Book your night 📩
 

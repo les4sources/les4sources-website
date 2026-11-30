@@ -71,9 +71,8 @@
   quote_en: "A lovely morning in the countryside with the Brabant Hesbaye team from the Fondation Rurale de Wallonie. Very happy to have done the pizza workshop together!"
   author: "Martine"
   newsletter: { campaign: 26, month: "2026-09" }
+  # Ateliers pizza suspendus le 2026-11-30 : remettre /un-team-building-aux-4-sources et /sejours/mises-au-vert pour réactiver.
   pages:
-    - /un-team-building-aux-4-sources
-    - /sejours/mises-au-vert
     - /catalogue/atelier-pizza
 
 - id: institut-sainte-marie-huy

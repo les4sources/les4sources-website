@@ -3,7 +3,7 @@ title: "Micro-farm, a place of nature and hospitality, an activity and training 
 seoTitle: "Les 4 Sources: micro-farm, nature, hospitality, training"
 description: "Les 4 Sources is a micro-farm, a place of nature and hospitality, and an activity and training centre, looked after by several hubs."
 legacyPath: "/en/about/our-project"
-source: "82583cccda7f"
+source: "85ab2da46baa"
 coverAlt: "Les 4 Sources seen from the sky"
 ---
 
@@ -27,7 +27,7 @@ Looked after by 1 hub:
 Looked after by 5 hubs:
 
 - **Crafts hub**: [ironwork](/projets/la-ferronnerie), [woodwork](/projets/de-branches-en-planches), small crafts and [knowledge-sharing activities](/activites)
-- **Processing/Production/Sales hub**: [country bar](/le-bar-des-4-sources), [bread making](/projets/tranches-de-vie), heritage orchard, vegetable garden, food forest and [knowledge-sharing activities](/activites)
+- **Processing/Production/Sales hub**: [country bar](/le-bar-des-4-sources), heritage orchard, vegetable garden, food forest and [knowledge-sharing activities](/activites)
 - **Workshops/Events hub**: all our [workshops](/activites) and [events](/agenda)
 - **Accommodation and Rooms hub**: the [hire](/sejours) of various spaces and the care we put into welcoming people
 - **Local Links and Inter-Project hub**: creating spaces to maintain and develop links between citizens, as well as with various local projects and/or projects that share our purpose

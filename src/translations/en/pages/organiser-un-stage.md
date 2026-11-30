@@ -3,7 +3,7 @@ title: "Host your workshop at Les 4 Sources"
 seoTitle: "Workshop and training venue with accommodation in Yvoir"
 description: "Host your workshop, course or retreat at Les 4 Sources in Yvoir: holiday houses with up to 23 beds, two halls, a pro kitchen. Quote within 4 working days."
 legacyPath: "/en/host-a-workshop"
-source: "5e4d46e61552"
+source: "46f25134bdbb"
 coverAlt: "A group sitting in a circle on logs, in the meadow at Les 4 Sources"
 ---
 
@@ -28,7 +28,7 @@ Do you run a workshop, a course or a retreat, and are you looking for a place fo
 
 #### Everything on site
 
-The holiday houses, the two halls and the professional kitchen are all in the same old farm. The bread comes from [Tranches de Vie](/projets/tranches-de-vie), the bakery at Les 4 Sources. Nobody needs to get back in the car between two sessions.
+The holiday houses, the two halls and the professional kitchen are all in the same old farm. Nobody needs to get back in the car between two sessions.
 
 #### At your own pace
 
@@ -90,7 +90,7 @@ Participants who don't stay on site cost nothing extra, and they can pitch their
 
 → [All rates](/sejours/tarifs)
 
-## Catering and meals 🍲
+## Catering 🍲
 
 <!-- columns -->
 <!-- column width="50%" -->
@@ -101,18 +101,12 @@ Participants who don't stay on site cost nothing extra, and they can pitch their
 
 #### Self-catering
 
-Your group cooks for itself in the professional kitchen: catering equipment, gas oven, fridge, quick-cycle dishwasher and a dumbwaiter up to the large hall. This is always possible, whatever the size of your group.
-
-#### Cooked on site
-
-Meals made with local, organic produce: **15 € per meal** (lunch or dinner), to be ordered 10 days before you arrive, for up to 25 guests. Beyond that, your group self-caters or uses a caterer. Vegetarian and gluten-free options are part of our standard.
+Your group cooks for itself in the professional kitchen: catering equipment, gas oven, fridge, quick-cycle dishwasher and a dumbwaiter up to the large hall. This is always possible, whatever the size of your group. Your group can also use a caterer.
 
 #### Extras
 
-Bread from [Tranches de Vie](/projets/tranches-de-vie) and tea and coffee breaks for your sessions.
+Tea and coffee breaks for your sessions.
 <!-- /columns -->
-
-For a weekend, allow 60 € for meals (lunches and dinners) per participant; 75 € for a 3-day workshop, 135 € for a week. Breakfast isn't provided: your group makes it in the kitchen.
 
 ## Treats for your participants 🫏
 
@@ -120,7 +114,6 @@ Some time outside the programme, to take a breather or bring the group together:
 
 - [A walk with a donkey](/catalogue/balade-avec-un-ane)
 - [Discovering the Les 4 Sources project](/catalogue/decouverte-du-projet-des-4-sources)
-- [A wood-fired Pizza Party](/catalogue/pizza-ou-camembert-party)
 - [The walking map of the Bocq valley](/carte-de-balades-vallee-du-bocq)
 
 <a class="button" href="/catalogue">The activities catalogue</a>
