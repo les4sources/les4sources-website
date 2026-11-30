@@ -57,7 +57,7 @@ Chaque chambre dispose d'une salle de douche avec douche, lavabo et WC.
 
 ### Draps de lit
 
-Nous t’invitons à venir avec tes propres draps. Si nécessaire, nous fournissons des draps pour 10 €/lit.
+Nous t’invitons à venir avec tes propres draps. Si nécessaire, nous fournissons des draps : 10 € par lit simple, 20 € par lit double.
 
 ### Arrivée et départ
 
