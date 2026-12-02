@@ -3,7 +3,7 @@ title: "Give a little piece of our clearing"
 seoTitle: "Nature gift voucher in Yvoir, near Namur"
 description: "Give a night in a holiday house, a bivouac or time with our 24 donkeys in Yvoir, near Namur. Online gift voucher from 20 €, valid for 2 years."
 legacyPath: "/en/gift-vouchers"
-source: "894de25455a7"
+source: "6d1dc8317ad5"
 coverAlt: "Sunrise over the frosty clearing at Les 4 Sources"
 ---
 
@@ -35,7 +35,7 @@ The voucher has a value in euros, not a fixed content: the person who receives i
 
 | Your voucher | An idea | The details |
 | --- | --- | --- |
-| **50 €** | The [disc golf](/catalogue/initiation-au-disc-golf) kit for a game with family or friends | Hire: 50 € |
+| **20 €** | The [disc golf](/catalogue/initiation-au-disc-golf) kit for a game for four, with family or friends | 4 people × 5 € (plus a 50 € deposit, returned with the kit) |
 | **50 €** | One night in a hammock for two, gear included, at the [bivouac](/sejours/bivouac) | 2 people × 7.50 € + 2 hammock kits at 10 € a night |
 | **100 €** | One night in a bedroom, on a weekday, for a family of four | 2 adults at 35 € + 2 children aged 3 to 12 at 15 € |
 | **150 €** | [Time with the donkey herd](/catalogue/temps-avec-le-troupeau-d-anes), up to 12 people, then a night in a tent for four | 120 € + 4 × 7.50 € |

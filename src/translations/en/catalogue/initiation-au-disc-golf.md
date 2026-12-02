@@ -2,7 +2,7 @@
 title: "Introduction to disc golf"
 description: "Discover disc golf, an exciting game combining the precision of golf with the spirit of frisbee, and share an unforgettable time with friends, colleagues or…"
 legacyPath: "/en/catalogue/disc-golf-introduction"
-source: "e28782c76c62"
+source: "90e2480df1fd"
 coverAlt: "Introduction to disc golf"
 ---
 
@@ -22,7 +22,7 @@ After a short introduction to the rules of disc golf, you'll be ready to get sta
 | --- | --- | --- |
 | 2 hr 30 | 16€/person | comfortable clothes (for outdoors) |
 
-**Kit hire** for a game with family or friends: 50 €.
+**Kit hire** for a game with family or friends: 5 € per person, plus a 50 € deposit returned when you bring the kit back.
 
 > 💁 For more information and to book, send us an email at [contact@les4sources.be](mailto:contact@les4sources.be). **Fancy staying on site before or after the activity?** Discover [our accommodation](/sejours/hebergements-yvoir)
 
