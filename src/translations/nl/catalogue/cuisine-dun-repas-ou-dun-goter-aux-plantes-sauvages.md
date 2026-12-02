@@ -2,7 +2,7 @@
 title: "Een maaltijd of vieruurtje koken met wilde planten"
 description: "Beleef een unieke en verrijkende culinaire ervaring: kook een maaltijd of een vieruurtje met wilde planten die dezelfde dag geplukt zijn."
 legacyPath: "/nl/catalogus/koken-met-wilde-planten"
-source: "37e51e94e3cd"
+source: "4ec1d30f7884"
 coverAlt: "Een maaltijd of vieruurtje koken met wilde planten"
 ---
 
@@ -24,7 +24,7 @@ Deze workshop wordt georganiseerd in samenwerking met [Empreintes ASBL](https://
 
 ### Praktisch
 
-- Workshop mogelijk **van april tot september** (= seizoen van de wilde planten 🌿)
+- Workshop mogelijk **van half april tot september** (= seizoen van de wilde planten 🌿)
 - Duur: 3 u
 - Maximaal 12 personen (en minimumleeftijd 12 jaar)
 - Breng kleren mee die geschikt zijn voor buiten

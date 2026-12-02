@@ -10,12 +10,10 @@ properties:
   Thématique: "Vie collective"
   Type: "Toujours disponible"
   Public(s)-cible(s): "Collectifs/Assoc', Groupes de jeunes, Team building, Familles, Groupes d’amis, Mises au vert"
-  Participants min: "1"
-  Participants max: "25"
+  Participants max: "30"
   Sur la page d'accueil: "false"
 pole: "vie-collective"
-minParticipants: 1
-maxParticipants: 25
+maxParticipants: 30
 ---
 
 Plonge au cœur de ce projet collectif !

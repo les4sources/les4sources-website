@@ -2,7 +2,7 @@
 title: "Kennismaking met astronomie en sterren kijken"
 description: "Leer sterrenbeelden herkennen, de schijngestalten van de maan begrijpen en de geheimen van de sterren ontdekken, tijdens een sterrenkijkavond in Yvoir."
 legacyPath: "/nl/catalogus/kennismaking-astronomie-sterren-yvoir"
-source: "5f696b959a8e"
+source: "87127625c913"
 coverAlt: "Kennismaking met astronomie en sterren kijken"
 ---
 
@@ -44,9 +44,7 @@ Vanaf eind juli - begin augustus wordt sterren kijken weer interessant (de astro
 
 | **Duur van de activiteit** | **2 tot 8 personen** | **Tussen 8 en 20 personen** |
 | --- | --- | --- |
-| 2 u | 120€ | \+ 15€/persoon |
 | 3 u | 180€ | \+ 22,5€/persoon |
-| 4 u | 240€ | \+ 30€/persoon |
 
 Foto: het noorderlicht tijdens de Pizza Party van 11 mei 2024 om 0.57 u
 

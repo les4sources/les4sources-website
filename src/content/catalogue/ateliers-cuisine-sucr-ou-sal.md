@@ -38,7 +38,7 @@ Tu peux avoir le choix entre :
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Durée** | **Nbre de pers.** | **Prix** | **Autres conditions** |
-| 2h | 4 à 6 personnes ou 2 à 3 duos parent-enfant | 120€+ 5 € / pers. pour les ingrédients | Les enfants de 6 à 12 ans participent obligatoirement en duo avec un adulte. |
+| 2h | 4 à 6 personnes ou 2 à 3 duos parent-enfant | 120€+ 5 € / pers. pour les ingrédients | Les enfants jusqu’à 12 ans participent obligatoirement en duo avec un adulte. |
 
 ## **Atelier biscuits et petits gâteaux de voyage** 🥠
 
@@ -47,7 +47,7 @@ Confection de 2 à 3 variétés de biscuits – possibilité de recettes sans gl
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Durée** | **Nbre de pers.** | **Prix** | **Autres conditions** |
-| 2h | 4 à 10 personnes ou 2 à 4 duos parent-enfant | 120€+ 7.5€/pers. pour les ingrédients | Les enfants de 6 à 12 ans participent obligatoirement en duo avec un adulte. |
+| 2h | 4 à 10 personnes ou 2 à 4 duos parent-enfant | 120€+ 7.5€/pers. pour les ingrédients | Les enfants jusqu’à 12 ans participent obligatoirement en duo avec un adulte. |
 
 ## **Atelier biscuits apéro et quiches** 🥮
 
@@ -56,7 +56,7 @@ Confection de biscuits apéritifs au fromage et de quiches (1/2/pers.)
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Durée** | **Nbre de pers.** | **Prix** | **Autres conditions** |
-| 2h | 4 à 6 personnes ou 2 à 3 duos parent-enfant | 120€+ 7.5€/pers. pour les ingrédients | Les enfants de 6 à 12 ans participent obligatoirement en duo avec un adulte. |
+| 2h | 4 à 6 personnes ou 2 à 3 duos parent-enfant | 120€+ 7.5€/pers. pour les ingrédients | Les enfants jusqu’à 12 ans participent obligatoirement en duo avec un adulte. |
 
 > 💁 Pour plus d’informations et pour réserver, envoie-nous un e-mail à [contact@les4sources.be](mailto:contact@les4sources.be). **Envie de loger sur place avant ou après l’activité ?** Découvre [nos hébergements](/sejours/hebergements-yvoir)
 

@@ -2,7 +2,7 @@
 title: "Cooking a meal or afternoon snack with wild plants"
 description: "Enjoy a unique, enriching culinary experience by cooking a meal or an afternoon snack with wild plants gathered that very day."
 legacyPath: "/en/catalogue/cooking-with-wild-plants"
-source: "37e51e94e3cd"
+source: "4ec1d30f7884"
 coverAlt: "Cooking a meal or afternoon snack with wild plants"
 ---
 
@@ -24,7 +24,7 @@ This workshop is organised in collaboration with [Empreintes ASBL](https://www.e
 
 ### Practical information
 
-- Workshop available **from April to September** (= wild plant season 🌿)
+- Workshop available **from mid-April to September** (= wild plant season 🌿)
 - Duration: 3 hrs
 - Maximum 12 people (and minimum age 12)
 - Bring clothes suitable for the outdoors

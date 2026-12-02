@@ -2,7 +2,7 @@
 title: "Our activities"
 description: "Fancy going off the beaten track and offering your team, your friends or your family an unusual day out?"
 legacyPath: "/en/activities"
-source: "e95e1986ff6f"
+source: "a9f3aa43b7c5"
 coverAlt: "A group activity at Les 4 Sources"
 ---
 
@@ -24,8 +24,8 @@ The following activities are organised on request, depending on the availability
 - [🤾🏻‍♂️ Introduction to disc golf](/catalogue/initiation-au-disc-golf)
 - [🪢 Supervised tree climbing](/catalogue/grimpe-encadree-dans-les-arbres)
 - [🍺 Introduction to beer tasting](/catalogue/zythologie)
-- [💎 Making jewellery from reclaimed materials](/catalogue/construction-dobjets-en-acier-de-rcup)
-- [🛞 Making objects from reclaimed steel](/catalogue/cration-de-bijoux-en-matriaux-de-rcup)
+- [💎 Making jewellery from reclaimed materials](/catalogue/cration-de-bijoux-en-matriaux-de-rcup)
+- [🛞 Making objects from reclaimed steel](/catalogue/construction-dobjets-en-acier-de-rcup)
 - [🪵 Making objects from pallets](/catalogue/cration-dobjets-en-palettes)
 - [⚡ Introduction to arc welding](/catalogue/initiation-la-soudure)
 - [🌾 Building mini cob huts](/catalogue/construction-de-mini-cabanes-en-terre-paille)

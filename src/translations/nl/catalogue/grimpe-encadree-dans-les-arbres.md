@@ -2,7 +2,7 @@
 title: "Begeleid boomklimmen"
 description: "Ontdek de kick van in bomen klimmen, begeleid en veilig. Of je nu komt met een jeugdgroep op zoek naar avontuur, met collega's of met je gezin…"
 legacyPath: "/nl/catalogus/begeleid-boomklimmen"
-source: "8c4e8d4c1f5e"
+source: "3c5c527c4a50"
 coverAlt: "Begeleid boomklimmen"
 ---
 
@@ -21,7 +21,7 @@ De workshop begeleid boomklimmen is een ervaring in zijn soort. Je verkent de na
 - Minimumleeftijd: 5 jaar (kinderen jonger dan 6 jaar onder begeleiding van een volwassene)
 - Breng comfortabele kleren mee die geschikt zijn voor buiten
 
-| **Duur** | **5 personen/uur en max. 15 deelnemers** |
+| **Duur** | **3 tot 8 personen** |
 | --- | --- |
 | 1 u | 60€ |
 | 2 u | 120€ |

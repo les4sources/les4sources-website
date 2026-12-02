@@ -2,7 +2,7 @@
 title: "Guided tree climbing"
 description: "Discover the thrill of climbing trees in a supervised, safe setting. Whether you come with a youth group seeking adventure, with colleagues or with family…"
 legacyPath: "/en/catalogue/guided-tree-climbing"
-source: "8c4e8d4c1f5e"
+source: "3c5c527c4a50"
 coverAlt: "Guided tree climbing"
 ---
 
@@ -21,7 +21,7 @@ The guided tree-climbing workshop offers a one-of-a-kind experience. You'll get 
 - Minimum age: 5 (children under 6 must be accompanied by an adult)
 - Bring comfortable clothes suitable for the outdoors
 
-| **Duration** | **5 people/hour and 15 participants max** |
+| **Duration** | **3 to 8 people** |
 | --- | --- |
 | 1 hr | 60€ |
 | 2 hrs | 120€ |

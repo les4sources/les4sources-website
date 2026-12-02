@@ -2,7 +2,7 @@
 title: "Introduction to astronomy and stargazing"
 description: "Learn to recognise constellations, understand the phases of the moon and discover the secrets of the stars at a stargazing session in Yvoir."
 legacyPath: "/en/catalogue/introduction-astronomy-stargazing-yvoir"
-source: "5f696b959a8e"
+source: "87127625c913"
 coverAlt: "Introduction to astronomy and stargazing"
 ---
 
@@ -44,9 +44,7 @@ Stargazing becomes worthwhile again from late July - early August (when astronom
 
 | **Length of the activity** | **2 to 8 people** | **Between 8 and 20 people** |
 | --- | --- | --- |
-| 2 hours | 120€ | \+ 15€/person |
 | 3 hours | 180€ | \+ 22,5€/person |
-| 4 hours | 240€ | \+ 30€/person |
 
 Photo: the aurora at the Pizza Party on 11 May 2024 at 00:57
 

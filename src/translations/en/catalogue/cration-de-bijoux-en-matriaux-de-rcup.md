@@ -1,37 +1,31 @@
 ---
-title: "Making objects from reclaimed steel"
-description: "Learn how to turn simple pieces of steel into unique, functional objects in a workshop at Les 4 Sources in Yvoir."
-legacyPath: "/en/catalogue/objects-from-reclaimed-steel"
-source: "60dc6d59b05c"
-coverAlt: "Making objects from reclaimed steel"
+title: "Making jewellery from reclaimed materials"
+description: "Come and discover the art of turning reclaimed materials into unique pieces of jewellery in a creative workshop at Les 4 Sources!"
+legacyPath: "/en/catalogue/jewellery-from-reclaimed-materials"
+source: "ae4b59ecab14"
+coverAlt: "Making jewellery from reclaimed materials"
 ---
 
-Learn how to turn simple pieces of steel into unique, functional objects.
+### Turn everyday objects into unique, sustainable jewellery.
 
-Beginner or expert, our team will guide you through every step of the process.
+Come and discover the art of turning reclaimed materials into unique pieces of jewellery!
 
-This workshop invites you to discover the art of turning reclaimed steel into unique, functional objects. Whether you’re a beginner or an expert, you’ll learn the basic techniques for working this sturdy, durable material. Under the supervision of our instructor Seb, you’ll get to handle cutting, shaping and welding tools to create your own steel object. From a simple candle holder to a fire pit, there are many possibilities depending on how many hours you have.
+This workshop lets you give everyday objects a second life while giving free rein to your creativity.
 
-### Practical details
+No previous experience needed, just the desire to create and have fun!
 
-- Duration: 3 hrs 30
-- Number of people: 2 to 6 people (minimum age 14)
-- 210 € + 10€/pers.
-- What to bring:
+We provide all the materials and tools you need. It’s a great opportunity to learn new skills and go home with a unique piece of jewellery you made yourself.
 
-Non-synthetic work clothes (no shorts)
+![Bracelets and beaded jewellery laid out on a wooden table](../../../assets/migration/catalogue__construction-dobjets-en-acier-de-rcup/02-_mg_8927.jpg)
 
-Safety shoes (or, failing that, closed shoes such as ankle boots)
+## Practical details
 
-Hearing protection (earplugs available on site)
+- Duration: 3 hrs
+- Maximum 10 people | minimum age: 8
+- The length of this workshop can be adapted to your availability and/or your budget
+- 180 € for the workshop
 
-Gloves, masks and specific PPE available on loan
-
-Safety shoes (or, failing that, closed shoes such as ankle boots)
-
-Hearing protection (earplugs available on site)
-
-Gloves, masks and specific PPE available on loan
+![Young people doing crafts around a table under an awning, with a facilitator](../../../assets/migration/catalogue__construction-dobjets-en-acier-de-rcup/03-_mg_8843.jpg)
 
 > 💁 For more information and to book, send us an e-mail at [contact@les4sources.be](mailto:contact@les4sources.be). **Fancy staying on site before or after the activity?** Discover [our accommodation](/sejours/hebergements-yvoir)
 

@@ -10,12 +10,10 @@ properties:
   Thématique: "Production et transformation"
   Type: "Sur demande"
   Public(s)-cible(s): "Groupes d’amis, Team building, Collectifs/Assoc', Mises au vert"
-  Participants min: "4"
-  Participants max: "20"
+  Participants max: "25"
   Sur la page d'accueil: "false"
 pole: "production"
-minParticipants: 4
-maxParticipants: 20
+maxParticipants: 25
 ---
 
 ### **As-tu déjà entendu parler de la zythologie ?**

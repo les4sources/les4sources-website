@@ -56,9 +56,7 @@ Il redevient intéressant d'observer les étoiles dès la fin juillet - début a
 
 | **Durée de l’activité** | **2 à 8 personnes** | **Entre 8 et 20 personnes** |
 | --- | --- | --- |
-| 2h | 120€ | \+ 15€/personne |
 | 3h | 180€ | \+ 22,5€/personne |
-| 4h | 240€ | \+ 30€/personne |
 
 Photo : l’aurore boréale de la Pizza Party du 11 mai 2024 à 0h57
 

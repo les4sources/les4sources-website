@@ -36,7 +36,7 @@ Cet atelier est organisé en collaboration avec [Empreintes ASBL](https://www.em
 
 ### En pratique
 
-- Atelier réalisable **d’avril à septembre** (= saison des plantes sauvages 🌿)
+- Atelier réalisable **de mi-avril à septembre** (= saison des plantes sauvages 🌿)
 - Durée : 3h
 - Maximum 12 personnes (et âge minimum 12 ans)
 - Prévoir des vêtements adaptés à l’extérieur
