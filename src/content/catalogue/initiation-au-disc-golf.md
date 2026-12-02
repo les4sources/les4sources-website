@@ -10,11 +10,11 @@ properties:
   Thématique: "Bien-être"
   Type: "Sur demande"
   Public(s)-cible(s): "Groupes d’amis, Familles, Collectifs/Assoc', Groupes de jeunes, Team building, Mises au vert"
-  Participants min: "1"
-  Participants max: "8"
+  Participants min: "5"
+  Participants max: "15"
   Sur la page d'accueil: "true"
-minParticipants: 1
-maxParticipants: 8
+minParticipants: 5
+maxParticipants: 15
 ---
 
 Découvre le disc-golf, un jeu passionnant qui combine la précision du golf et l'esprit du frisbee, et partage un moment inoubliable entre amis, collègues ou en famille dans un cadre naturel et convivial !
