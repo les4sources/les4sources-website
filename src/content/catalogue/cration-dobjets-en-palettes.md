@@ -10,12 +10,10 @@ properties:
   Thématique: "Artisanat"
   Type: "Sur demande"
   Public(s)-cible(s): "Groupes d’amis, Groupes de jeunes, Familles, Collectifs/Assoc', Team building"
-  Participants min: "3"
-  Participants max: "8"
+  Participants max: "10"
   Sur la page d'accueil: "false"
 pole: "artisanat"
-minParticipants: 3
-maxParticipants: 8
+maxParticipants: 10
 ---
 
 ### Réalise un objet sur mesure et viens te faire la main !

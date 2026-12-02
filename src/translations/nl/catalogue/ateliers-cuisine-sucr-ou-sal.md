@@ -2,7 +2,7 @@
 title: "Kookworkshops (zoet of hartig)"
 description: "Kookworkshop bij Les 4 Sources in Yvoir: zoete en hartige lekkernijen met lokale seizoensingrediënten uit de korte keten."
 legacyPath: "/nl/catalogus/kookworkshops-zoet-of-hartig"
-source: "28d8d51441db"
+source: "338d84cb9cb8"
 coverAlt: "Kookworkshops (zoet of hartig)"
 ---
 
@@ -30,7 +30,7 @@ Je kan kiezen uit:
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Duur** | **Aantal pers.** | **Prijs** | **Andere voorwaarden** |
-| 2 u | 4 tot 6 personen of 2 tot 3 ouder-kindduo's | 120€+ 5 € / pers. voor de ingrediënten | Kinderen van 6 tot 12 jaar doen verplicht mee in duo met een volwassene. |
+| 2 u | 4 tot 6 personen of 2 tot 3 ouder-kindduo's | 120€+ 5 € / pers. voor de ingrediënten | Kinderen tot en met 12 jaar doen verplicht mee in duo met een volwassene. |
 
 ## **Workshop koekjes en reiscakejes** 🥠
 
@@ -39,7 +39,7 @@ Bereiding van 2 tot 3 soorten koekjes – glutenvrije recepten mogelijk 🌾
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Duur** | **Aantal pers.** | **Prijs** | **Andere voorwaarden** |
-| 2 u | 4 tot 10 personen of 2 tot 4 ouder-kindduo's | 120€+ 7.5€/pers. voor de ingrediënten | Kinderen van 6 tot 12 jaar doen verplicht mee in duo met een volwassene. |
+| 2 u | 4 tot 10 personen of 2 tot 4 ouder-kindduo's | 120€+ 7.5€/pers. voor de ingrediënten | Kinderen tot en met 12 jaar doen verplicht mee in duo met een volwassene. |
 
 ## **Workshop aperitiefkoekjes en quiches** 🥮
 
@@ -48,7 +48,7 @@ Bereiding van kaaskoekjes voor bij het aperitief en quiches (1/2/pers.)
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Duur** | **Aantal pers.** | **Prijs** | **Andere voorwaarden** |
-| 2 u | 4 tot 6 personen of 2 tot 3 ouder-kindduo's | 120€+ 7.5€/pers. voor de ingrediënten | Kinderen van 6 tot 12 jaar doen verplicht mee in duo met een volwassene. |
+| 2 u | 4 tot 6 personen of 2 tot 3 ouder-kindduo's | 120€+ 7.5€/pers. voor de ingrediënten | Kinderen tot en met 12 jaar doen verplicht mee in duo met een volwassene. |
 
 > 💁 Voor meer informatie en om te reserveren, stuur ons een e-mail op [contact@les4sources.be](mailto:contact@les4sources.be). **Zin om voor of na de activiteit ter plaatse te overnachten?** Ontdek [onze logies](/sejours/hebergements-yvoir)
 

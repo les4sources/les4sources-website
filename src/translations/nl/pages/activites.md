@@ -2,7 +2,7 @@
 title: "Onze activiteiten"
 description: "Zin om van de gebaande paden af te wijken en je team, je vrienden of je familie een originele uitstap te bezorgen?"
 legacyPath: "/nl/activiteiten"
-source: "e95e1986ff6f"
+source: "a9f3aa43b7c5"
 coverAlt: "Een groepsactiviteit bij Les 4 Sources"
 ---
 
@@ -24,8 +24,8 @@ De volgende activiteiten worden op aanvraag georganiseerd, afhankelijk van de be
 - [🤾🏻‍♂️ Initiatie discgolf](/catalogue/initiation-au-disc-golf)
 - [🪢 Begeleid boomklimmen](/catalogue/grimpe-encadree-dans-les-arbres)
 - [🍺 Inleiding tot de bierkunde](/catalogue/zythologie)
-- [💎 Juwelen maken van gerecupereerde materialen](/catalogue/construction-dobjets-en-acier-de-rcup)
-- [🛞 Voorwerpen maken van gerecupereerd staal](/catalogue/cration-de-bijoux-en-matriaux-de-rcup)
+- [💎 Juwelen maken van gerecupereerde materialen](/catalogue/cration-de-bijoux-en-matriaux-de-rcup)
+- [🛞 Voorwerpen maken van gerecupereerd staal](/catalogue/construction-dobjets-en-acier-de-rcup)
 - [🪵 Voorwerpen maken van paletten](/catalogue/cration-dobjets-en-palettes)
 - [⚡ Initiatie booglassen](/catalogue/initiation-la-soudure)
 - [🌾 Mini-hutten bouwen in leem en stro](/catalogue/construction-de-mini-cabanes-en-terre-paille)
