@@ -37,7 +37,7 @@ Le bon a une valeur en euros, pas un contenu figé : la personne qui le reçoit 
 | Ton bon | Une idée | Le détail |
 | --- | --- | --- |
 | **20 €** | Le matériel de [disc-golf](/catalogue/initiation-au-disc-golf) pour une partie à quatre, en famille ou entre ami·es | 4 personnes × 5 € (plus 50 € de caution, rendue au retour du matériel) |
-| **50 €** | Une nuit en hamac pour deux, matériel compris, au [bivouac](/sejours/bivouac) | 2 personnes × 7,50 € + 2 kits hamac à 10 € la nuit |
+| **35 €** | Une nuit en hamac pour deux, matériel compris, au [bivouac](/sejours/bivouac) | 2 personnes × 7,50 € + 2 kits hamac à 10 € la nuit |
 | **100 €** | Une nuit en chambre, en semaine, pour une famille de quatre | 2 adultes à 35 € + 2 enfants de 3 à 12 ans à 15 € |
 | **150 €** | La [rencontre avec le troupeau d'ânes](/catalogue/temps-avec-le-troupeau-d-anes), jusqu'à 12 personnes, puis une nuit sous tente pour quatre | 120 € + 4 × 7,50 € |
 | **150 €** | Deux nuits en chambre, en semaine, pour un couple | 2 nuits × 2 × 35 € = 140 € |
