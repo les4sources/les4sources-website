@@ -10,11 +10,11 @@ properties:
   Thématique: "Bien-être"
   Type: "Sur demande"
   Public(s)-cible(s): "Groupes d’amis, Familles, Collectifs/Assoc', Groupes de jeunes, Team building, Mises au vert"
-  Participants min: "1"
-  Participants max: "8"
+  Participants min: "5"
+  Participants max: "15"
   Sur la page d'accueil: "true"
-minParticipants: 1
-maxParticipants: 8
+minParticipants: 5
+maxParticipants: 15
 ---
 
 Découvre le disc-golf, un jeu passionnant qui combine la précision du golf et l'esprit du frisbee, et partage un moment inoubliable entre amis, collègues ou en famille dans un cadre naturel et convivial !
@@ -33,7 +33,7 @@ Après une brève introduction aux règles du disc-golf, tu seras prêt·e à te
 | --- | --- | --- |
 | 2h30 | 16€/personne | vêtements confortables (pour l’extérieur) |
 
-**Location du matériel** pour une partie en famille ou entre ami·es : 50 €.
+**Location du matériel** pour une partie en famille ou entre ami·es : 5 € par personne, plus une caution de 50 € rendue au retour du matériel.
 
 > 💁 Pour plus d’informations et pour réserver, envoie-nous un e-mail à [contact@les4sources.be](mailto:contact@les4sources.be). **Envie de loger sur place avant ou après l’activité ?** Découvre [nos hébergements](/sejours/hebergements-yvoir)
 
