@@ -3,12 +3,13 @@ import type { Locale } from "./i18n";
 
 export type Temoignage = CollectionEntry<"temoignages">["data"] & { id: string };
 
-/** Tous les témoignages, du plus récent (dans la newsletter) au plus ancien. */
+/** Clé de tri : le mois de la newsletter, sinon l'année du livre d'or, sinon rien (en dernier). */
+const when = (t: Temoignage) => t.newsletter?.month ?? (t.livreDor?.year ? `${t.livreDor.year}-00` : "");
+
+/** Tous les témoignages, du plus récent au plus ancien. */
 export async function allTemoignages(): Promise<Temoignage[]> {
   const entries = await getCollection("temoignages");
-  return entries
-    .map((e) => ({ id: e.id, ...e.data }))
-    .sort((a, b) => b.newsletter.month.localeCompare(a.newsletter.month));
+  return entries.map((e) => ({ id: e.id, ...e.data })).sort((a, b) => when(b).localeCompare(when(a)));
 }
 
 const clean = (path: string) => path.replace(/\/+$/, "") || "/";
@@ -25,12 +26,13 @@ export async function homeTemoignages(): Promise<Temoignage[]> {
 }
 
 /**
- * La citation dans une langue : sa traduction (`quote_nl`, `quote_en`) si elle
- * existe, sinon le texte d'origine — `fallback` le dit, pour qu'une citation
- * restée en français garde son `lang` dans une page NL/EN.
+ * La citation dans une langue : le texte d'origine quand il est déjà dans
+ * cette langue, sinon sa traduction (`quote_nl`, `quote_en`) si elle existe,
+ * sinon le texte d'origine. `lang` est la langue du texte rendu, pour qu'une
+ * citation restée en VO garde son `lang` dans la page.
  */
-export function quoteIn(t: Temoignage, locale: Locale): { text: string; fallback: boolean } {
-  if (locale === "fr") return { text: t.quote, fallback: false };
+export function quoteIn(t: Temoignage, locale: Locale): { text: string; lang: Locale } {
+  if (locale === t.lang || locale === "fr") return { text: t.quote, lang: t.lang };
   const translation = locale === "nl" ? t.quote_nl : t.quote_en;
-  return translation ? { text: translation, fallback: false } : { text: t.quote, fallback: true };
+  return translation ? { text: translation, lang: locale } : { text: t.quote, lang: t.lang };
 }
