@@ -260,7 +260,7 @@ for (const [d, ps] of descs)
   const { parse } = await import("yaml");
   const list = parse(await readFile("src/data/temoignages.yaml", "utf8")) as {
     id: string;
-    author: string;
+    author?: string;
     pages?: string[];
   }[];
   const pageFile = new Map(htmlFiles.map((f) => [pagePath(f), f]));
@@ -273,7 +273,7 @@ for (const [d, ps] of descs)
       }
       const shown = [...(await readFile(file, "utf8")).matchAll(/<figcaption[^>]*>([^<]*)<\/figcaption>/g)]
         .map((m) => decode(m[1]));
-      const name = t.author.replace(/['’]/g, "");
+      const name = (t.author ?? "Anonyme").replace(/['’]/g, "");
       if (!shown.some((c) => c.replace(/['’]/g, "").includes(name))) {
         err(p, `témoignage « ${t.id} » absent de la page`);
       }

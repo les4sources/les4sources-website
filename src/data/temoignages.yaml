@@ -1,7 +1,11 @@
-# Témoignages publiés dans la newsletter des 4 Sources (Listmonk, liste 1).
-# Texte et signature recopiés À L'IDENTIQUE de la campagne d'origine : on ne
-# reformule pas, on ne complète pas un prénom. `campaign` est l'id Listmonk de
-# la première newsletter qui l'a publié, pour retrouver la source.
+# Témoignages publiés dans la newsletter des 4 Sources (Listmonk, liste 1) ou
+# recopiés du livre d’or des 4 Sources. Texte et signature À L’IDENTIQUE de la
+# source : on ne reformule pas, on ne complète pas un prénom. `newsletter.campaign`
+# est l’id Listmonk de la première newsletter qui l’a publié ; `livreDor` dit
+# qu’il vient du livre d’or (avec `year` quand la page porte une date). Sans
+# signature dans le livre d’or, `author` est omis et la carte affiche « Anonyme ».
+# `lang` = la langue d’origine quand ce n’est pas le français : la citation
+# reste alors en VO partout (pas de traduction).
 #
 # `pages` = les legacyPath où le témoignage s'affiche ; `home` = il fait partie
 # de la sélection de la page d'accueil.
@@ -83,3 +87,57 @@
   newsletter: { campaign: 28, month: "2026-10" }
   pages:
     - /sejours/retraites-scolaires
+
+# — Livre d’or (recopiés par Michael le 2026-12-04) —
+
+- id: lila-molly-dave-balade
+  quote: "What a beautiful surprise on our hike today. We love this place. Merci beaucoup pour l’endroit fantastique."
+  lang: en
+  author: "Lila, Molly & Dave from USA"
+  livreDor: {}
+  pages:
+    - /carte-de-balades-vallee-du-bocq
+
+- id: charles-hadrien-moto
+  quote: "Lors d’une balade à moto, nous avons été agréablement surpris de tomber par pur hasard dans cet endroit improbable. La confiance est de mise. Quel beau cadeau que vous nous faites là ! Hâte de repasser en compagnie du soleil."
+  quote_nl: "Tijdens een motorrit waren we aangenaam verrast om puur toevallig op deze onwaarschijnlijke plek te belanden. Hier heerst vertrouwen. Wat een mooi cadeau geven jullie ons! We kijken ernaar uit om terug te komen, samen met de zon."
+  quote_en: "On a motorbike ride, we were pleasantly surprised to stumble, purely by chance, upon this unlikely place. Trust is the rule here. What a lovely gift you're giving us! We can't wait to come back, with the sun this time."
+  author: "Charles et Hadrien"
+  livreDor: {}
+  pages:
+    - /le-bar-des-4-sources
+
+- id: jj-halte-bar
+  quote: "Ne pas faire de halte dans ce coin charmant et bucolique relève du sacrilège. Très belle initiative que ce Bar des 4 Sources !"
+  quote_nl: "Geen halt houden in dit charmante, landelijke hoekje grenst aan heiligschennis. Wat een mooi initiatief, deze Bar des 4 Sources!"
+  quote_en: "Not stopping in this charming, bucolic spot would be nothing short of sacrilege. What a lovely idea, this Bar des 4 Sources!"
+  author: "JJ & co"
+  livreDor: {}
+  pages:
+    - /le-bar-des-4-sources
+
+- id: lama-anonyme
+  quote: "Le lama est très sympathique. Bel endroit, nous reviendrons."
+  quote_nl: "De lama is heel vriendelijk. Mooie plek, we komen terug."
+  quote_en: "The llama is very friendly. Lovely place, we'll be back."
+  livreDor: {}
+  pages:
+    - /a-propos/les-animaux-des-4-sources
+
+- id: team-ride-chantiers
+  quote: "Un vrai petit coin de paradis en pleine nature. Merci pour votre accueil, merci pour les échanges pendant les chantiers. Merci de nous avoir permis de faire une vraie soirée pyjama en haut et de profiter de cette belle terrasse. À bientôt !"
+  quote_nl: "Een echt klein paradijsje midden in de natuur. Bedankt voor het onthaal en voor de uitwisselingen tijdens de werkdagen. Bedankt dat we boven een echte pyjamaparty mochten houden en van dat mooie terras konden genieten. Tot snel!"
+  quote_en: "A real little corner of paradise in the middle of nature. Thank you for the welcome, and for the conversations during the work days. Thank you for letting us have a proper pyjama party upstairs and enjoy that lovely terrace. See you soon!"
+  author: "La team RIDE"
+  livreDor: { year: 2024 }
+  pages:
+    - /catalogue/chantier-participatif
+
+- id: sophie-leo-projet
+  quote: "Merci pour cette belle découverte. Nous avons adoré ce lieu et tout votre projet. Nous reviendrons très certainement. Nous vous souhaitons beaucoup de succès et de courage pour la suite. À la prochaine !"
+  quote_nl: "Bedankt voor deze mooie ontdekking. We waren weg van deze plek en van jullie hele project. We komen zeker terug. We wensen jullie veel succes en moed voor wat komt. Tot de volgende keer!"
+  quote_en: "Thank you for this lovely discovery. We loved this place and your whole project. We'll definitely be back. We wish you every success and lots of courage for what comes next. Until next time!"
+  author: "Sophie et Léo"
+  livreDor: {}
+  pages:
+    - /a-propos/notre-projet

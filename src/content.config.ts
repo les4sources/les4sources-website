@@ -131,26 +131,35 @@ const hebergements = defineCollection({
 });
 
 /**
- * 7. Témoignages repris des newsletters (src/data/temoignages.yaml). Texte et
- * signature à l'identique de la campagne d'origine ; `pages` dit où chacun
+ * 7. Témoignages repris des newsletters et du livre d'or (src/data/temoignages.yaml).
+ * Texte et signature à l'identique de la source ; `pages` dit où chacun
  * s'affiche (des legacyPath), `home` s'il fait partie de la sélection d'accueil.
  */
 const temoignages = defineCollection({
   loader: file("src/data/temoignages.yaml"),
-  schema: z.object({
-    quote: z.string().min(1),
-    /** Traductions de la citation (NL de Flandre, EN britannique) ; à défaut, le texte d'origine. */
-    quote_nl: z.string().min(1).optional(),
-    quote_en: z.string().min(1).optional(),
-    author: z.string().min(1),
-    newsletter: z.object({
-      /** Id Listmonk de la campagne qui l'a publié en premier. */
-      campaign: z.number().int(),
-      month: z.string().regex(/^\d{4}-\d{2}$/),
-    }),
-    pages: z.array(z.string().startsWith("/")).default([]),
-    home: z.boolean().default(false),
-  }),
+  schema: z
+    .object({
+      quote: z.string().min(1),
+      /** Langue dans laquelle la citation a été écrite (gardée en VO). */
+      lang: z.enum(["fr", "nl", "en"]).default("fr"),
+      /** Traductions de la citation (NL de Flandre, EN britannique) ; à défaut, le texte d'origine. */
+      quote_nl: z.string().min(1).optional(),
+      quote_en: z.string().min(1).optional(),
+      /** Signature ; absente quand le livre d'or n'en porte pas (affichée « Anonyme »). */
+      author: z.string().min(1).optional(),
+      newsletter: z
+        .object({
+          /** Id Listmonk de la campagne qui l'a publié en premier. */
+          campaign: z.number().int(),
+          month: z.string().regex(/^\d{4}-\d{2}$/),
+        })
+        .optional(),
+      /** Recopié du livre d'or des 4 Sources ; `year` quand la page la porte. */
+      livreDor: z.object({ year: z.number().int().optional() }).optional(),
+      pages: z.array(z.string().startsWith("/")).default([]),
+      home: z.boolean().default(false),
+    })
+    .refine((t) => t.newsletter || t.livreDor, { message: "source requise : newsletter ou livreDor" }),
 });
 
 /**
