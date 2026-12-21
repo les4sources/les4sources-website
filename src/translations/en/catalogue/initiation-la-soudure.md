@@ -1,9 +1,9 @@
 ---
 title: "Introduction to arc welding"
 seoTitle: "Introduction to arc welding — Crafts"
-description: "A chance to try striking an arc, flat and fillet weld beads, and to get advice on buying your own welding equipment. A hands-on workshop for up to 3 people."
+description: "A chance to try striking an arc, flat and fillet weld beads, and to get advice on buying your own welding equipment. A hands-on workshop for up to 4 people."
 legacyPath: "/en/catalogue/intro-to-arc-welding"
-source: "2475925d28a0"
+source: "57734c4cda85"
 coverAlt: "Introduction to arc welding"
 ---
 
@@ -22,8 +22,8 @@ Theory sessions alternate with hands-on practice in the workshop. The aim is to 
 ### In practice
 
 - Duration: 3 h 30
-- Number of participants: 3 maximum (minimum age 14)
-- 210 € + 6 €/person
+- Number of participants: 4 maximum (minimum age 14)
+- 210 € + 10 €/person
 - To bring with you:
   - Non-synthetic work clothes (no shorts)
   - Safety shoes (or, failing that, closed shoes such as ankle boots)
