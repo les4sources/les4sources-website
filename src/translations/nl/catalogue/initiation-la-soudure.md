@@ -1,9 +1,9 @@
 ---
 title: "Initiatie booglassen"
 seoTitle: "Initiatie booglassen — Ambacht"
-description: "Oefen het ontsteken van de boog, de vlakke lasrups en de hoeklas, en krijg advies over eigen lasmateriaal. Een praktische workshop voor max. 3 personen."
+description: "Oefen het ontsteken van de boog, de vlakke lasrups en de hoeklas, en krijg advies over eigen lasmateriaal. Een praktische workshop voor max. 4 personen."
 legacyPath: "/nl/catalogus/initiatie-booglassen"
-source: "2475925d28a0"
+source: "57734c4cda85"
 coverAlt: "Initiatie booglassen"
 ---
 
@@ -22,8 +22,8 @@ Theorie en oefenen in het atelier wisselen elkaar af. Het is de bedoeling om zov
 ### Praktisch
 
 - Duur: 3 u 30
-- Aantal deelnemers: maximaal 3 (vanaf 14 jaar)
-- 210 € + 6 €/pers.
+- Aantal deelnemers: maximaal 4 (vanaf 14 jaar)
+- 210 € + 10 €/pers.
 - Mee te brengen:
   - Niet-synthetische werkkleding (geen short)
   - Veiligheidsschoenen (of anders gesloten schoenen, zoals bottines)
