@@ -2,10 +2,10 @@
 title: "Algemene voorwaarden voor verblijven bij Les 4 Sources"
 description: "Deze algemene voorwaarden gelden voor de huur van de logies en zalen die Les 4 Sources aanbiedt: reservatie, betaling, annulering en gebruik."
 legacyPath: "/nl/verblijven/algemene-voorwaarden"
-source: "bf755f7ab680"
+source: "0b5689833c4a"
 ---
 
-> ✏️ **Bijgewerkt:** 18 november 2024
+> ✏️ **Bijgewerkt:** 22 december 2026
 
 ## 1. Voorwerp
 
@@ -41,8 +41,9 @@ Bij annulering door de huurder:
 
 Bij annulering door de huurder:
 
-- **Meer dan 15 dagen voor de datum van terbeschikkingstelling:** volledige terugbetaling van het voorschot.
-- **Minder dan 15 dagen voor de datum van terbeschikkingstelling:** het voorschot blijft verschuldigd.
+- **Tot 1 maand voor de datum van terbeschikkingstelling:** volledige terugbetaling van het voorschot.
+- **Tot 15 dagen voor de datum van terbeschikkingstelling:** **50 %** van het totale huurbedrag blijft verschuldigd.
+- **In de 14 dagen voor de huur:** **75 %** van het totale huurbedrag blijft verschuldigd.
 
 Wijzigingen (uren, opstelling, enz.) moeten minstens **7 dagen op voorhand** gemeld worden en zijn onderworpen aan onze goedkeuring.
 

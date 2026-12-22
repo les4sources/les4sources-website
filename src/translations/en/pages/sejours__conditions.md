@@ -2,10 +2,10 @@
 title: "Terms and conditions for stays at Les 4 Sources"
 description: "These terms and conditions apply to hiring the accommodation and rooms offered by Les 4 Sources: booking, payment, cancellation and use."
 legacyPath: "/en/stays/terms-and-conditions"
-source: "bf755f7ab680"
+source: "0b5689833c4a"
 ---
 
-> ✏️ **Updated:** 18 November 2024
+> ✏️ **Updated:** 22 December 2026
 
 ## 1. Purpose
 
@@ -41,8 +41,9 @@ If the hirer cancels:
 
 If the hirer cancels:
 
-- **More than 15 days before the date the room is made available:** full refund of the deposit.
-- **Less than 15 days before the date the room is made available:** the deposit remains due.
+- **Up to 1 month before the date the room is made available:** full refund of the deposit.
+- **Up to 15 days before the date the room is made available:** **50%** of the total hire amount remains due.
+- **In the 14 days before the hire:** **75%** of the total hire amount remains due.
 
 Changes (times, layout, etc.) must be notified at least **7 days in advance** and are subject to our approval.
 
