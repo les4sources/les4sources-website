@@ -1,21 +1,21 @@
 ---
 title: "Jouw offsite in het groen, op 20 minuten van Namen"
 seoTitle: "Offsite in het groen bij Namen: formules van 1 tot 3 dagen"
-description: "Zaal, vakantiewoning en een wandeling met onze ezels in Yvoir, bij Namen. Eén prijs per persoon, voor 6 tot 23 personen."
+description: "Privézaal, vakantiewoning en tijd met onze ezels in Yvoir, bij Namen. Je prijs meteen in beeld, voor een team van 6 tot 15 personen."
 legacyPath: "/nl/verblijven/offsite-in-het-groen"
-source: "36c4ff34d938"
+source: "5ecc3e5682eb"
 coverAlt: "Een team in vergadering in de kleine zaal van Les 4 Sources"
 ---
 
-15 hectare beschermde Natura 2000-natuur, tussen Namen (20 min) en Dinant (10 min), op 1 u 30 van Brussel. Jij kiest je formule, wij zorgen voor de zaal, de vakantiewoning en de activiteit: je team hoeft alleen nog te werken, en op adem te komen.
+15 hectare beschermde Natura 2000-natuur, tussen Namen (20 min) en Dinant (10 min), op 1 u 30 van Brussel. Jij kiest je formule, je vakantiewoning en je zaal, en je ziet de prijs bij elke keuze: je team hoeft alleen nog te werken, en op adem te komen.
 
-<a class="button" href="#onze-drie-formules-">Bekijk de formules</a> <a class="button" href="#vraag-je-offerte-aan-">Vraag een offerte</a>
+<a class="button" href="#onze-drie-formules-">Bekijk de formules</a> <a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Reserveren of een offerte krijgen</a>
 
 > Zoek je eerder een dag om je team hechter te maken, zonder werkmomenten? → [Een teambuilding bij Les 4 Sources](/un-team-building-aux-4-sources)
 
 ## Voor welk team? 🤝
 
-We ontvangen teams van **6 tot 23 personen** die even weg moeten van kantoor om samen na te denken.
+We ontvangen teams **tot 15 personen** die even weg moeten van kantoor om samen na te denken: van 6 tot 15 personen als jullie ter plaatse overnachten.
 
 <!-- columns -->
 <!-- column width="25%" -->
@@ -40,110 +40,106 @@ We ontvangen teams van **6 tot 23 personen** die even weg moeten van kantoor om 
 
 ## Onze drie formules 🌿
 
-Prijzen op weekdagen, per persoon, btw inbegrepen: logies, zaal, pauzes, beddengoed en activiteit inbegrepen, maaltijden niet inbegrepen. De exacte prijs hangt af van de grootte van je groep, het volledige overzicht staat hieronder.
+De prijs bestaat uit je zaal, je vakantiewoning en de activiteiten die je toevoegt. Hij geldt voor de hele groep, btw inbegrepen (btw aan 0 %), en verschijnt meteen in het formulier.
 
 <!-- columns -->
 <!-- column width="33%" -->
 
 ### ☀️ De dag in het groen
 
-**1 dag · van 9 tot 17 u**
+**Tot 15 personen · van 8 u tot 18 u**
 
-- Kleine, uitgeruste werkzaal
-- Pauze in de voormiddag en in de namiddag
-- Wandeling met een ezel (2 u)
+- Privézaal voor de hele dag
+- Koffie, thee en kruidenthee in zelfbediening
+- Scherm, projector, flipchart en wifi
+- Zonder overnachting
 
-**Vanaf 35 € per persoon**
+**Vanaf € 140 voor de groep** op weekdagen, of € 9,33 per persoon met 15
 
-<a class="button" href="https://tally.so/r/5XxogN?forfait=1%20dag">Vraag een offerte voor deze formule</a>
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Kies deze formule</a>
 
 <!-- column width="33%" -->
 
-### 🌙 24 uur in het groen
+### 🌙 24 uur residentieel
 
-*De formule waar onze teams het meest van houden*
+**6 tot 15 personen · 1 nacht**
 
-**2 dagen, 1 nacht · van dag 1 9.30 u tot dag 2 17 u**
+Aankomst op maandag, dinsdag of woensdag om 16 u, vertrek de volgende dag om 17 u.
 
-- 1 nacht in een vakantiewoning, beddengoed inbegrepen
-- Kleine zaal 2 dagen + avond
-- 4 pauzes
-- Wandeling met een ezel (2 u)
+- 1 nacht in een volledige vakantiewoning, beddengoed inbegrepen
+- Privézaal van begin tot eind, avond inbegrepen
+- Koffie, thee en kruidenthee in zelfbediening
 
-**Vanaf 105 € per persoon**
+**Vanaf € 500 voor de groep** (La Chevêche en de kleine zaal)
 
-<a class="button" href="https://tally.so/r/5XxogN?forfait=2%20dagen">Vraag een offerte voor deze formule</a>
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Kies deze formule</a>
 
 <!-- column width="33%" -->
 
 ### 🌿 De lange offsite in het groen
 
-**3 dagen, 2 nachten · van dag 1 9.30 u tot dag 3 16 u**
+**6 tot 15 personen · 2 nachten, 3 dagen**
 
-- 2 nachten in een vakantiewoning, beddengoed inbegrepen
-- Kleine zaal 3 dagen + 2 avonden
-- 6 pauzes
-- Wandeling met een ezel + een 2e workshop of vrije tijd
+Aankomst op maandag of dinsdag om 16 u, vertrek twee dagen later om 17 u.
 
-**Vanaf 180 € per persoon**
+- 2 nachten in een volledige vakantiewoning, beddengoed inbegrepen
+- Privézaal van begin tot eind, avonden inbegrepen
+- Eén of meer activiteiten om toe te voegen
 
-<a class="button" href="https://tally.so/r/5XxogN?forfait=3%20dagen">Vraag een offerte voor deze formule</a>
+**Vanaf € 870 voor de groep** (La Chevêche en de kleine zaal)
+
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Kies deze formule</a>
 
 <!-- /columns -->
 
+*Het reserveringsformulier is in het Frans.*
+
 ## De formules vergeleken 📋
 
-Vanaf 35 € per persoon per dag, maaltijden niet inbegrepen.
-
-|  | 1 dag | 2 dagen (1 nacht) | 3 dagen (2 nachten) |
+|  | De dag in het groen | 24 uur residentieel | De lange offsite in het groen |
 | --- | --- | --- | --- |
-| Uren | 9 u → 17 u | Dag 1 9.30 u → dag 2 17 u | Dag 1 9.30 u → dag 3 16 u |
-| Nachten in vakantiewoning | — | 1 | 2 |
-| Werkzaal | 1 dag | 2 dagen + avond | 3 dagen + 2 avonden |
-| Pauzes | 2 | 4 | 6 |
-| Beddengoed | — | Inbegrepen | Inbegrepen |
-| Activiteit | Wandeling met een ezel | Wandeling met een ezel | Wandeling met een ezel + 2e workshop of vrije tijd |
-| **6 tot 10 personen** | **58 €** | **141 €** | **236 €** |
-| **11 tot 15 personen** | **38 €** | **111 €** | **186 €** |
-| **16 tot 23 personen** | **35 €** | **105 €** | **180 €** |
+| Uren | 8 u → 18 u | D1 16 u → D2 17 u | D1 16 u → D3 17 u |
+| Aankomstdagen | Elke dag | Maandag, dinsdag of woensdag | Maandag of dinsdag |
+| Groep | Tot 15 personen | 6 tot 15 personen | 6 tot 15 personen |
+| Nachten in een vakantiewoning | — | 1 | 2 |
 
-*Prijs per persoon, op weekdagen, btw inbegrepen (btw aan 0 %). De maaltijden zijn niet inbegrepen: elke vakantiewoning heeft een uitgeruste keuken, en we kunnen je onze lijst van traiteurs bezorgen. Voor het weekend en voor meer dan 23 personen maken we een offerte op maat.*
+Je prijs hangt af van je zaal, je vakantiewoning en de activiteiten die je toevoegt: het formulier berekent hem bij elke keuze, voor de hele groep, btw inbegrepen (btw aan 0 %). De maaltijden zijn niet inbegrepen: elke vakantiewoning heeft een volledig uitgeruste keuken, en we kunnen je onze lijst met cateraars bezorgen.
+
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Bereken mijn prijs</a>
 
 ## Hoe ziet jouw offsite in het groen eruit? 🗓️
 
-Dit is een voorbeeld: jij houdt je programma in handen, wij passen ons aan.
+Dit is een voorbeeld: jij houdt de touwtjes van je programma in handen, de activiteiten plannen we samen in.
 
 ### De dag in het groen
 
-- **9 u** onthaal met koffie · **9.30 u** werkmoment · **10.45 u** pauze · **12.30 u** middagpauze
-- **14 u** wandeling met een ezel · **16 u** pauze en afsluitend werkmoment · **17 u** vertrek
+- **8 u** onthaal · **dag** in de zaal, koffie, thee en kruidenthee in zelfbediening · **10-12 u** tijd met de ezels, als je die toevoegt · **18 u** einde van de dag
 
-### 24 uur in het groen
+### 24 uur residentieel
 
-- **Dag 1**: 9.30 u onthaal met koffie en werk · 12.30 u middagpauze · 14 u wandeling met een ezel · 16.30 u pauze, installatie in de vakantiewoning, werk · avond in de zaal tot 23 u
-- **Dag 2**: 9 u werk · 10.45 u pauze · 11 u vakantiewoning vrijgemaakt · 12.30 u middagpauze · 14 u afsluitend werkmoment · 15.30 u pauze · 17 u vertrek
+- **Dag 1**: 16 u aankomst en installatie in de vakantiewoning · late namiddag en avond in de zaal · nacht ter plaatse
+- **Dag 2**: dag in de zaal · 10-12 u tijd met de ezels, als je die toevoegt · 17 u vertrek
 
 ### De lange offsite in het groen
 
-- **Dag 1**: zoals dag 1 van 24 uur in het groen
-- **Dag 2**: 9 u werk · 12.30 u middagpauze · 14 u tweede workshop of vrije tijd op de paden · 16.30 u werk
-- **Dag 3**: 9 u werk en beslissingen · 11 u vakantiewoning vrijgemaakt · 12.30 u middagpauze · 14 u afsluiting · 16 u vertrek
+- **Dag 1**: 16 u aankomst en installatie in de vakantiewoning · late namiddag en avond in de zaal · nacht ter plaatse
+- **Dag 2**: dag en avond in de zaal · 10-12 u tijd met de ezels, als je die toevoegt · nacht ter plaatse
+- **Dag 3**: dag in de zaal · rondleiding door het project of discgolf, samen in te plannen · 17 u vertrek
 
 ![Pauze op het terras](../../../assets/migration/sejours__mises-au-vert/04-img_6987.jpg)
 
-## De wandeling met een ezel 🫏
+## Activiteiten met je collega's 🫏
 
 <!-- columns -->
 <!-- column width="50%" -->
 
-Twee uur buiten met onze kudde van 24 ezels. Je team leert een ezel benaderen, borstelen en klaarmaken, en vertrekt daarna voor een wandeling op de paden van de open plek, op het ritme van de ezels. Tot 12 personen per groep; zijn jullie met meer, dan vertrekken twee groepen na elkaar. Breng laarzen of gesloten schoenen mee.
+Facultatief: vink in het formulier aan wat je aanspreekt, het uur plannen we samen.
 
-### Zin om iets toe te voegen?
+- **[Tijd met de ezelkudde](/catalogue/temps-avec-le-troupeau-d-anes)** · € 120 voor de groep · 2 u, alleen 's ochtends van 10 tot 12 u, nooit op je aankomstdag als je overnacht. Breng laarzen of gesloten schoenen mee.
+- **[Een rondleiding door het project van Les 4 Sources](/catalogue/decouverte-du-projet-des-4-sources)** · € 120 voor de groep · 2 u met een lid van het collectief.
+- **[Kennismaking met discgolf](/catalogue/initiation-au-disc-golf)** · € 10 per persoon, minimum € 50 · 2 u initiatie door een lid van het collectief, daarna een vrij parcours. € 50 waarborg voor het materiaal, niet in het totaal.
 
-- [Begeleid boomklimmen](/catalogue/grimpe-encadree-dans-les-arbres)
-- [Een rondleiding om het project van Les 4 Sources te ontdekken](/catalogue/decouverte-du-projet-des-4-sources)
-- [Voorstelling van het bestuur in cycli](/catalogue/prsentation-de-la-gouvernance-par-cycle)
-- Je eigen facilitator is welkom
+Tot 15 personen per activiteit. Je facilitator is welkom: blijft die overnachten, dan kan de tiny house hem of haar ontvangen voor € 95 per nacht.
 
 <!-- column width="50%" -->
 
@@ -158,20 +154,21 @@ Twee uur buiten met onze kudde van 24 ezels. Je team leert een ezel benaderen, b
 
 ### Drie vakantiewoningen
 
-- [La Chevêche](/sejours/hebergements-yvoir/la-cheveche-gite-8-personnes): tot **8 personen**
-- [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes): tot **15 personen**
-- [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes): tot **23 personen**
+- [La Chevêche](/sejours/hebergements-yvoir/la-cheveche-gite-8-personnes): tot **8 personen**, 2 kamers
+- [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes): tot **15 personen**, 5 kamers
+- [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes): **7 kamers**, om ruim te zitten
 
-We kiezen de vakantiewoning volgens de grootte van je groep.
+De hele vakantiewoning is voor je groep, beddengoed inbegrepen. Breng je badhanddoeken en toiletgerief mee.
 
 <!-- column width="50%" -->
 
 ### Twee zalen
 
-- **Kleine zaal** van 45 m²: projector en scherm, flipchart, wifi
-- **Grote zaal** van 145 m², voor groepen die meer ruimte willen
+- **Kleine zaal** van 45 m², ideaal voor 15 personen
+- **Grote zaal** van 145 m², als je workshops ruimte vragen
+- Of **beide zalen** samen
 
-Terras op het zuiden, bar en vrij toegankelijke paden.
+Scherm, projector, flipchart en wifi in elke zaal. Terras op het zuiden, bar en vrij toegankelijke paden.
 
 <!-- /columns -->
 
@@ -187,27 +184,27 @@ Een offsite in het groen is een moment weg van kantoor dat een team zichzelf gun
 
 ### Wat zit er precies in de prijs?
 
-De werkzaal, de pauzes van de formule, de activiteit en, voor de formules met overnachting, de vakantiewoning en het beddengoed. De maaltijden zijn niet inbegrepen. De prijs is per persoon, op weekdagen, btw inbegrepen (btw aan 0 %). Opties (klimmen, workshops) komen bij de offerte.
+De privézaal, met koffie, thee en kruidenthee in zelfbediening, scherm, projector, flipchart en wifi. Voor de formules met overnachting ook de volledige vakantiewoning en het beddengoed. De activiteiten die je toevoegt, tellen mee in het totaal. De maaltijden zijn niet inbegrepen. De prijs geldt voor de hele groep, btw inbegrepen (btw aan 0 %).
 
 ### Hoeveel personen kunnen jullie ontvangen?
 
-De formules zijn voor **6 tot 23 personen**. Voor een grotere groep of een dag zonder overnachting met de grote zaal maken we een offerte op maat.
+Tot **15 personen** voor de dag in het groen, en **6 tot 15 personen** voor de formules met overnachting. Voor een grotere groep bel je Malau.
 
-### Is de prijs in het weekend dezelfde?
+### Kunnen we in het weekend komen?
 
-Nee: de tarieven gelden op weekdagen. Voor een weekend vraag je een offerte aan, en we bezorgen je een aangepaste prijs.
+Voor de dag in het groen wel, aan een hoger tarief (de kleine zaal gaat van € 140 naar € 190). De formules met overnachting vinden plaats tussen maandag en donderdag, vertrek inbegrepen.
 
-### Kan een formule aangepast worden?
+### En als onze data nog niet vastliggen?
 
-Ja. Verander het programma, voeg een workshop toe, blijf een nacht langer: vermeld het in je aanvraag en Malau past de offerte aan.
-
-### Heb je een auto nodig om te komen?
-
-Nee. Het station van Yvoir (lijn Namen–Dinant) ligt op 1 u 10 te voet. Een pendeldienst is mogelijk op aanvraag, volgens beschikbaarheid.
+Kies « Je suis flexible » (ik ben flexibel) in het formulier en geef aan welke maanden je passen: wij stellen vrije data voor.
 
 ### Mogen we met onze eigen facilitator komen?
 
-Ja, natuurlijk. Je mag komen met je interne of externe facilitator.
+Ja, natuurlijk. Je mag komen met je interne of externe facilitator. Blijft die overnachten, dan slaapt hij of zij met de groep in de vakantiewoning, of in de tiny house (€ 95 per nacht).
+
+### Heb je een auto nodig om te komen?
+
+Nee. Het station van Yvoir (lijn Namen–Dinant) ligt op 1 u 10 te voet. Een pendeldienst is mogelijk op aanvraag, volgens beschikbaarheid: vermeld het in je aanvraag.
 
 ### Kunnen we in de winter een offsite in het groen organiseren?
 
@@ -215,7 +212,11 @@ Zeker weten. De zalen zijn verwarmd, de vakantiewoningen ook, en een offsite in 
 
 ### Hoe lang op voorhand moet je reserveren?
 
-Idealiter **3 tot 4 maanden op voorhand**, zeker in de lente en de herfst, onze drukste seizoenen. Malau beantwoordt je offerteaanvraag binnen 4 werkdagen.
+Idealiter **3 tot 4 maanden op voorhand**, zeker in de lente en de herfst, onze drukste seizoenen. Het formulier toont je welke data nog vrij zijn.
+
+### Hoe verloopt de betaling?
+
+Bij je aanvraag betaal je niets. We bevestigen je reservering binnen 72 werkuren, daarna stort je een voorschot van 50 % van de vakantiewoning en de zaal om je data vast te leggen. Het saldo betaal je op factuur, na je verblijf.
 
 ### En als we moeten annuleren?
 
@@ -231,10 +232,10 @@ Les 4 Sources ligt in **Yvoir, in de provincie Namen**, tussen Namen (20 min) en
 
 <a class="button" href="/a-propos/acces-ahinvaux">De weg naar Les 4 Sources</a>
 
-## Vraag je offerte aan 📩
+## Reserveren of een offerte krijgen 📩
 
-Laat ons weten welke formule je interesseert, je data en de grootte van je groep: Malau bezorgt je een offerte binnen 4 werkdagen. Heb je haast? Bel Malau op [+32 490 46 77 10](tel:+32490467710) of schrijf naar [sejours@les4sources.be](mailto:sejours@les4sources.be).
+In drie stappen kies je je formule en je data, je vakantiewoning, je zaal en je activiteiten, en laat je je gegevens achter. Je ziet de prijs bij elke keuze. Op het einde verstuur je je reserveringsaanvraag, die we binnen 72 werkuren bevestigen, of krijg je een offerte in pdf, 30 dagen geldig, die geen data vastlegt. Het formulier is in het Frans.
 
-<iframe src="https://tally.so/embed/5XxogN?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" title="Offerteaanvraag voor een offsite in het groen" loading="lazy" allowfullscreen class="embed embed-tally"></iframe>
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Open het formulier</a>
 
-<script src="https://tally.so/widgets/embed.js" defer></script>
+Een vraag? Bel Malau op [+32 490 46 77 10](tel:+32490467710) of schrijf naar [sejours@les4sources.be](mailto:sejours@les4sources.be).

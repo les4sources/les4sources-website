@@ -69,6 +69,10 @@ export interface PagePublics {
   publics: PublicSlug[];
   /** Titre de la section quand la page réunit plusieurs publics, dans les trois langues. */
   title?: Localized;
+  /** Les adresses françaises des seules fiches à montrer, quand la page n'en propose que certaines. */
+  only?: readonly string[];
+  /** Sans la ligne « nombre de personnes · prix » des cartes. */
+  hideMeta?: boolean;
 }
 
 /**
@@ -86,7 +90,16 @@ export const PUBLICS_OF_PAGE: Record<string, PagePublics> = {
   },
   "/anniversaire": { publics: ["amis"] },
   "/sejours/retraites-scolaires": { publics: ["jeunes"] },
-  "/sejours/mises-au-vert": { publics: ["equipes"] },
+  // Seulement les activités que propose le formulaire des mises au vert (Michael, 2026-12-23).
+  "/sejours/mises-au-vert": {
+    publics: ["equipes"],
+    only: [
+      "/catalogue/temps-avec-le-troupeau-d-anes",
+      "/catalogue/decouverte-du-projet-des-4-sources",
+      "/catalogue/initiation-au-disc-golf",
+    ],
+    hideMeta: true,
+  },
   "/un-team-building-aux-4-sources": { publics: ["equipes"] },
 };
 

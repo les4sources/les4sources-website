@@ -123,14 +123,22 @@ export async function listedExperiencesIn(locale: Locale): Promise<{ x: MergedEx
   return out;
 }
 
-/** Les cartes des activités listées, éventuellement réduites à un ou plusieurs publics. */
-export async function catalogueItems(publics?: PublicSlug[], locale: Locale = DEFAULT_LOCALE): Promise<CardItem[]> {
+/**
+ * Les cartes des activités listées, éventuellement réduites à un ou plusieurs publics.
+ * `only` : les adresses françaises des seules fiches à garder (ex. les activités
+ * que propose le formulaire des mises au vert).
+ */
+export async function catalogueItems(
+  publics?: PublicSlug[],
+  locale: Locale = DEFAULT_LOCALE,
+  only?: readonly string[],
+): Promise<CardItem[]> {
   // Les couvertures des fiches migrées sont des images locales optimisées.
   const legacyCatalogue = await getCollection("catalogue");
   const coverById = new Map(legacyCatalogue.map((e) => [e.id, e.data.cover]));
 
   const listed = (await listedExperiencesIn(locale)).filter(
-    ({ x }) => !publics || x.publics.some((p) => publics.includes(p)),
+    ({ x }) => (!publics || x.publics.some((p) => publics.includes(p))) && (!only || only.includes(x.path)),
   );
 
   return Promise.all(

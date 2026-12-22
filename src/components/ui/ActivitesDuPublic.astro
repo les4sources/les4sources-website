@@ -16,10 +16,11 @@ import { localizer } from "@lib/translations";
 
 type Props = PagePublics;
 
-const { publics, title } = Astro.props;
+const { publics, title, only, hideMeta } = Astro.props;
 const locale = Astro.locals.locale;
 const href = await localizer(locale);
-const items = await catalogueItems(publics, locale);
+const all = await catalogueItems(publics, locale, only);
+const items = hideMeta ? all.map((item) => ({ ...item, meta: undefined })) : all;
 const first = publics[0];
 const label = publics.map((p) => publicLabel(p, locale)).join(" · ");
 const sectionTitle = title?.[locale] ?? publicSectionTitle(first, locale);
