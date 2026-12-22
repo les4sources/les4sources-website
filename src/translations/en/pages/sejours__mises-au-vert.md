@@ -3,7 +3,7 @@ title: "Your green offsite, 20 minutes from Namur"
 seoTitle: "Green offsite near Namur: 1 to 3-day formulas"
 description: "Private meeting room, holiday house and time with our donkeys in Yvoir, near Namur. Your price live, for a team of 6 to 15 people."
 legacyPath: "/en/stays/green-offsites"
-source: "3fc16c0f1290"
+source: "5ecc3e5682eb"
 coverAlt: "A team in a meeting in the small room at Les 4 Sources"
 ---
 
@@ -94,23 +94,18 @@ Arrival on Monday or Tuesday at 16:00, departure two days later at 17:00.
 
 *The booking form is in French.*
 
-## Build your price 📋
-
-Add up your room, your holiday house and your activities: that's the price for the whole group.
+## Compare the formulas 📋
 
 |  | The green day | The 24-hour residential | The long green offsite |
 | --- | --- | --- | --- |
 | Times | 8:00 → 18:00 | D1 16:00 → D2 17:00 | D1 16:00 → D3 17:00 |
 | Arrival days | Every day | Monday, Tuesday or Wednesday | Monday or Tuesday |
 | Group | Up to 15 people | 6 to 15 people | 6 to 15 people |
-| **Small room** | **€140** (€190 at weekends) | **€300** | **€470** |
-| **Large room** | **€290** (€380 at weekends) | **€600** | **€950** |
-| **Both rooms** | **€390** (€495 at weekends) | **€840** | **€1,320** |
-| **La Chevêche** (8 people) | — | **€200** | **€400** |
-| **La Hulotte** (15 people) | — | **€400** | **€800** |
-| **Le Grand-Duc** (7 bedrooms) | — | **€650** | **€1,300** |
+| Nights in a holiday house | — | 1 | 2 |
 
-*Prices for the whole group, VAT included (VAT at 0 %). For example, a 24-hour residential for 10 people at La Hulotte with the small room: €400 + €300 = €700, i.e. €70 per person. Meals are not included: each holiday house has its own fully equipped kitchen, and we can send you our list of caterers.*
+Your price depends on your room, your holiday house and the activities you add: the form calculates it as you go, for the whole group, VAT included (VAT at 0 %). Meals are not included: each holiday house has its own fully equipped kitchen, and we can send you our list of caterers.
+
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Calculate my price</a>
 
 ## What does your green offsite look like? 🗓️
 

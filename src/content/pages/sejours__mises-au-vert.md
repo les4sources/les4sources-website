@@ -93,23 +93,18 @@ Arrivée le lundi ou le mardi à 16 h, départ le surlendemain à 17 h.
 
 <!-- /columns -->
 
-## Composer ton prix 📋
-
-Additionne ta salle, ton gîte et tes activités : c'est le prix de tout le groupe.
+## Comparer les formules 📋
 
 |  | La journée au vert | Le 24 h résidentiel | La longue mise au vert |
 | --- | --- | --- | --- |
 | Horaires | 8 h → 18 h | J1 16 h → J2 17 h | J1 16 h → J3 17 h |
 | Jours d'arrivée | Tous les jours | Lundi, mardi ou mercredi | Lundi ou mardi |
 | Groupe | Jusqu'à 15 personnes | 6 à 15 personnes | 6 à 15 personnes |
-| **Petite salle** | **140 €** (190 € le week-end) | **300 €** | **470 €** |
-| **Grande salle** | **290 €** (380 € le week-end) | **600 €** | **950 €** |
-| **Les 2 salles** | **390 €** (495 € le week-end) | **840 €** | **1 320 €** |
-| **La Chevêche** (8 personnes) | — | **200 €** | **400 €** |
-| **La Hulotte** (15 personnes) | — | **400 €** | **800 €** |
-| **Le Grand-Duc** (7 chambres) | — | **650 €** | **1 300 €** |
+| Nuits en gîte | — | 1 | 2 |
 
-*Prix pour tout le groupe, TVAC (TVA à 0 %). Par exemple, un 24 h résidentiel à 10 personnes à La Hulotte avec la petite salle : 400 € + 300 € = 700 €, soit 70 € par personne. Les repas ne sont pas compris : chaque gîte a sa cuisine équipée, et on peut te transmettre notre liste de traiteurs.*
+Ton prix dépend de ta salle, de ton gîte et des activités que tu ajoutes : le formulaire le calcule au fil de tes choix, pour tout le groupe, TVAC (TVA à 0 %). Les repas ne sont pas compris : chaque gîte a sa cuisine équipée, et on peut te transmettre notre liste de traiteurs.
+
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Calculer mon prix</a>
 
 ## À quoi ressemble ta mise au vert ? 🗓️
 

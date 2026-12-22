@@ -3,7 +3,7 @@ title: "Jouw offsite in het groen, op 20 minuten van Namen"
 seoTitle: "Offsite in het groen bij Namen: formules van 1 tot 3 dagen"
 description: "Privézaal, vakantiewoning en tijd met onze ezels in Yvoir, bij Namen. Je prijs meteen in beeld, voor een team van 6 tot 15 personen."
 legacyPath: "/nl/verblijven/offsite-in-het-groen"
-source: "3fc16c0f1290"
+source: "5ecc3e5682eb"
 coverAlt: "Een team in vergadering in de kleine zaal van Les 4 Sources"
 ---
 
@@ -94,23 +94,18 @@ Aankomst op maandag of dinsdag om 16 u, vertrek twee dagen later om 17 u.
 
 *Het reserveringsformulier is in het Frans.*
 
-## Stel je prijs samen 📋
-
-Tel je zaal, je vakantiewoning en je activiteiten op: dat is de prijs voor de hele groep.
+## De formules vergeleken 📋
 
 |  | De dag in het groen | 24 uur residentieel | De lange offsite in het groen |
 | --- | --- | --- | --- |
 | Uren | 8 u → 18 u | D1 16 u → D2 17 u | D1 16 u → D3 17 u |
 | Aankomstdagen | Elke dag | Maandag, dinsdag of woensdag | Maandag of dinsdag |
 | Groep | Tot 15 personen | 6 tot 15 personen | 6 tot 15 personen |
-| **Kleine zaal** | **€ 140** (€ 190 in het weekend) | **€ 300** | **€ 470** |
-| **Grote zaal** | **€ 290** (€ 380 in het weekend) | **€ 600** | **€ 950** |
-| **Beide zalen** | **€ 390** (€ 495 in het weekend) | **€ 840** | **€ 1.320** |
-| **La Chevêche** (8 personen) | — | **€ 200** | **€ 400** |
-| **La Hulotte** (15 personen) | — | **€ 400** | **€ 800** |
-| **Le Grand-Duc** (7 kamers) | — | **€ 650** | **€ 1.300** |
+| Nachten in een vakantiewoning | — | 1 | 2 |
 
-*Prijzen voor de hele groep, btw inbegrepen (btw aan 0 %). Bijvoorbeeld 24 uur residentieel met 10 personen in La Hulotte met de kleine zaal: € 400 + € 300 = € 700, of € 70 per persoon. De maaltijden zijn niet inbegrepen: elke vakantiewoning heeft een volledig uitgeruste keuken, en we kunnen je onze lijst met cateraars bezorgen.*
+Je prijs hangt af van je zaal, je vakantiewoning en de activiteiten die je toevoegt: het formulier berekent hem bij elke keuze, voor de hele groep, btw inbegrepen (btw aan 0 %). De maaltijden zijn niet inbegrepen: elke vakantiewoning heeft een volledig uitgeruste keuken, en we kunnen je onze lijst met cateraars bezorgen.
+
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Bereken mijn prijs</a>
 
 ## Hoe ziet jouw offsite in het groen eruit? 🗓️
 
