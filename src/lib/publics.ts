@@ -71,6 +71,8 @@ export interface PagePublics {
   title?: Localized;
   /** Les adresses françaises des seules fiches à montrer, quand la page n'en propose que certaines. */
   only?: readonly string[];
+  /** Sans la ligne « nombre de personnes · prix » des cartes. */
+  hideMeta?: boolean;
 }
 
 /**
@@ -96,6 +98,7 @@ export const PUBLICS_OF_PAGE: Record<string, PagePublics> = {
       "/catalogue/decouverte-du-projet-des-4-sources",
       "/catalogue/initiation-au-disc-golf",
     ],
+    hideMeta: true,
   },
   "/un-team-building-aux-4-sources": { publics: ["equipes"] },
 };
