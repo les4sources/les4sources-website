@@ -1,30 +1,30 @@
 ---
 title: "Your green offsite, 20 minutes from Namur"
-seoTitle: "Green offsite near Namur: 1 to 3-day packages"
-description: "Meeting room, holiday house and a walk with our donkeys in Yvoir, near Namur. One price per person, no surprises, for 6 to 23 people."
+seoTitle: "Green offsite near Namur: 1 to 3-day formulas"
+description: "Private meeting room, holiday house and time with our donkeys in Yvoir, near Namur. Your price live, for a team of 6 to 15 people."
 legacyPath: "/en/stays/green-offsites"
-source: "36c4ff34d938"
+source: "3fc16c0f1290"
 coverAlt: "A team in a meeting in the small room at Les 4 Sources"
 ---
 
-15 hectares of Natura 2000 protected nature, between Namur (20 min) and Dinant (10 min), 1 h 30 from Brussels. You choose your package, we take care of the room, the holiday house and the activity: all your team has to do is work, and unwind.
+15 hectares of Natura 2000 protected nature, between Namur (20 min) and Dinant (10 min), 1 h 30 from Brussels. You choose your formula, your holiday house and your room, and you see the price as you go: all your team has to do is work, and unwind.
 
-<a class="button" href="#our-three-packages-">See the packages</a> <a class="button" href="#request-your-quote-">Request a quote</a>
+<a class="button" href="#our-three-formulas-">See the formulas</a> <a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Book or get a quote</a>
 
 > Looking instead for a day to bring your team together, without any work time? → [A team building day at Les 4 Sources](/un-team-building-aux-4-sources)
 
 ## For which team? 🤝
 
-We welcome teams of **6 to 23 people** who need to get out of the office to think together.
+We welcome teams of **up to 15 people** who need to get out of the office to think together: 6 to 15 people when you stay overnight.
 
 <!-- columns -->
 <!-- column width="25%" -->
 
-**A non-profit** preparing its general assembly, its action plan or the cohesion of its staff team.
+**A non-profit** preparing its general assembly, its action plan or the cohesion of its staff.
 
 <!-- column width="25%" -->
 
-**A professional practice** (lawyers, physiotherapists, architects, doctors) setting its strategy among partners.
+**A liberal profession** (lawyers, physiotherapists, architects, doctors) setting its strategy among partners.
 
 <!-- column width="25%" -->
 
@@ -32,118 +32,119 @@ We welcome teams of **6 to 23 people** who need to get out of the office to thin
 
 <!-- column width="25%" -->
 
-**A startup or an SME** that wants to launch, take stock, sprint or organise a hackathon.
+**A startup or an SME** wanting to launch, take stock, sprint or run a hackathon.
 
 <!-- /columns -->
 
 ![A team on a green offsite at Les 4 Sources](../../../assets/migration/sejours__mises-au-vert/02-dclic_1.jpg)
 
-## Our three packages 🌿
+## Our three formulas 🌿
 
-Weekday prices, per person, VAT included: accommodation, room, breaks, bed linen and activity included, meals not included. The exact price depends on the size of your group; the full price grid is just below.
+The price is made up of your room, your holiday house and the activities you add. It is calculated for the whole group, VAT included (VAT at 0 %), and shows live in the booking form.
 
 <!-- columns -->
 <!-- column width="33%" -->
 
-### ☀️ The day in the green
+### ☀️ The green day
 
-**1 day · from 9 am to 5 pm**
+**Up to 15 people · 8:00 to 18:00**
 
-- Small, equipped meeting room
-- Morning and afternoon breaks
-- Walk with a donkey (2 h)
+- Private room for the day
+- Self-service coffee, tea and herbal teas
+- Screen, projector, flipchart and WiFi
+- No overnight stay
 
-**From 35 € per person**
+**From €140 for the group** on weekdays, i.e. €9.33 per person for 15
 
-<a class="button" href="https://tally.so/r/5XxogN?forfait=1%20day">Request a quote for this package</a>
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Choose this formula</a>
 
 <!-- column width="33%" -->
 
-### 🌙 24 hours in the green
+### 🌙 The 24-hour residential
 
-*The format our teams like best*
+**6 to 15 people · 1 night**
 
-**2 days, 1 night · from day 1 9.30 am to day 2 5 pm**
+Arrival on Monday, Tuesday or Wednesday at 16:00, departure the next day at 17:00.
 
-- 1 night in a holiday house, bed linen included
-- Small room for 2 days + evening
-- 4 breaks
-- Walk with a donkey (2 h)
+- 1 night in a whole holiday house, bed linen included
+- Private room from start to finish, evening included
+- Self-service coffee, tea and herbal teas
 
-**From 105 € per person**
+**From €500 for the group** (La Chevêche and the small room)
 
-<a class="button" href="https://tally.so/r/5XxogN?forfait=2%20days">Request a quote for this package</a>
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Choose this formula</a>
 
 <!-- column width="33%" -->
 
 ### 🌿 The long green offsite
 
-**3 days, 2 nights · from day 1 9.30 am to day 3 4 pm**
+**6 to 15 people · 2 nights, 3 days**
 
-- 2 nights in a holiday house, bed linen included
-- Small room for 3 days + 2 evenings
-- 6 breaks
-- Walk with a donkey + a 2nd workshop or free time
+Arrival on Monday or Tuesday at 16:00, departure two days later at 17:00.
 
-**From 180 € per person**
+- 2 nights in a whole holiday house, bed linen included
+- Private room from start to finish, evenings included
+- One or more activities to add
 
-<a class="button" href="https://tally.so/r/5XxogN?forfait=3%20days">Request a quote for this package</a>
+**From €870 for the group** (La Chevêche and the small room)
+
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Choose this formula</a>
 
 <!-- /columns -->
 
-## Compare the packages 📋
+*The booking form is in French.*
 
-From 35 € per person per day, meals not included.
+## Build your price 📋
 
-|  | 1 day | 2 days (1 night) | 3 days (2 nights) |
+Add up your room, your holiday house and your activities: that's the price for the whole group.
+
+|  | The green day | The 24-hour residential | The long green offsite |
 | --- | --- | --- | --- |
-| Times | 9:00 → 17:00 | Day 1 9:30 → Day 2 17:00 | Day 1 9:30 → Day 3 16:00 |
-| Nights in a holiday house | — | 1 | 2 |
-| Meeting room | 1 day | 2 days + evening | 3 days + 2 evenings |
-| Breaks | 2 | 4 | 6 |
-| Bed linen | — | Included | Included |
-| Activity | Walk with a donkey | Walk with a donkey | Walk with a donkey + 2nd workshop or free time |
-| **6 to 10 people** | **58 €** | **141 €** | **236 €** |
-| **11 to 15 people** | **38 €** | **111 €** | **186 €** |
-| **16 to 23 people** | **35 €** | **105 €** | **180 €** |
+| Times | 8:00 → 18:00 | D1 16:00 → D2 17:00 | D1 16:00 → D3 17:00 |
+| Arrival days | Every day | Monday, Tuesday or Wednesday | Monday or Tuesday |
+| Group | Up to 15 people | 6 to 15 people | 6 to 15 people |
+| **Small room** | **€140** (€190 at weekends) | **€300** | **€470** |
+| **Large room** | **€290** (€380 at weekends) | **€600** | **€950** |
+| **Both rooms** | **€390** (€495 at weekends) | **€840** | **€1,320** |
+| **La Chevêche** (8 people) | — | **€200** | **€400** |
+| **La Hulotte** (15 people) | — | **€400** | **€800** |
+| **Le Grand-Duc** (7 bedrooms) | — | **€650** | **€1,300** |
 
-*Price per person, on weekdays, VAT included (VAT at 0 %). Meals are not included: each holiday house has its own equipped kitchen, and we can send you our list of caterers. At weekends and for more than 23 people, we'll make you a tailor-made quote.*
+*Prices for the whole group, VAT included (VAT at 0 %). For example, a 24-hour residential for 10 people at La Hulotte with the small room: €400 + €300 = €700, i.e. €70 per person. Meals are not included: each holiday house has its own fully equipped kitchen, and we can send you our list of caterers.*
 
 ## What does your green offsite look like? 🗓️
 
-This is just an example: you stay in charge of your programme, we adapt.
+This is an example: you stay in charge of your programme, and we fit the activities in with you.
 
-### The day in the green
+### The green day
 
-- **9:00** welcome coffee · **9:30** work session · **10:45** break · **12:30** lunch break
-- **14:00** walk with a donkey · **16:00** break and closing session · **17:00** departure
+- **8:00** welcome · **day** in the room, self-service coffee, tea and herbal teas · **10:00-12:00** time with the donkeys, if you add it · **18:00** end of the day
 
-### 24 hours in the green
+### The 24-hour residential
 
-- **Day 1**: 9:30 welcome coffee and work · 12:30 lunch break · 14:00 walk with a donkey · 16:30 break, settling into the holiday house, work · evening in the room until 23:00
-- **Day 2**: 9:00 work · 10:45 break · 11:00 holiday house vacated · 12:30 lunch break · 14:00 closing session · 15:30 break · 17:00 departure
+- **Day 1**: 16:00 arrival and settling into the holiday house · late afternoon and evening in the room · night on site
+- **Day 2**: day in the room · 10:00-12:00 time with the donkeys, if you add it · 17:00 departure
 
 ### The long green offsite
 
-- **Day 1**: same as day 1 of 24 hours in the green
-- **Day 2**: 9:00 work · 12:30 lunch break · 14:00 second workshop or free time on the trails · 16:30 work
-- **Day 3**: 9:00 work and decisions · 11:00 holiday house vacated · 12:30 lunch break · 14:00 wrap-up · 16:00 departure
+- **Day 1**: 16:00 arrival and settling into the holiday house · late afternoon and evening in the room · night on site
+- **Day 2**: day and evening in the room · 10:00-12:00 time with the donkeys, if you add it · night on site
+- **Day 3**: day in the room · project tour or disc golf, to be scheduled with us · 17:00 departure
 
 ![A break on the terrace](../../../assets/migration/sejours__mises-au-vert/04-img_6987.jpg)
 
-## The walk with a donkey 🫏
+## Activities with your colleagues 🫏
 
 <!-- columns -->
 <!-- column width="50%" -->
 
-Two hours outdoors with our herd of 24 donkeys. Your team learns how to approach, brush and get a donkey ready, then sets off for a walk on the trails of the clearing, at the donkeys' pace. Up to 12 people per group; beyond that, two groups go out one after the other. Bring boots or closed shoes.
+Optional: tick what appeals to you in the form, and we'll set the time with you.
 
-### Fancy adding something?
+- **[Time with the donkey herd](/catalogue/temps-avec-le-troupeau-d-anes)** · €120 for the group · 2 h, mornings only from 10:00 to 12:00, never on your arrival day when you stay overnight. Bring boots or closed shoes.
+- **[A tour to discover the Les 4 Sources project](/catalogue/decouverte-du-projet-des-4-sources)** · €120 for the group · 2 h with a member of the collective.
+- **[Discovering disc golf](/catalogue/initiation-au-disc-golf)** · €10 per person, minimum €50 · a 2-hour introduction by a member of the collective, then a free round. €50 deposit for the equipment, not included in the total.
 
-- [Supervised tree climbing](/catalogue/grimpe-encadree-dans-les-arbres)
-- [A tour to discover the Les 4 Sources project](/catalogue/decouverte-du-projet-des-4-sources)
-- [Presentation of cycle-based governance](/catalogue/prsentation-de-la-gouvernance-par-cycle)
-- Your facilitator is welcome
+Up to 15 people per activity. Your facilitator is welcome: if they stay overnight, the tiny house can host them for €95 a night.
 
 <!-- column width="50%" -->
 
@@ -158,20 +159,21 @@ Two hours outdoors with our herd of 24 donkeys. Your team learns how to approach
 
 ### Three holiday houses
 
-- [La Chevêche](/sejours/hebergements-yvoir/la-cheveche-gite-8-personnes): up to **8 people**
-- [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes): up to **15 people**
-- [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes): up to **23 people**
+- [La Chevêche](/sejours/hebergements-yvoir/la-cheveche-gite-8-personnes): up to **8 people**, 2 bedrooms
+- [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes): up to **15 people**, 5 bedrooms
+- [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes): **7 bedrooms**, to spread out
 
-We choose the holiday house according to the size of your group.
+The whole holiday house is for your group, bed linen included. Bring your bath towels and toiletries.
 
 <!-- column width="50%" -->
 
 ### Two rooms
 
-- **Small room** of 45 m²: projector and screen, flipchart, WiFi
-- **Large room** of 145 m², for groups who want more space
+- **Small room** of 45 m², ideal for 15 people
+- **Large room** of 145 m², if your workshops need space
+- Or **both rooms** together
 
-South-facing terrace, bar and trails open to all.
+Screen, projector, flipchart and WiFi in each room. South-facing terrace, bar and trails open to all.
 
 <!-- /columns -->
 
@@ -187,27 +189,27 @@ A green offsite is time away from the office that a team gives itself to step ba
 
 ### What exactly does the price include?
 
-The meeting room, the breaks in the package, the activity, and for packages with an overnight stay, the holiday house and bed linen. Meals are not included. The price is per person, on weekdays, VAT included (VAT at 0 %). Options (climbing, workshops) are added to the quote.
+The private room, with self-service coffee, tea and herbal teas, screen, projector, flipchart and WiFi. For formulas with an overnight stay, the whole holiday house and bed linen. The activities you add count in the total. Meals are not included. The price is for the whole group, VAT included (VAT at 0 %).
 
 ### How many people can you host?
 
-The packages host **6 to 23 people**. For a larger group or a day without an overnight stay using the large room, we'll prepare a tailor-made quote for you.
+Up to **15 people** for the green day, and **6 to 15 people** for formulas with an overnight stay. For a larger group, call Malau.
 
-### Is the price the same at weekends?
+### Can we come at the weekend?
 
-No: the price grid applies on weekdays. For a weekend, request a quote and we'll get back to you with a suitable price.
+For the green day, yes, at a higher rate (the small room goes from €140 to €190). Formulas with an overnight stay take place between Monday and Thursday, departure included.
 
-### Can a package be adapted?
+### What if our dates aren't fixed yet?
 
-Yes. Change the programme, add a workshop, stay an extra night: mention it in your request and Malau will adjust the quote.
-
-### Do we need a car to get there?
-
-No. Yvoir station (Namur–Dinant line) is 1 h 10 away on foot. A shuttle is possible on request, subject to availability.
+Choose "Je suis flexible" (I'm flexible) in the form and tell us which months suit you: we'll suggest free dates.
 
 ### Can we bring our own facilitator?
 
-Yes, of course. You can come with your internal or external facilitation.
+Yes, of course. You can come with your internal or external facilitation. If they stay overnight, they sleep in the holiday house with the group, or in the tiny house (€95 a night).
+
+### Do we need a car to get there?
+
+No. Yvoir station (Namur–Dinant line) is 1 h 10 away on foot. A shuttle is possible on request, subject to availability: mention it in your request.
 
 ### Can we organise a green offsite in winter?
 
@@ -215,7 +217,11 @@ Absolutely. The rooms are heated, so are the holiday houses, and a winter green 
 
 ### How far in advance should we book?
 
-Ideally **3 to 4 months in advance**, especially in spring and autumn, our busiest seasons. Malau replies to your quote request within 4 working days.
+Ideally **3 to 4 months in advance**, especially in spring and autumn, our busiest seasons. The form shows you which dates are still free.
+
+### How does payment work?
+
+Nothing is paid when you send your request. We confirm your booking within 72 working hours, then you pay a deposit of 50 % of the accommodation and the room to secure your dates. The balance is paid by invoice, after your stay.
 
 ### What if we have to cancel?
 
@@ -231,10 +237,10 @@ Les 4 Sources is located in **Yvoir, in the province of Namur**, between Namur (
 
 <a class="button" href="/a-propos/acces-ahinvaux">Getting to Les 4 Sources</a>
 
-## Request your quote 📩
+## Book or get a quote 📩
 
-Tell us which package interests you, your dates and the size of your group: Malau will reply with a quote within 4 working days. In a rush? Call Malau on [+32 490 46 77 10](tel:+32490467710) or write to [sejours@les4sources.be](mailto:sejours@les4sources.be).
+In three steps, you choose your formula and dates, your holiday house, your room and your activities, then leave your contact details. You see the price as you go. At the end, you send your booking request, which we confirm within 72 working hours, or you get a PDF quote, valid for 30 days, which doesn't hold any dates. The form is in French.
 
-<iframe src="https://tally.so/embed/5XxogN?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" title="Quote request for a green offsite" loading="lazy" allowfullscreen class="embed embed-tally"></iframe>
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Open the form</a>
 
-<script src="https://tally.so/widgets/embed.js" defer></script>
+Any questions? Call Malau on [+32 490 46 77 10](tel:+32490467710) or write to [sejours@les4sources.be](mailto:sejours@les4sources.be).

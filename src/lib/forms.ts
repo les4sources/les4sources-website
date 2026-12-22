@@ -12,8 +12,6 @@ export const TALLY_FORMS = {
   stage: { fr: "OQGKgk", nl: "xVYbq9", en: "GelEGQ" },
   /** Coworking et retraite de travail. */
   retraite: { fr: "RWP11K", nl: "jeP4RY", en: "q5VQr8" },
-  /** Demande de devis des mises au vert. */
-  misesAuVert: { fr: "5XxogN", nl: "bZdRp0", en: "vXY6lX" },
 } as const satisfies Record<string, Record<Locale, string>>;
 
 /** Remplace, dans une URL Tally, l'id du formulaire français par celui de la langue. */
