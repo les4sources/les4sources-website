@@ -4,7 +4,7 @@ description: "Les présentes conditions générales s’appliquent à la locatio
 legacyPath: "/sejours/conditions"
 ---
 
-> ✏️ **Mise à jour :** 18 novembre 2024
+> ✏️ **Mise à jour :** 22 décembre 2026
 
 ## 1. Objet
 
@@ -40,8 +40,9 @@ En cas d’annulation par le/la locataire :
 
 En cas d’annulation par le/la locataire :
 
-- **Plus de 15 jours avant la date de mise à disposition :** remboursement intégral de l’acompte.
-- **Moins de 15 jours avant la date de mise à disposition :** l’acompte reste dû.
+- **Jusqu’à 1 mois avant la date de mise à disposition :** remboursement intégral de l’acompte.
+- **Jusqu’à 15 jours avant la date de mise à disposition :** **50 %** du montant total de la location restent dus.
+- **Dans les 14 jours qui précèdent la location :** **75 %** du montant total de la location restent dus.
 
 Les modifications (horaires, dispositions, etc.) doivent être signalées au moins **7 jours à l’avance** et sont soumises à notre validation.
 
