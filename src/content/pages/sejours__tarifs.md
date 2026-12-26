@@ -11,7 +11,6 @@ coverAlt: "Tarifs des hébergements et salles"
 | Durée du séjour | [La Chevêche](/sejours/hebergements-yvoir/la-cheveche-gite-8-personnes) · 8 personnes | [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes) · 15 personnes | [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-25-personnes) · 23 personnes |
 | --- | --- | --- | --- |
 | 1 nuit en semaine | 200 € | 400 € | 650 € |
-| 1 nuit en week-end (uniquement du 15 novembre à la mi-mars) | 260 € | 485 € | 750 € |
 | un week-end (2 nuits) | 480 € | 910 € | 1 350 € |
 | du lundi au vendredi (4 nuits) | 780 € | 1 490 € | 2 410 € |
 | du lundi au dimanche (6 nuits) | 995 € | 1 900 € | 2 900 € |
