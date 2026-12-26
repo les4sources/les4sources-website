@@ -2,7 +2,7 @@
 title: "Terms and conditions for stays at Les 4 Sources"
 description: "These terms and conditions apply to hiring the accommodation and rooms offered by Les 4 Sources: booking, payment, cancellation and use."
 legacyPath: "/en/stays/terms-and-conditions"
-source: "0b5689833c4a"
+source: "10c03ec817b4"
 ---
 
 > ✏️ **Updated:** 22 December 2026
@@ -27,7 +27,7 @@ These terms and conditions apply to hiring the accommodation and rooms offered b
 
 ## 3. Cancellations and changes
 
-> ![](../../../assets/migration/sejours__conditions/01-airbnb.png) **Did you book through Airbnb?** Airbnb’s cancellation terms take precedence.
+> ![](../../../assets/icons/airbnb.svg) **Did you book through Airbnb?** Airbnb’s cancellation terms take precedence.
 
 ### Accommodation
 

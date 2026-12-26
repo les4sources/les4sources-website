@@ -282,6 +282,15 @@ const { width = "prose", class: className } = Astro.props;
     border-radius: var(--radius-photo);
     margin: 1.8rem 0;
   }
+  /* Image suivie de texte en tête d'un encadré : c'est une icône, à la taille du texte. */
+  .prose-4s :global(blockquote > p > img:first-child:not(:only-child)) {
+    display: inline-block;
+    width: 1.2em;
+    height: 1.2em;
+    margin: 0 0.25em 0 0;
+    border-radius: 0;
+    vertical-align: -0.2em;
+  }
   .prose-4s :global(figure) {
     margin: 1.8rem 0;
   }
