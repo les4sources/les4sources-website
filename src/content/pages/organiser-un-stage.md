@@ -1,22 +1,18 @@
 ---
 title: "Organise ton stage aux 4 Sources"
 seoTitle: "Lieu de stage et de formation avec hébergement à Yvoir"
-description: "Organise ton stage, ta formation ou ta retraite aux 4 Sources, à Yvoir : gîtes jusqu'à 23 lits, deux salles, cuisine pro. Devis sous 4 jours ouvrés."
+description: "Organise ton stage, ta formation ou ta retraite aux 4 Sources, à Yvoir : gîtes jusqu'à 23 lits, deux salles, cuisine pro. Prix et devis en ligne."
 legacyPath: "/organiser-un-stage"
 cover: "../../assets/images/stages/img_7248.jpg"
 coverAlt: "Un groupe en cercle sur des rondins, dans la prairie des 4 Sources"
 icon: "🌿"
-embeds:
-  - kind: "tally"
-    src: "https://tally.so/embed/OQGKgk?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
-    title: "Organiser mon stage aux 4 Sources"
 ---
 
 Tu animes un stage, une formation ou une retraite, et tu cherches un lieu pour ton groupe ? Aux 4 Sources, tu trouves sous un même toit de quoi dormir, de quoi te réunir et de quoi cuisiner, au milieu de 15 hectares de prairies et de bois. Tu t'occupes de ton stage, le lieu s'occupe du reste.
 
 **8 à 48 participant·es · dès 39 € par participant·e et par nuit, salles comprises · 1h30 de Bruxelles**
 
-<a class="button" href="#organise-ton-stage-">Organiser mon stage</a> <a class="button" href="/sejours/disponibilites">Voir les disponibilités</a>
+<a class="button" href="https://app.les4sources.be/reservation/stage">Organiser mon stage</a> <a class="button" href="/sejours/disponibilites">Voir les disponibilités</a>
 
 ## Pourquoi ici 🌳
 
@@ -79,7 +75,7 @@ Entre Namur (20 min) et Dinant (10 min), à 15 minutes de l'E411, et à 1h30 de 
 
 ## Trois formules 🗓️
 
-Des exemples au tarif public, lits pleins, salles comprises, hors repas. Le prix exact dépend de tes dates : Malau te le confirme dans ton devis.
+Des exemples au tarif public, lits pleins, salles comprises, hors repas. Le prix exact dépend de tes dates : [le formulaire](https://app.les4sources.be/reservation/stage) te le donne en direct.
 
 | Formule | La Hulotte + la petite salle (15) | La totale, basse saison (23) | La totale, haute saison (23) |
 | --- | --- | --- | --- |
@@ -189,13 +185,18 @@ Tout est expliqué dans nos [conditions générales](/sejours/conditions).
 
 ![Un groupe autour d'une table, dans le séjour sous les toits](../../assets/images/stages/img_3512.jpg)
 
-Dis-nous en quelques clics ce que tu prépares. **Malau te répond sous 4 jours ouvrés.** Dans le rush ? Appelle-la au +32 490 46 77 10.
-
 <!-- column width="60%" -->
 
-<iframe src="https://tally.so/embed/OQGKgk?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" title="Organiser mon stage aux 4 Sources" loading="lazy" allowfullscreen class="embed embed-tally"></iframe>
+En trois étapes, tu choisis tes dates et la taille de ton groupe, ton gîte, ta salle et tes options, puis tu laisses tes coordonnées. Tu vois le prix au fil de tes choix.
 
-<script src="https://tally.so/widgets/embed.js" defer></script>
+À la fin, deux possibilités :
+
+- **Tu envoies ta demande de réservation** : on te la confirme sous 72 h ouvrées. Rien n'est à payer avant.
+- **Tu reçois un devis PDF**, valable 30 jours. Il ne bloque pas tes dates.
+
+<a class="button" href="https://app.les4sources.be/reservation/stage">Ouvrir le formulaire</a>
+
+Une question ? Appelle Malau au [+32 490 46 77 10](tel:+32490467710) ou écris à [sejours@les4sources.be](mailto:sejours@les4sources.be).
 <!-- /columns -->
 
 ## Venir aux 4 Sources 🚆

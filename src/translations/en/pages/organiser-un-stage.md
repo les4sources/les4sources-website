@@ -1,9 +1,9 @@
 ---
 title: "Host your workshop at Les 4 Sources"
 seoTitle: "Workshop and training venue with accommodation in Yvoir"
-description: "Host your workshop, course or retreat at Les 4 Sources in Yvoir: holiday houses with up to 23 beds, two halls, a pro kitchen. Quote within 4 working days."
+description: "Host your workshop, course or retreat at Les 4 Sources in Yvoir: holiday houses with up to 23 beds, two halls, a pro kitchen. Prices and quotes online."
 legacyPath: "/en/host-a-workshop"
-source: "b4918bb813bc"
+source: "e185fe882615"
 coverAlt: "A group sitting in a circle on logs, in the meadow at Les 4 Sources"
 ---
 
@@ -11,7 +11,7 @@ Do you run a workshop, a course or a retreat, and are you looking for a place fo
 
 **8 to 48 participants · from 39 € per participant per night, halls included · 1 hr 30 from Brussels**
 
-<a class="button" href="#organise-your-workshop-">Organise my workshop</a> <a class="button" href="/sejours/disponibilites">See availability</a>
+<a class="button" href="https://app.les4sources.be/reservation/stage">Organise my workshop</a> <a class="button" href="/sejours/disponibilites">See availability</a>
 
 ## Why here 🌳
 
@@ -74,7 +74,7 @@ Between Namur (20 min) and Dinant (10 min), 15 minutes from the E411, and 1 hr 3
 
 ## Three packages 🗓️
 
-Examples at the public rate, all beds filled, halls included, meals not included. The exact price depends on your dates: Malau will confirm it in your quote.
+Examples at the public rate, all beds filled, halls included, meals not included. The exact price depends on your dates: [the form](https://app.les4sources.be/reservation/stage) shows it as you go.
 
 | Package | La Hulotte + the small hall (15) | The whole lot, low season (23) | The whole lot, high season (23) |
 | --- | --- | --- | --- |
@@ -184,13 +184,18 @@ It's all explained in our [terms and conditions](/sejours/conditions).
 
 ![A group around a table, in the living room under the eaves](../../../assets/images/stages/img_3512.jpg)
 
-Tell us in a few clicks what you're planning. **Malau will reply within 4 working days.** In a rush? Call her on +32 490 46 77 10.
-
 <!-- column width="60%" -->
 
-<iframe src="https://tally.so/embed/OQGKgk?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" title="Organise my workshop at Les 4 Sources" loading="lazy" allowfullscreen class="embed embed-tally"></iframe>
+In three steps, you choose your dates and group size, your holiday house, your hall and your options, then leave your contact details. You see the price as you go. The form is in French.
 
-<script src="https://tally.so/widgets/embed.js" defer></script>
+At the end, you have two options:
+
+- **Send your booking request**: we confirm it within 72 working hours. There's nothing to pay before that.
+- **Get a PDF quote**, valid for 30 days. It doesn't hold your dates.
+
+<a class="button" href="https://app.les4sources.be/reservation/stage">Open the form</a>
+
+Any questions? Call Malau on [+32 490 46 77 10](tel:+32490467710) or write to [sejours@les4sources.be](mailto:sejours@les4sources.be).
 <!-- /columns -->
 
 ## Getting to Les 4 Sources 🚆

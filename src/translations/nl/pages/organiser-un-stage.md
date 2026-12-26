@@ -1,9 +1,9 @@
 ---
 title: "Organiseer je workshop bij Les 4 Sources"
 seoTitle: "Locatie voor workshops en cursussen met logies in Yvoir"
-description: "Organiseer je workshop, cursus of retraite bij Les 4 Sources in Yvoir: vakantiewoningen tot 23 bedden, twee zalen, profkeuken. Offerte binnen 4 werkdagen."
+description: "Organiseer je workshop, cursus of retraite bij Les 4 Sources in Yvoir: vakantiewoningen tot 23 bedden, twee zalen, profkeuken. Prijs en offerte online."
 legacyPath: "/nl/een-workshop-organiseren"
-source: "b4918bb813bc"
+source: "e185fe882615"
 coverAlt: "Een groep in een kring op boomstammen, in de weide van Les 4 Sources"
 ---
 
@@ -11,7 +11,7 @@ Begeleid je een workshop, een cursus of een retraite, en zoek je een plek voor j
 
 **8 tot 48 deelnemers · vanaf 39 € per deelnemer per nacht, zalen inbegrepen · 1u30 van Brussel**
 
-<a class="button" href="#organiseer-je-workshop-">Mijn workshop organiseren</a> <a class="button" href="/sejours/disponibilites">Beschikbaarheid bekijken</a>
+<a class="button" href="https://app.les4sources.be/reservation/stage">Mijn workshop organiseren</a> <a class="button" href="/sejours/disponibilites">Beschikbaarheid bekijken</a>
 
 ## Waarom hier 🌳
 
@@ -74,7 +74,7 @@ Tussen Namen (20 min) en Dinant (10 min), op 15 minuten van de E411 en op 1u30 v
 
 ## Drie formules 🗓️
 
-Voorbeelden aan het publieke tarief, alle bedden bezet, zalen inbegrepen, maaltijden niet inbegrepen. De exacte prijs hangt af van je data: Malau bevestigt hem in je offerte.
+Voorbeelden aan het publieke tarief, alle bedden bezet, zalen inbegrepen, maaltijden niet inbegrepen. De exacte prijs hangt af van je data: [het formulier](https://app.les4sources.be/reservation/stage) toont hem meteen.
 
 | Formule | La Hulotte + de kleine zaal (15) | Het volledige pakket, laagseizoen (23) | Het volledige pakket, hoogseizoen (23) |
 | --- | --- | --- | --- |
@@ -184,13 +184,18 @@ Alles staat uitgelegd in onze [algemene voorwaarden](/sejours/conditions).
 
 ![Een groep rond een tafel, in de leefruimte onder het dak](../../../assets/images/stages/img_3512.jpg)
 
-Vertel ons in een paar klikken wat je voorbereidt. **Malau antwoordt je binnen 4 werkdagen.** Haast? Bel haar op +32 490 46 77 10.
-
 <!-- column width="60%" -->
 
-<iframe src="https://tally.so/embed/OQGKgk?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" title="Mijn workshop bij Les 4 Sources organiseren" loading="lazy" allowfullscreen class="embed embed-tally"></iframe>
+In drie stappen kies je je data en de grootte van je groep, je vakantiewoning, je zaal en je opties, en laat je je gegevens achter. Je ziet de prijs bij elke keuze. Het formulier is in het Frans.
 
-<script src="https://tally.so/widgets/embed.js" defer></script>
+Op het einde heb je twee mogelijkheden:
+
+- **Je verstuurt je reserveringsaanvraag**: we bevestigen ze binnen 72 werkuren. Vooraf hoef je niets te betalen.
+- **Je krijgt een offerte in pdf**, 30 dagen geldig. Ze legt je data niet vast.
+
+<a class="button" href="https://app.les4sources.be/reservation/stage">Open het formulier</a>
+
+Een vraag? Bel Malau op [+32 490 46 77 10](tel:+32490467710) of schrijf naar [sejours@les4sources.be](mailto:sejours@les4sources.be).
 <!-- /columns -->
 
 ## Naar Les 4 Sources komen 🚆
