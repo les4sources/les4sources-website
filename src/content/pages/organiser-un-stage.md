@@ -106,7 +106,7 @@ Les participant·es qui ne logent pas sur place ne coûtent rien de plus, et peu
 
 #### En autonomie
 
-Ton groupe cuisine lui-même dans la cuisine professionnelle : matériel horeca, four au gaz, frigo, lave-vaisselle à cycle court et monte-plats vers la grande salle. C'est toujours possible, quelle que soit la taille du groupe. Ton groupe peut aussi passer par un traiteur.
+Ton groupe cuisine lui-même dans la cuisine professionnelle : matériel horeca, four au gaz, frigo, lave-vaisselle à cycle court et monte-plats vers la grande salle. La cuisine se loue en plus des gîtes et des salles, sauf dans la totale, où elle est comprise. Ton groupe peut aussi passer par un traiteur.
 
 #### En plus
 
@@ -156,7 +156,7 @@ Oui, l'animateur·rice dort dans le gîte avec son groupe. Si nécessaire, la me
 
 #### Mon groupe peut-il cuisiner lui-même ?
 
-Oui. La cuisine professionnelle est à ta disposition, quelle que soit la taille de ton groupe.
+Oui, à condition de louer la cuisine professionnelle. Elle est comprise dans la totale ; avec une autre formule, elle s'ajoute à ta location, [au tarif de la cuisine pro](/sejours/tarifs).
 
 #### Combien de personnes pour un stage de yoga ?
 

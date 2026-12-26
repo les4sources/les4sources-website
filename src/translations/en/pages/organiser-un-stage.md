@@ -3,7 +3,7 @@ title: "Host your workshop at Les 4 Sources"
 seoTitle: "Workshop and training venue with accommodation in Yvoir"
 description: "Host your workshop, course or retreat at Les 4 Sources in Yvoir: holiday houses with up to 23 beds, two halls, a pro kitchen. Quote within 4 working days."
 legacyPath: "/en/host-a-workshop"
-source: "46f25134bdbb"
+source: "2bf0b2a1c11f"
 coverAlt: "A group sitting in a circle on logs, in the meadow at Les 4 Sources"
 ---
 
@@ -101,7 +101,7 @@ Participants who don't stay on site cost nothing extra, and they can pitch their
 
 #### Self-catering
 
-Your group cooks for itself in the professional kitchen: catering equipment, gas oven, fridge, quick-cycle dishwasher and a dumbwaiter up to the large hall. This is always possible, whatever the size of your group. Your group can also use a caterer.
+Your group cooks for itself in the professional kitchen: catering equipment, gas oven, fridge, quick-cycle dishwasher and a dumbwaiter up to the large hall. The kitchen is hired on top of the holiday houses and halls, except in the whole lot, where it is included. Your group can also use a caterer.
 
 #### Extras
 
@@ -151,7 +151,7 @@ Yes, the facilitator sleeps in the holiday house with their group. If needed, th
 
 #### Can my group cook for itself?
 
-Yes. The professional kitchen is at your disposal, whatever the size of your group.
+Yes, as long as you hire the professional kitchen. It is included in the whole lot; with any other package, it is added to your booking [at the professional kitchen rate](/sejours/tarifs).
 
 #### How many people for a yoga workshop?
 

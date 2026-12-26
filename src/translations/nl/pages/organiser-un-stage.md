@@ -3,7 +3,7 @@ title: "Organiseer je workshop bij Les 4 Sources"
 seoTitle: "Locatie voor workshops en cursussen met logies in Yvoir"
 description: "Organiseer je workshop, cursus of retraite bij Les 4 Sources in Yvoir: vakantiewoningen tot 23 bedden, twee zalen, profkeuken. Offerte binnen 4 werkdagen."
 legacyPath: "/nl/een-workshop-organiseren"
-source: "46f25134bdbb"
+source: "2bf0b2a1c11f"
 coverAlt: "Een groep in een kring op boomstammen, in de weide van Les 4 Sources"
 ---
 
@@ -101,7 +101,7 @@ Deelnemers die niet ter plaatse overnachten, kosten niets extra en mogen hun ten
 
 #### Zelf koken
 
-Je groep kookt zelf in de professionele keuken: horecamateriaal, gasoven, koelkast, vaatwasser met kort programma en een etenslift naar de grote zaal. Dat kan altijd, hoe groot je groep ook is. Je groep kan ook een beroep doen op een traiteur.
+Je groep kookt zelf in de professionele keuken: horecamateriaal, gasoven, koelkast, vaatwasser met kort programma en een etenslift naar de grote zaal. De keuken huur je bovenop de vakantiewoningen en de zalen, behalve in het volledige pakket, waar ze inbegrepen is. Je groep kan ook een beroep doen op een traiteur.
 
 #### Extra
 
@@ -151,7 +151,7 @@ Ja, de begeleider slaapt samen met de groep in de vakantiewoning. Indien nodig b
 
 #### Kan mijn groep zelf koken?
 
-Ja. De professionele keuken staat tot je beschikking, hoe groot je groep ook is.
+Ja, op voorwaarde dat je de professionele keuken huurt. Ze is inbegrepen in het volledige pakket; bij een andere formule komt ze bij je huur, [tegen het tarief van de professionele keuken](/sejours/tarifs).
 
 #### Hoeveel mensen voor een yogaworkshop?
 
