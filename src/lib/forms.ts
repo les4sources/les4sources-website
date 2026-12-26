@@ -8,8 +8,6 @@ import type { Locale } from "./i18n";
 export const TALLY_FORMS = {
   /** Inscription à la newsletter (bande de pied de page, /newsletter). */
   newsletter: { fr: "mK6Nx7", nl: "VpJ7el", en: "4ar06o" },
-  /** Demande de devis « Organiser un stage ». */
-  stage: { fr: "OQGKgk", nl: "xVYbq9", en: "GelEGQ" },
   /** Coworking et retraite de travail. */
   retraite: { fr: "RWP11K", nl: "jeP4RY", en: "q5VQr8" },
 } as const satisfies Record<string, Record<Locale, string>>;

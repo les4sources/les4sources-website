@@ -1,17 +1,17 @@
 ---
 title: "Organiseer je workshop bij Les 4 Sources"
 seoTitle: "Locatie voor workshops en cursussen met logies in Yvoir"
-description: "Organiseer je workshop, cursus of retraite bij Les 4 Sources in Yvoir: vakantiewoningen tot 23 bedden, twee zalen, profkeuken. Offerte binnen 4 werkdagen."
+description: "Organiseer je workshop, cursus of retraite bij Les 4 Sources in Yvoir: vakantiewoningen tot 25 bedden, twee zalen, profkeuken. Prijs en offerte online."
 legacyPath: "/nl/een-workshop-organiseren"
-source: "b4918bb813bc"
+source: "c4e76aa8e9e3"
 coverAlt: "Een groep in een kring op boomstammen, in de weide van Les 4 Sources"
 ---
 
 Begeleid je een workshop, een cursus of een retraite, en zoek je een plek voor je groep? Bij Les 4 Sources vind je onder één dak alles om te slapen, samen te komen en te koken, midden in 15 hectare weiden en bossen. Jij zorgt voor je workshop, de plek zorgt voor de rest.
 
-**8 tot 48 deelnemers · vanaf 39 € per deelnemer per nacht, zalen inbegrepen · 1u30 van Brussel**
+**8 tot 50 personen, jij inbegrepen · vanaf 36 € per persoon per nacht, zalen inbegrepen · 1u30 van Brussel**
 
-<a class="button" href="#organiseer-je-workshop-">Mijn workshop organiseren</a> <a class="button" href="/sejours/disponibilites">Beschikbaarheid bekijken</a>
+<a class="button" href="https://app.les4sources.be/reservation/stage">Mijn workshop organiseren</a> <a class="button" href="/sejours/disponibilites">Beschikbaarheid bekijken</a>
 
 ## Waarom hier 🌳
 
@@ -46,11 +46,11 @@ Tussen Namen (20 min) en Dinant (10 min), op 15 minuten van de E411 en op 1u30 v
 | Yoga, meditatie | [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes) | De kleine zaal | 9 deelnemers + jij |
 | Opleiding, les | La Hulotte | De kleine zaal | 15 overnachtend, 20 in de zaal |
 | Zang, dans, cirkel | La Hulotte of Le Grand-Duc | De kleine zaal | 20 in een kring |
-| Het volledige pakket | [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes) | Beide zalen | 23 overnachtend |
-| In het mooie seizoen | Le Grand-Duc + kamperen | Beide zalen | 23 overnachtend + 25 in een tent |
+| Het volledige pakket | [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes) | Beide zalen | 25 overnachtend, jij inbegrepen |
+| Van april tot oktober | Le Grand-Duc + kamperen | Beide zalen | 25 overnachtend + 25 in een tent |
 | Een dag zonder overnachting | — | De grote zaal | 80 zittend, 50 met ruimte |
 
-🪄 *La Chevêche + La Hulotte = Le Grand-Duc*: 7 kamers met douchekamer, verdeeld over 3 verdiepingen. De mezzanine van La Hulotte biedt indien nodig 2 extra bedden.
+🪄 *La Chevêche + La Hulotte = Le Grand-Duc*: 7 kamers met douchekamer, verdeeld over 3 verdiepingen. Met de 2 bedden op de mezzanine telt het 25 bedden.
 
 <!-- columns -->
 <!-- column width="50%" -->
@@ -74,19 +74,21 @@ Tussen Namen (20 min) en Dinant (10 min), op 15 minuten van de E411 en op 1u30 v
 
 ## Drie formules 🗓️
 
-Voorbeelden aan het publieke tarief, alle bedden bezet, zalen inbegrepen, maaltijden niet inbegrepen. De exacte prijs hangt af van je data: Malau bevestigt hem in je offerte.
+Voorbeelden aan het publieke tarief, alle bedden bezet, zalen inbegrepen, maaltijden niet inbegrepen. De exacte prijs hangt af van je data: [het formulier](https://app.les4sources.be/reservation/stage) toont hem meteen.
 
-| Formule | La Hulotte + de kleine zaal (15) | Het volledige pakket, laagseizoen (23) | Het volledige pakket, hoogseizoen (23) |
+| Formule | La Hulotte + de kleine zaal (15) | Het volledige pakket, laagseizoen (25) | Het volledige pakket, hoogseizoen (25) |
 | --- | --- | --- | --- |
-| **Het weekend** (vrijdag → zondag, 2 nachten) | 1 300 €, of **87 €** per deelnemer | 2 100 €, of **91 €** | 2 440 €, of **106 €** |
-| **De driedaagse** (in de week, 2 nachten) | 1 210 €, of **81 €** | 1 780 €, of **77 €** | 2 020 €, of **88 €** |
-| **De week** (maandag → vrijdag, 4 nachten, −10 %) | 2 015 €, of **134 €** | 3 204 €, of **139 €** | 3 636 €, of **158 €** |
+| **Het weekend** (vrijdag → zondag, 2 nachten) | 1 300 €, of **87 €** per persoon | 2 100 €, of **84 €** | 2 440 €, of **98 €** |
+| **De driedaagse** (in de week, 2 nachten) | 1 210 €, of **81 €** | 1 780 €, of **71 €** | 2 020 €, of **81 €** |
+| **De week** (maandag → vrijdag, 4 nachten, −10 %) | 2 015 €, of **134 €** | 3 204 €, of **128 €** | 3 636 €, of **145 €** |
 
-*Het volledige pakket = Le Grand-Duc + beide zalen + de profkeuken. Laagseizoen: van 15 november tot half maart (behalve de kerstvakantie). Hoogseizoen: van half maart tot 14 november, minimaal 2 nachten. 6 nachten: −25 %.*
+*Het volledige pakket = Le Grand-Duc + beide zalen + de profkeuken. Laagseizoen: van 15 november tot half maart (behalve de kerstvakantie). Hoogseizoen: van half maart tot 14 november. Het volledige pakket huur je vanaf 2 nachten. 6 nachten: −25 %.*
 
-In het mooie seizoen, met 25 deelnemers extra in een tent (7,5 € per nacht), kost een weekend voor 48 personen **59 €** per deelnemer, een week **91 €**.
+Liever een andere duur? Van 1 tot 14 nachten, met de aankomstdag van je keuze. De nachten van vrijdag en zaterdag huur je samen.
 
-Deelnemers die niet ter plaatse overnachten, kosten niets extra en mogen hun tent opzetten.
+Van april tot oktober, met 25 personen extra in een tent (7,50 € per persoon per nacht, sanitair inbegrepen), kost een weekend voor 50 personen **56 €** per persoon, een week **88 €**.
+
+Deelnemers die thuis gaan slapen, kosten niets extra.
 
 → [Alle tarieven](/sejours/tarifs)
 
@@ -105,15 +107,19 @@ Je groep kookt zelf in de professionele keuken: horecamateriaal, gasoven, koelka
 
 #### Extra
 
-Koffie- en theepauzes voor je sessies.
+Koffie, thee en kruidenthee in zelfbediening, met het materiaal om ze te zetten.
 <!-- /columns -->
 
 ## Iets extra voor je deelnemers 🫏
 
-Een moment buiten het programma, om op adem te komen of de groep hechter te maken:
+Een moment buiten het programma, om op adem te komen of de groep hechter te maken. In het formulier vink je aan wat je aanspreekt, voor maximaal 15 personen per activiteit:
 
-- [Een wandeling met een ezel](/catalogue/balade-avec-un-ane)
-- [Kennismaken met het project van Les 4 Sources](/catalogue/decouverte-du-projet-des-4-sources)
+- [Kennismaking met de ezelkudde](/catalogue/temps-avec-le-troupeau-d-anes) · 120 € voor de groep · 2 uur, alleen 's ochtends van 10 tot 12 uur
+- [Een rondleiding langs het project van Les 4 Sources](/catalogue/decouverte-du-projet-des-4-sources) · 120 € voor de groep · 2 uur
+- [Kennismaking met discgolf](/catalogue/initiation-au-disc-golf) · 10 € per persoon, minimaal 50 € · 2 uur, waarborg van 50 €
+
+En vrij toegankelijk:
+
 - [De wandelkaart van de Bocqvallei](/carte-de-balades-vallee-du-bocq)
 
 <a class="button" href="/catalogue">De catalogus van de activiteiten</a>
@@ -129,7 +135,7 @@ Een moment buiten het programma, om op adem te komen of de groep hechter te make
 
 Les 4 Sources is een **bewoonde plek**: er wonen 5 gezinnen, met hun kinderen. Je deelt het domein met ons en onze dieren.
 
-- **Lawaai**: buiten geen versterkt geluid en opletten vanaf 22 u; in de zalen ramen dicht vanaf 23 u en versterkt geluid tot 1 u; in de vakantiewoningen vanaf 22 u gematigd versterkt geluid en ramen dicht.
+- **Lawaai**: buiten geen versterkt geluid en opletten vanaf 22 u; de zalen gebruik je tot 23 u; in de vakantiewoningen vanaf 22 u gematigd versterkt geluid en ramen dicht.
 - **De privéruimtes**, aangeduid met een laag houten hekje, zijn voorbehouden aan de bewoners.
 - **De dieren**: de weiden zijn voorbehouden aan de ezels, de lama, de alpaca en het paard; je gaat er alleen naar binnen samen met een bewoner.
 - **Het terras** deel je met de bewoners en met voorbijgangers.
@@ -145,9 +151,9 @@ Les 4 Sources is een **bewoonde plek**: er wonen 5 gezinnen, met hun kinderen. J
 
 Idealiter 3 tot 4 maanden op voorhand, zeker in de lente en de herfst, onze drukste seizoenen.
 
-#### Tel ik zelf mee in de 23 bedden?
+#### Tel ik zelf mee in de 25 bedden?
 
-Ja, de begeleider slaapt samen met de groep in de vakantiewoning. Indien nodig biedt de mezzanine van La Hulotte 2 extra bedden.
+Ja, de begeleider slaapt samen met de groep in de vakantiewoning. Heb je liever je eigen plek? De tiny house, met een tweepersoonsbed, huur je erbij voor 95 € per nacht.
 
 #### Kan mijn groep zelf koken?
 
@@ -163,7 +169,7 @@ Ja. Het station van Yvoir (lijn Namen–Dinant) ligt op 1u10 te voet. Een pendel
 
 #### Mogen we muziek maken?
 
-Ja, met respect voor de huisregels: in de zalen versterkt geluid tot 1 u, ramen dicht vanaf 23 u; in de vakantiewoningen gematigd versterkt geluid en ramen dicht vanaf 22 u. Buiten geen versterkt geluid.
+Ja, met respect voor de huisregels: in de zalen tot 23 u, als je de avond hebt gereserveerd (inbegrepen in het weekend); in de vakantiewoningen gematigd versterkt geluid en ramen dicht vanaf 22 u. Buiten geen versterkt geluid.
 
 #### Zijn de zalen verwarmd?
 
@@ -171,7 +177,7 @@ Ja, de zalen en de vakantiewoningen zijn verwarmd. We ontvangen het hele jaar do
 
 #### En deelnemers die niet ter plaatse slapen?
 
-Die kosten niets extra. En als ze dat willen, mogen ze hun tent opzetten.
+Wie thuis gaat slapen, kost niets extra. Van april tot oktober kunnen ook 25 personen ter plaatse in een tent slapen, voor 7,50 € per persoon per nacht.
 
 #### Hoe zit het met het voorschot en annuleren?
 
@@ -184,13 +190,18 @@ Alles staat uitgelegd in onze [algemene voorwaarden](/sejours/conditions).
 
 ![Een groep rond een tafel, in de leefruimte onder het dak](../../../assets/images/stages/img_3512.jpg)
 
-Vertel ons in een paar klikken wat je voorbereidt. **Malau antwoordt je binnen 4 werkdagen.** Haast? Bel haar op +32 490 46 77 10.
-
 <!-- column width="60%" -->
 
-<iframe src="https://tally.so/embed/OQGKgk?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" title="Mijn workshop bij Les 4 Sources organiseren" loading="lazy" allowfullscreen class="embed embed-tally"></iframe>
+In drie stappen kies je je data en de grootte van je groep, je vakantiewoning, je zaal en je opties, en laat je je gegevens achter. Je ziet de prijs bij elke keuze. Het formulier is in het Frans.
 
-<script src="https://tally.so/widgets/embed.js" defer></script>
+Op het einde heb je twee mogelijkheden:
+
+- **Je verstuurt je reserveringsaanvraag**: we bevestigen ze binnen 72 werkuren. Vooraf hoef je niets te betalen.
+- **Je krijgt een offerte in pdf**, 30 dagen geldig. Ze legt je data niet vast.
+
+<a class="button" href="https://app.les4sources.be/reservation/stage">Open het formulier</a>
+
+Een vraag? Bel Malau op [+32 490 46 77 10](tel:+32490467710) of schrijf naar [sejours@les4sources.be](mailto:sejours@les4sources.be).
 <!-- /columns -->
 
 ## Naar Les 4 Sources komen 🚆
