@@ -26,7 +26,7 @@ Les présentes conditions générales s’appliquent à la location des héberge
 
 ## 3. Annulations et modifications
 
-> ![](../../assets/migration/sejours__conditions/01-airbnb.png) **Tu as réservé via Airbnb ?** Les conditions d’annulation valables sur Airbnb prévalent.
+> ![](../../assets/icons/airbnb.svg) **Tu as réservé via Airbnb ?** Les conditions d’annulation valables sur Airbnb prévalent.
 
 ### Hébergements
 

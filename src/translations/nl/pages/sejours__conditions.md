@@ -2,7 +2,7 @@
 title: "Algemene voorwaarden voor verblijven bij Les 4 Sources"
 description: "Deze algemene voorwaarden gelden voor de huur van de logies en zalen die Les 4 Sources aanbiedt: reservatie, betaling, annulering en gebruik."
 legacyPath: "/nl/verblijven/algemene-voorwaarden"
-source: "0b5689833c4a"
+source: "10c03ec817b4"
 ---
 
 > ✏️ **Bijgewerkt:** 22 december 2026
@@ -27,7 +27,7 @@ Deze algemene voorwaarden gelden voor de huur van de logies en zalen die Les 4 S
 
 ## 3. Annuleringen en wijzigingen
 
-> ![](../../../assets/migration/sejours__conditions/01-airbnb.png) **Heb je via Airbnb gereserveerd?** Dan gelden de annuleringsvoorwaarden van Airbnb.
+> ![](../../../assets/icons/airbnb.svg) **Heb je via Airbnb gereserveerd?** Dan gelden de annuleringsvoorwaarden van Airbnb.
 
 ### Logies
 
