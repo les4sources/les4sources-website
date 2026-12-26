@@ -11,9 +11,8 @@ coverAlt: "Règles du lieu"
 Les 4 Sources étant notamment un lieu de vie et un lieu de biodiversité classé Natura 2000, voici le cadre demandé pour le bruit :
 
 - À **l’extérieur** : pas de son amplifié ; à partir de 22h, vigilance au bruit (y compris sur le parking)
-- Dans les **hébergements** : à partir de 22h, son amplifié modéré et vigilance au bruit
-- Dans la **grande salle** : à partir de 23h, fenêtres fermées ; son amplifié autorisé jusqu’à 1h du matin, puis plus de son amplifié
-- Dans la **petite salle** : à partir de 23h, fenêtres fermées ; son amplifié autorisé jusqu’à 2h
+- Dans les **hébergements** : à partir de 22h, son amplifié modéré et fenêtres fermées
+- Dans les **salles** : son amplifié autorisé jusqu’à 1h du matin ; à partir de 23h, fenêtres fermées
 
 ## Espaces accessibles et espaces privés 🚧
 

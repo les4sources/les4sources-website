@@ -2,7 +2,7 @@
 title: "Huisregels"
 description: "Les 4 Sources is een woonplek en een plek vol biodiversiteit, beschermd als Natura 2000-gebied: dit zijn de afspraken, onder meer rond lawaai."
 legacyPath: "/nl/verblijven/huisregels"
-source: "8bf26ff35f89"
+source: "ad23927dd87f"
 coverAlt: "Huisregels"
 ---
 
@@ -11,9 +11,8 @@ coverAlt: "Huisregels"
 Omdat Les 4 Sources onder meer een woonplek is en een plek vol biodiversiteit, beschermd als Natura 2000-gebied, vragen we je deze afspraken rond lawaai te respecteren:
 
 - **Buiten**: geen versterkt geluid; vanaf 22 u let je op met lawaai (ook op de parking)
-- In de **logies**: vanaf 22 u gematigd versterkt geluid en let je op met lawaai
-- In de **grote zaal**: vanaf 23 u ramen dicht; versterkt geluid toegelaten tot 1 u ’s nachts, daarna geen versterkt geluid meer
-- In de **kleine zaal**: vanaf 23 u ramen dicht; versterkt geluid toegelaten tot 2 u
+- In de **logies**: vanaf 22 u gematigd versterkt geluid en ramen dicht
+- In de **zalen**: versterkt geluid toegelaten tot 1 u ’s nachts; vanaf 23 u ramen dicht
 
 ## Toegankelijke ruimtes en privéruimtes 🚧
 

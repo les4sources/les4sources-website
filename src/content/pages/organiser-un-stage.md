@@ -106,7 +106,7 @@ Les participant·es qui ne logent pas sur place ne coûtent rien de plus, et peu
 
 #### En autonomie
 
-Ton groupe cuisine lui-même dans la cuisine professionnelle : matériel horeca, four au gaz, frigo, lave-vaisselle à cycle court et monte-plats vers la grande salle. C'est toujours possible, quelle que soit la taille du groupe. Ton groupe peut aussi passer par un traiteur.
+Ton groupe cuisine lui-même dans la cuisine professionnelle : matériel horeca, four au gaz, frigo, lave-vaisselle à cycle court et monte-plats vers la grande salle. La cuisine se loue en plus des gîtes et des salles, sauf dans la totale, où elle est comprise. Ton groupe peut aussi passer par un traiteur.
 
 #### En plus
 
@@ -134,7 +134,7 @@ Un temps hors programme, pour souffler ou pour souder le groupe :
 
 Les 4 Sources sont un **lieu habité** : 5 foyers y vivent, avec leurs enfants. Tu partages le domaine avec nous et nos animaux.
 
-- **Le bruit** : dehors, pas de son amplifié et vigilance à partir de 22h ; dans les salles, fenêtres fermées à partir de 23h.
+- **Le bruit** : dehors, pas de son amplifié et vigilance à partir de 22h ; dans les salles, fenêtres fermées dès 23h et son amplifié jusqu'à 1h ; dans les gîtes, dès 22h, son amplifié modéré et fenêtres fermées.
 - **Les espaces privés**, signalés par une barrière basse en bois, sont réservés aux habitant·es.
 - **Les animaux** : les prairies sont réservées aux ânes, au lama, à l'alpaga et au cheval ; on n'y entre qu'avec un·e habitant·e.
 - **La terrasse** est partagée avec les habitant·es et les personnes de passage.
@@ -156,7 +156,7 @@ Oui, l'animateur·rice dort dans le gîte avec son groupe. Si nécessaire, la me
 
 #### Mon groupe peut-il cuisiner lui-même ?
 
-Oui. La cuisine professionnelle est à ta disposition, quelle que soit la taille de ton groupe.
+Oui, à condition de louer la cuisine professionnelle. Elle est comprise dans la totale ; avec une autre formule, elle s'ajoute à ta location, [au tarif de la cuisine pro](/sejours/tarifs).
 
 #### Combien de personnes pour un stage de yoga ?
 
@@ -168,7 +168,7 @@ Oui. La gare d'Yvoir (ligne Namur–Dinant) est à 1h10 à pied. Une navette est
 
 #### Peut-on faire de la musique ?
 
-Oui, dans le respect des règles du lieu : son amplifié dans les salles, fenêtres fermées à partir de 23h, jusqu'à 1h dans la grande salle et 2h dans la petite.
+Oui, dans le respect des règles du lieu : dans les salles, son amplifié jusqu'à 1h, fenêtres fermées dès 23h ; dans les gîtes, son amplifié modéré et fenêtres fermées dès 22h. Dehors, pas de son amplifié.
 
 #### Les salles sont-elles chauffées ?
 

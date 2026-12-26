@@ -2,7 +2,7 @@
 title: "House rules"
 description: "Les 4 Sources is a home and a biodiversity site protected under Natura 2000: here are the guidelines we ask you to follow, especially on noise."
 legacyPath: "/en/stays/house-rules"
-source: "8bf26ff35f89"
+source: "ad23927dd87f"
 coverAlt: "House rules"
 ---
 
@@ -11,9 +11,8 @@ coverAlt: "House rules"
 As Les 4 Sources is, among other things, a home and a biodiversity site protected under Natura 2000, here are the guidelines we ask you to follow on noise:
 
 - **Outdoors**: no amplified sound; from 22:00, keep the noise down (car park included)
-- In the **accommodation**: from 22:00, amplified sound kept moderate and keep the noise down
-- In the **large hall**: from 23:00, windows closed; amplified sound allowed until 1:00 am, then no more amplified sound
-- In the **small room**: from 23:00, windows closed; amplified sound allowed until 2:00 am
+- In the **accommodation**: from 22:00, amplified sound kept moderate and windows closed
+- In the **halls**: amplified sound allowed until 1:00 am; from 23:00, windows closed
 
 ## Open areas and private areas 🚧
 
