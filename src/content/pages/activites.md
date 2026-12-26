@@ -17,8 +17,6 @@ Les activités suivantes sont disponibles, à demander lors de ta réservation. 
 
 - [🍃 Un tour à la découverte du projet des 4 Sources](/catalogue/decouverte-du-projet-des-4-sources)
 - [🫏 Bain d’ânes](/catalogue/temps-avec-le-troupeau-d-anes)
-- [🍕 Pizza Party pour groupes](/catalogue/pizza-ou-camembert-party)
-- [🧀 Camembert Party pour groupes](/catalogue/camembert-party)
 
 ## Sur demande 🖐🏻
 
@@ -27,8 +25,8 @@ Les activités suivantes s’organisent à la demande et en fonction des disponi
 - [🤾🏻‍♂️ Initiation au Disc-golf](/catalogue/initiation-au-disc-golf)
 - [🪢 Grimpe encadrée dans les arbres](/catalogue/grimpe-encadree-dans-les-arbres)
 - [🍺 Introduction à la zythologie](/catalogue/zythologie)
-- [💎 Création de bijoux en matériaux de récup’](/catalogue/construction-dobjets-en-acier-de-rcup)
-- [🛞 Construction d’objets en acier de récup’](/catalogue/cration-de-bijoux-en-matriaux-de-rcup)
+- [💎 Création de bijoux en matériaux de récup’](/catalogue/cration-de-bijoux-en-matriaux-de-rcup)
+- [🛞 Construction d’objets en acier de récup’](/catalogue/construction-dobjets-en-acier-de-rcup)
 - [🪵 Création d’objets en palettes](/catalogue/cration-dobjets-en-palettes)
 - [⚡ Initiation à la soudure à l’arc](/catalogue/initiation-la-soudure)
 - [🌾 Construction de mini cabanes en terre-paille](/catalogue/construction-de-mini-cabanes-en-terre-paille)
@@ -38,8 +36,6 @@ Les activités suivantes s’organisent à la demande et en fonction des disponi
 - [🐷 Visite de la micro-ferme pour les futurs éleveurs](/catalogue/visite-de-la-micro-ferme-pour-les-futurs-leveurs)
 - [🌀 Présentation de la gouvernance par cycle](/catalogue/prsentation-de-la-gouvernance-par-cycle)
 - [🖐🏻 Chantier participatif](/catalogue/chantier-participatif)
-- [🥖 Atelier pain au levain](/catalogue/atelier-fabrication-de-pizza-1)
-- [🍕 Atelier pizza](/catalogue/atelier-pizza)
 - [🥧 Ateliers cuisine (sucré ou salé)](/catalogue/ateliers-cuisine-sucr-ou-sal)
 
 ## En saison uniquement 🌤️
@@ -52,3 +48,5 @@ Les activités suivantes s’organisent en fonction de la saison, de la demande 
 - [🍄 Initiation ou perfectionnement à l’identification de champignons](/catalogue/initiation-champignons-yvoir)
 
 <a class="button" href="/catalogue">Tout le catalogue, avec les tarifs</a>
+
+🎁 **Tu veux l’offrir ?** Les activités du catalogue s’offrent avec [un bon cadeau](/bons-cadeaux), dès 20 €, valable 2 ans (hors ateliers culinaires).

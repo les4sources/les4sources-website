@@ -1,0 +1,193 @@
+---
+import { displayDescription } from "@lib/text";
+import { render, type CollectionEntry } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import CardGrid, { type CardItem } from "@components/ui/CardGrid.astro";
+import PageHero from "@components/ui/PageHero.astro";
+import Prose from "@components/ui/Prose.astro";
+import Section from "@components/ds/Section.astro";
+import Tag from "@components/ds/Tag.astro";
+import { catalogueItems, listedExperiencesIn } from "@lib/catalogue";
+import { pick } from "@lib/i18n";
+import { POLES, isPole, poleCategory, type PoleSlug } from "@lib/poles";
+import { PUBLICS, publicLabel, type PublicSlug } from "@lib/publics";
+import { localizer } from "@lib/translations";
+
+/**
+ * Le catalogue d'activités, dans n'importe quelle langue. `entry` est la page
+ * éditoriale /catalogue (française, ou sa traduction fusionnée) qui coiffe le
+ * listing, si la migration en fournit une. En NL/EN, les cartes sont celles des
+ * fiches traduites, plus les activités nées dans Claudy (texte français).
+ */
+interface Props {
+  entry?: CollectionEntry<"pages">;
+}
+
+const { entry } = Astro.props;
+const locale = Astro.locals.locale;
+const href = await localizer(locale);
+// Un corps migré vide ne produit pas de section vide (un blanc de 100 px sous le titre).
+const rendered = entry?.body?.trim() ? await render(entry) : undefined;
+const Content = rendered?.Content;
+
+const listed = (await listedExperiencesIn(locale)).map((l) => l.x);
+const items: CardItem[] = await catalogueItems(undefined, locale);
+
+// Filtres : uniquement les pôles réellement représentés dans le catalogue.
+const present: PoleSlug[] = Object.values(POLES)
+  .map((p) => p.slug)
+  .filter((slug) => listed.some((x) => isPole(x.pole) && x.pole === slug));
+
+// Filtre « Pour qui ? » : uniquement les publics qui ont au moins une activité.
+const presentPublics: PublicSlug[] = Object.values(PUBLICS)
+  .map((p) => p.slug)
+  .filter((slug) => listed.some((x) => x.publics.includes(slug)));
+
+const t = pick(locale, {
+  fr: {
+    title: "Le catalogue d'activités",
+    description:
+      "Toutes les activités proposées aux 4 Sources, à Yvoir : nature, artisanat, cuisine, intelligence collective et vie du lieu.",
+    home: "Accueil",
+    crumb: "Le catalogue",
+    section: "Les activités 🎒",
+    forWhom: "Pour qui ?",
+    everyone: "Tout le monde",
+    theme: "Thème",
+    all: "Toutes",
+    empty: "Le catalogue d'activités arrive bientôt.",
+  },
+  nl: {
+    title: "De activiteitencatalogus",
+    description:
+      "Alle activiteiten van Les 4 Sources in Yvoir: natuur, ambacht, koken, collectieve intelligentie en het leven op de plek.",
+    home: "Home",
+    crumb: "De catalogus",
+    section: "De activiteiten 🎒",
+    forWhom: "Voor wie?",
+    everyone: "Iedereen",
+    theme: "Thema",
+    all: "Alle",
+    empty: "De activiteitencatalogus komt binnenkort.",
+  },
+  en: {
+    title: "The activities catalogue",
+    description:
+      "All the activities offered at Les 4 Sources in Yvoir: nature, crafts, cooking, collective intelligence and life on site.",
+    home: "Home",
+    crumb: "The catalogue",
+    section: "The activities 🎒",
+    forWhom: "Who for?",
+    everyone: "Everyone",
+    theme: "Theme",
+    all: "All",
+    empty: "The activities catalogue is coming soon.",
+  },
+});
+
+const title = entry?.data.title ?? t.title;
+const description = entry?.data.description ?? t.description;
+---
+
+<BaseLayout
+  title={entry?.data.seoTitle ?? title}
+  description={description}
+  ogImage={entry?.data.cover ?? entry?.data.ogImage}
+  noindex={entry?.data.noindex ?? false}
+>
+  <PageHero
+    title={title}
+    lead={displayDescription(entry?.data.description, entry?.data.generatedDescription)}
+    cover={entry?.data.cover}
+    coverAlt={entry?.data.coverAlt}
+    crumbs={[{ label: t.home, href: href("/") }, { label: t.crumb }]}
+  />
+
+  {
+    Content && (
+      <Section class="pt-10 pb-0">
+        <Prose>
+          <Content />
+        </Prose>
+      </Section>
+    )
+  }
+
+  <Section title={t.section} id="activites">
+    {
+      presentPublics.length > 0 && (
+        <div class="mb-4 flex flex-wrap items-center gap-2" data-filter-group="publics">
+          <span class="mr-1 font-ui text-ui text-ink-2">{t.forWhom}</span>
+          <Tag selected data-filter="all">
+            {t.everyone}
+          </Tag>
+          {presentPublics.map((slug) => (
+            <Tag data-filter={slug}>{publicLabel(slug, locale)}</Tag>
+          ))}
+        </div>
+      )
+    }
+    {
+      present.length > 0 && (
+        <div class="mb-8 flex flex-wrap items-center gap-2" data-filter-group="pole">
+          <span class="mr-1 font-ui text-ui text-ink-2">{t.theme}</span>
+          <Tag selected data-filter="all">
+            {t.all}
+          </Tag>
+          {present.map((slug) => (
+            <Tag data-filter={slug}>{poleCategory(slug, locale)}</Tag>
+          ))}
+        </div>
+      )
+    }
+
+    <CardGrid items={items} poleHeader empty={t.empty} />
+  </Section>
+</BaseLayout>
+
+<script>
+  // Deux filtres cumulables, « Pour qui ? » et thème (pôle) : tout est rendu
+  // au build, le script ne fait que masquer. Sans JavaScript, la liste
+  // complète reste affichée et lisible. `?pour=familles` (lien depuis une
+  // page par public) présélectionne le public.
+  const groups = Array.from(document.querySelectorAll<HTMLElement>("[data-filter-group]"));
+  const cards = Array.from(document.querySelectorAll<HTMLElement>("[data-card]"));
+  const state: Record<string, string> = { pole: "all", publics: "all" };
+
+  const matches = (card: HTMLElement): boolean =>
+    (state.pole === "all" || card.dataset.pole === state.pole) &&
+    (state.publics === "all" || (card.dataset.publics ?? "").split(" ").includes(state.publics));
+
+  const render = () => {
+    for (const group of groups) {
+      const value = state[group.dataset.filterGroup ?? ""] ?? "all";
+      for (const tag of group.querySelectorAll<HTMLElement>("[data-filter]")) {
+        tag.setAttribute("aria-pressed", tag.dataset.filter === value ? "true" : "false");
+      }
+    }
+    for (const card of cards) card.hidden = !matches(card);
+  };
+
+  for (const group of groups) {
+    const key = group.dataset.filterGroup ?? "";
+    for (const tag of group.querySelectorAll<HTMLElement>("[data-filter]")) {
+      tag.addEventListener("click", () => {
+        state[key] = tag.dataset.filter ?? "all";
+        if (key === "publics") {
+          const url = new URL(location.href);
+          if (state.publics === "all") url.searchParams.delete("pour");
+          else url.searchParams.set("pour", state.publics);
+          history.replaceState(null, "", url);
+        }
+        render();
+      });
+    }
+  }
+
+  const asked = new URLSearchParams(location.search).get("pour");
+  const publicsGroup = groups.find((g) => g.dataset.filterGroup === "publics");
+  if (asked && publicsGroup?.querySelector(`[data-filter="${CSS.escape(asked)}"]`)) {
+    state.publics = asked;
+    render();
+  }
+</script>

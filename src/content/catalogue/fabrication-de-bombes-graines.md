@@ -10,12 +10,10 @@ properties:
   Thématique: "Production et transformation"
   Type: "En saison"
   Public(s)-cible(s): "Groupes d’amis, Groupes de jeunes, Familles, Collectifs/Assoc', Team building, Mises au vert"
-  Participants min: "6"
-  Participants max: "12"
+  Participants max: "20"
   Sur la page d'accueil: "false"
 pole: "production"
-minParticipants: 6
-maxParticipants: 12
+maxParticipants: 20
 ---
 
 ### Activité de saison : printemps, été, automne 🌻

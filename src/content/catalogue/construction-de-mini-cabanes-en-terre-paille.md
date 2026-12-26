@@ -10,8 +10,12 @@ properties:
   Thématique: "Nature et environnement, Vie collective, Artisanat"
   Type: "Sur demande"
   Public(s)-cible(s): "Groupes d’amis, Collectifs/Assoc'"
+  Participants min: "3"
+  Participants max: "10"
   Sur la page d'accueil: "false"
 pole: "nature"
+minParticipants: 3
+maxParticipants: 10
 ---
 
 ### Un temps hors du temps pour te reconnecter à ton âme de chasseur-cueilleur.

@@ -9,10 +9,14 @@
  * Sans JavaScript, le lien ouvre la vidéo sur YouTube.
  *
  * Sans vignette locale, l'iframe est laissée telle quelle : rien ne casse.
+ *
+ * Les libellés (« Lire la vidéo », « Vidéo ») suivent la langue du fichier
+ * (une traduction vit sous `src/translations/<nl|en>/`).
  */
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import type { Element, Root } from "hast";
+import { fileLocale, type SourceFile } from "./rehype-a11y.ts";
 
 interface Node {
   type: string;
@@ -27,8 +31,15 @@ const escapeHtml = (value: string) =>
 
 const hasThumbnail = (id: string) => existsSync(join(process.cwd(), "public", "youtube", `${id}.jpg`));
 
+type Locale = ReturnType<typeof fileLocale>;
+const LABELS: Record<Locale, { play: string; video: string }> = {
+  fr: { play: "Lire la vidéo", video: "Vidéo" },
+  nl: { play: "Video afspelen", video: "Video" },
+  en: { play: "Play the video", video: "Video" },
+};
+
 /** La façade en HTML, pour les iframes arrivées en HTML brut dans le Markdown. */
-function facadeHtml(el: Element): string {
+function facadeHtml(el: Element, locale: Locale): string {
   const p = el.properties as Record<string, string>;
   const img = (el.children[0] as Element).properties as Record<string, string | number>;
   const label = String(p.dataYtTitle);
@@ -36,7 +47,7 @@ function facadeHtml(el: Element): string {
     `<a class="yt-facade" href="${escapeHtml(String(p.href))}" data-yt="${escapeHtml(String(p.dataYt))}" data-yt-title="${escapeHtml(label)}">` +
     `<img src="${img.src}" alt="" width="${img.width}" height="${img.height}" loading="lazy" decoding="async">` +
     `<span class="yt-play" aria-hidden="true"></span>` +
-    `<span class="yt-label">Lire la vidéo · ${escapeHtml(label)}</span></a>`
+    `<span class="yt-label">${LABELS[locale].play} · ${escapeHtml(label)}</span></a>`
   );
 }
 
@@ -46,11 +57,11 @@ const attr = (tag: string, name: string) =>
 
 const EMBED = /^https:\/\/www\.youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})(?:\?(.*))?$/;
 
-function facade(id: string, query: string, title: string): Element {
+function facade(id: string, query: string, title: string, locale: Locale): Element {
   const params = new URLSearchParams(query.replace(/&amp;/g, "&"));
   params.set("autoplay", "1");
   const start = params.get("start");
-  const label = title && !/^www\.youtube\.com$/i.test(title) ? title : "Vidéo";
+  const label = title && !/^www\.youtube\.com$/i.test(title) ? title : LABELS[locale].video;
   return {
     type: "element",
     tagName: "a",
@@ -84,14 +95,15 @@ function facade(id: string, query: string, title: string): Element {
         type: "element",
         tagName: "span",
         properties: { className: ["yt-label"] },
-        children: [{ type: "text", value: `Lire la vidéo · ${label}` }],
+        children: [{ type: "text", value: `${LABELS[locale].play} · ${label}` }],
       },
     ],
   };
 }
 
 export default function rehypeYoutube() {
-  return (tree: Root) => {
+  return (tree: Root, file?: SourceFile) => {
+    const locale = fileLocale(file);
     const visit = (node: Node) => {
       const children = node.children;
       if (!children) return;
@@ -100,7 +112,7 @@ export default function rehypeYoutube() {
           const src = String(child.properties?.src ?? "");
           const m = src.match(EMBED);
           if (m && hasThumbnail(m[1])) {
-            children[i] = facade(m[1], m[2] ?? "", String(child.properties?.title ?? "")) as Node;
+            children[i] = facade(m[1], m[2] ?? "", String(child.properties?.title ?? ""), locale) as Node;
             return;
           }
         }
@@ -108,7 +120,7 @@ export default function rehypeYoutube() {
         if (child.type === "raw" && child.value?.includes("<iframe")) {
           child.value = child.value.replace(RAW_IFRAME, (tag) => {
             const m = (attr(tag, "src") ?? "").match(EMBED);
-            return m && hasThumbnail(m[1]) ? facadeHtml(facade(m[1], m[2] ?? "", attr(tag, "title") ?? "")) : tag;
+            return m && hasThumbnail(m[1]) ? facadeHtml(facade(m[1], m[2] ?? "", attr(tag, "title") ?? "", locale), locale) : tag;
           });
           return;
         }

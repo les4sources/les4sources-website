@@ -16,8 +16,10 @@ properties:
 pole: "production"
 minParticipants: 8
 maxParticipants: 80
-bookingUrl: "https://tranchesdevie.les4sources.be/pizza-party-privee"
-bookingLabel: "Demander ma Pizza Party privée"
+# bookingUrl: "https://tranchesdevie.les4sources.be/pizza-party-privee"
+# bookingLabel: "Demander ma Pizza Party privée"
+# Suspendu le 2026-11-30 (ateliers pain/pizza et Pizza Parties privées arrêtés) : retirer « archived » et décommenter la réservation pour réactiver.
+archived: true
 ---
 
 ### Rien de tel qu’une Pizza Party pour souder ton groupe autour d’un délicieux repas ! 😋

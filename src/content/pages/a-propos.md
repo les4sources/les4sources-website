@@ -50,7 +50,7 @@ Nous mettons notre temps et notre énergie au service des 4 Sources. Tu peux ég
 
 ![Le collectif des 4 Sources](../../assets/migration/a-propos/05-collectif-4-sources.jpg)
 
-6 familles habitent sur le lieu, auxquelles se joignent des personnes extérieures et tout un réseau qui permet au projet des 4 Sources de se déployer.
+5 foyers habitent sur le lieu, auxquels se joignent des personnes extérieures et tout un réseau qui permet au projet des 4 Sources de se déployer.
 
 **[Faisons connaissance](/notre-collectif)** 👋
 <!-- /columns -->

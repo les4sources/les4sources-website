@@ -7,6 +7,7 @@
  */
 import type { MergedEvent } from "./claudy";
 import { formatTime } from "./content";
+import { fill, type Locale } from "./i18n";
 import { isPole, POLE_SLUGS, POLES, type PoleSlug } from "./poles";
 import { stripEmoji, stripSoldOut } from "./text";
 
@@ -162,19 +163,23 @@ export function normalizeHours(text: string): string {
   return segments.join(", ");
 }
 
+const HOUR_RANGE: Record<Locale, string> = { fr: "de {from} à {to}", nl: "van {from} tot {to}", en: "from {from} to {to}" };
+
 /**
  * Horaire lisible : la propriété « Horaires » de l'éditrice quand elle existe
  * (« à partir de 18h30 », « de 9h à 12h30 »), remise en forme, sinon l'heure
  * de début, et de fin si elle est connue ; rien pour une journée entière ni
- * pour une fiche datée sans heure.
+ * pour une fiche datée sans heure. En NL et EN, la propriété traduite est
+ * reprise telle quelle (la remise en forme est celle du français) et les
+ * heures suivent la langue.
  */
-export function timeLabel(e: MergedEvent, props: Record<string, string> = {}): string | undefined {
+export function timeLabel(e: MergedEvent, props: Record<string, string> = {}, locale: Locale = "fr"): string | undefined {
   const fromProps = props["Horaires"]?.trim();
-  if (fromProps) return normalizeHours(fromProps);
+  if (fromProps) return locale === "fr" ? normalizeHours(fromProps) : fromProps;
   if (isAllDayEvent(e)) return undefined;
-  const from = formatTime(e.start);
-  const to = hasClockTime(e.end) ? formatTime(e.end) : undefined;
-  if (from && to && to !== from) return `de ${from} à ${to}`;
+  const from = formatTime(e.start, { locale });
+  const to = hasClockTime(e.end) ? formatTime(e.end, { locale }) : undefined;
+  if (from && to && to !== from) return fill(HOUR_RANGE[locale], { from, to });
   return from;
 }
 
@@ -239,9 +244,23 @@ export function filterWeather(html: string, show: boolean): string {
   );
 }
 
+const REGISTER: Record<Locale, string> = { fr: "Je m’inscris", nl: "Ik schrijf me in", en: "Sign me up" };
+
 /** Libellé du bouton d'inscription : celui de l'éditrice, sinon le nôtre. */
-export function registrationLabel(e: MergedEvent): string {
-  return e.registrationLabel?.trim() || "Je m’inscris";
+export function registrationLabel(e: { registrationLabel?: string }, locale: Locale = "fr"): string {
+  return e.registrationLabel?.trim() || REGISTER[locale];
+}
+
+/**
+ * « VOLZET! » / « FULL! » d'un titre traduit — le pendant de `stripSoldOut`
+ * (« COMPLET ! ») : le badge le dit déjà.
+ */
+export function stripTranslatedSoldOut(title: string): string {
+  return title
+    .replace(/\(?\b(?:VOLZET|FULL|COMPLET)\b\)?\s*!?/g, " ")
+    .replace(/\s+/g, " ")
+    .replace(/^\s*[:\-–—·]\s*/, "")
+    .trim();
 }
 
 /** Les autres dates à venir de la même série, de la plus proche à la plus lointaine. */

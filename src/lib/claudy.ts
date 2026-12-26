@@ -447,6 +447,8 @@ function fromClaudyExperience(e: ClaudyExperience, twin?: LegacyEntry): MergedEx
     bookingUrl: e.booking_url ?? twin?.data.bookingUrl,
     bookingLabel: e.booking_url ? undefined : twin?.data.bookingLabel,
     publics: publicsOf(twin?.data.properties),
+    // Une fiche migrée archivée retire aussi sa jumelle Claudy des listings (activité suspendue).
+    archived: twin?.data.archived === true,
   };
 }
 

@@ -51,6 +51,9 @@ export const site = {
   /** Espace client Claudy (portail, connexion par code envoyé par e-mail) : séjours et coworking. */
   portalUrl: "https://app.les4sources.be/portail",
 
+  /** Achat d’un bon cadeau (Claudy, paiement Stripe), cible des boutons de /bons-cadeaux. */
+  giftVoucherUrl: "https://app.les4sources.be/bons-cadeaux",
+
   /** Licence du site et des photos (pied de page) — le texte de l'ancien site, corrigé en « licence ». */
   licence: {
     name: "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",

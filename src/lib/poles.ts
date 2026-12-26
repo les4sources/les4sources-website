@@ -232,3 +232,18 @@ export const isPole = (v: unknown): v is PoleSlug =>
 /** Définition d'un pôle, avec repli sur `hebergement` (comme Display.jsx). */
 export const pole = (slug?: string): PoleDefinition =>
   isPole(slug) ? POLES[slug] : POLES.hebergement;
+
+/** Libellé de catégorie d'un pôle (`category`) dans les trois langues. */
+const POLE_CATEGORY: Record<PoleSlug, Record<"nl" | "en", string>> = {
+  hebergement: { nl: "Logies", en: "Accommodation" },
+  convivialite: { nl: "Ontmoeting en gezelligheid", en: "Community and conviviality" },
+  nature: { nl: "Natuur", en: "Nature" },
+  artisanat: { nl: "Ambacht", en: "Crafts" },
+  ressourcement: { nl: "Tot rust komen", en: "Rest and renewal" },
+  "vie-collective": { nl: "Samenleven", en: "Community living" },
+  production: { nl: "Productie", en: "Food production" },
+};
+
+export function poleCategory(slug: PoleSlug, locale: "fr" | "nl" | "en"): string {
+  return locale === "fr" ? POLES[slug].category : POLE_CATEGORY[slug][locale];
+}

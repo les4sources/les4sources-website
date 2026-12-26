@@ -1,6 +1,6 @@
 ---
 title: "Nous contacter"
-description: "Nous sommes joignables par e-mail : informations générales, séjours et réservations, boulangerie."
+description: "Nous sommes joignables par e-mail : informations générales, séjours, hébergements, espaces et activités."
 legacyPath: "/contact"
 cover: "../../assets/migration/contact/01-photo-1561617428-59b5ca6335cc.jpg"
 coverAlt: "Nous contacter"
@@ -17,10 +17,6 @@ Pour les demandes concernant les **séjours**, **hébergements**, **espaces** et
 
 - ✉️ [sejours@les4sources.be](mailto:sejours@les4sources.be)
 - 📞 [+32 490 46 77 10](tel:+32490467710)
-
-## Boulangerie 🥖
-
-✉️ [boulangerie@les4sources.be](mailto:boulangerie@les4sources.be)
 
 ## Chaque e-mail compte 💌
 

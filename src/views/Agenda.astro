@@ -1,0 +1,192 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Button from "@components/ds/Button.astro";
+import Lead from "@components/ds/Lead.astro";
+import Section from "@components/ds/Section.astro";
+import Tag from "@components/ds/Tag.astro";
+import AgendaTabs from "@components/home/AgendaTabs.astro";
+import EventGrid from "@components/home/EventGrid.astro";
+import { categoriesOf, eventItems, type EventItem } from "@components/home/events";
+import { pastEvents, upcomingEvents, yearOf } from "@lib/content";
+import { pick } from "@lib/i18n";
+import { pageEntryOf } from "@lib/localized/events";
+
+/**
+ * L'agenda (/agenda, /nl/agenda, /en/calendar) — d'après
+ * `design/ui_kits/Agenda.jsx` : titre, chapeau, onglets « À venir / Passés »,
+ * filtres par thématique, grille de trois colonnes. Les onglets et les filtres
+ * sont progressifs : sans JavaScript, tout s'affiche et rien n'est perdu.
+ *
+ * En NL et EN, un événement à venir sans traduction garde son titre français
+ * et mène à sa fiche française ; les événements passés restent en français
+ * (src/components/home/events.ts). Le flux .ics reste français.
+ *
+ * Hiérarchie des titres : h1 (la page) → h2 (« À venir », lu seulement par
+ * les lecteurs d'écran — l'onglet le dit à l'œil ; puis chaque année des
+ * événements passés) → h3 (les cartes).
+ */
+const locale = Astro.locals.locale;
+const t = pick(locale, {
+  fr: {
+    title: "L’agenda des 4 Sources",
+    lead: "Viens nous rencontrer lors de nos prochains événements !",
+    upcoming: "À venir",
+    past: "Passés",
+    upcomingHeading: "Événements à venir",
+    all: "Tous",
+    feedTitle: "L’agenda dans ton calendrier 📅",
+    feedText:
+      "Abonne ton calendrier à l’agenda des 4 Sources : chaque nouvel événement y apparaît tout seul, avec son lieu, ses horaires et le lien vers sa fiche.",
+    subscribe: "S’abonner",
+    google: "Google Agenda",
+  },
+  nl: {
+    title: "De agenda van Les 4 Sources",
+    lead: "Kom ons ontmoeten op onze volgende evenementen!",
+    upcoming: "Komende",
+    past: "Voorbije",
+    upcomingHeading: "Komende evenementen",
+    all: "Alle",
+    feedTitle: "De agenda in je kalender 📅",
+    feedText:
+      "Abonneer je kalender op de agenda van Les 4 Sources: elk nieuw evenement verschijnt er vanzelf in, met de plaats, de uren en de link naar de pagina.",
+    subscribe: "Abonneren",
+    google: "Google Agenda",
+  },
+  en: {
+    title: "The Les 4 Sources calendar",
+    lead: "Come and meet us at our upcoming events!",
+    upcoming: "Upcoming",
+    past: "Past",
+    upcomingHeading: "Upcoming events",
+    all: "All",
+    feedTitle: "Our calendar in yours 📅",
+    feedText:
+      "Subscribe your calendar to the Les 4 Sources calendar: every new event appears in it automatically, with its venue, times and a link to its page.",
+    subscribe: "Subscribe",
+    google: "Google Calendar",
+  },
+});
+
+const entry = await pageEntryOf("/agenda", locale);
+
+const events = await eventItems(locale);
+// Une fiche sans date ne peut pas figurer dans un agenda : elle reste servie
+// à son URL, mais la grille des rendez-vous ne montre que des dates réelles.
+const upcoming = upcomingEvents(events).filter((e) => Boolean(e.start));
+const past = pastEvents(events);
+const categories = categoriesOf(upcoming, locale);
+
+// Les événements passés, par année, les plus récentes d'abord (comme /evenements).
+const pastByYear = new Map<number, EventItem[]>();
+for (const e of past) {
+  const y = yearOf(e.start);
+  if (y === undefined) continue;
+  const bucket = pastByYear.get(y) ?? [];
+  bucket.push(e);
+  pastByYear.set(y, bucket);
+}
+const pastYears = [...pastByYear.keys()].sort((a, b) => b - a);
+
+// L'agenda en abonnement (src/pages/agenda.ics.ts) : webcal:// ouvre l'app
+// calendrier du système ; Google Agenda prend l'URL en paramètre `cid`.
+const feed = new URL("/agenda.ics", Astro.site ?? "https://www.les4sources.be");
+const webcal = feed.href.replace(/^https?:/, "webcal:");
+const googleCalendar = `https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}`;
+
+const title = entry?.data.title ?? t.title;
+const description = entry?.data.description ?? t.lead;
+---
+
+<BaseLayout
+  title={entry?.data.seoTitle ?? title}
+  description={description}
+  ogImage={entry?.data.cover ?? entry?.data.ogImage}
+  noindex={entry?.data.noindex ?? false}
+>
+  <Section narrow class="pb-6">
+    <h1 class="mb-3 font-display text-h1 font-bold">{title}</h1>
+    <Lead>{t.lead}</Lead>
+  </Section>
+
+  <Section class="pt-0">
+    <AgendaTabs upcomingLabel={t.upcoming} pastLabel={t.past}>
+      <Fragment slot="upcoming">
+        <h2 class="sr-only">{t.upcomingHeading}</h2>
+        <div data-filter-root>
+          {
+            categories.length > 1 && (
+              <div class="mb-8 flex flex-wrap gap-2">
+                <Tag selected data-filter="*">
+                  {t.all}
+                </Tag>
+                {categories.map((c) => (
+                  <Tag data-filter={c}>{c}</Tag>
+                ))}
+              </div>
+            )
+          }
+
+          <EventGrid items={upcoming} cols={3} expire eager={3} />
+        </div>
+
+        <aside
+          aria-labelledby="abonnement"
+          class="mt-12 grid gap-5 rounded-photo bg-paper p-6 md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:gap-10 md:p-8"
+        >
+          <div>
+            <h2 id="abonnement" class="font-display text-h3 font-bold">{t.feedTitle}</h2>
+            <p class="mt-2 max-w-[60ch] font-body text-body text-ink-2">
+              {t.feedText}
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2.5">
+            <Button href={webcal}>{t.subscribe}</Button>
+            <Button variant="secondary" href={googleCalendar} rel="noopener">{t.google}</Button>
+          </div>
+        </aside>
+
+      </Fragment>
+
+      <Fragment slot="past">
+        <div class="grid gap-12">
+          {
+            pastYears.map((year) => (
+              <section aria-labelledby={`passes-${year}`}>
+                <h2 id={`passes-${year}`} class="mb-5 font-display text-h3 font-bold">
+                  {year}
+                </h2>
+                <EventGrid items={pastByYear.get(year) ?? []} cols={3} withImages={false} />
+              </section>
+            ))
+          }
+        </div>
+      </Fragment>
+    </AgendaTabs>
+  </Section>
+</BaseLayout>
+
+<script>
+  // Filtre par thématique — progressif : sans JS, toutes les cartes restent là.
+  document.querySelectorAll<HTMLElement>("[data-filter-root]").forEach((root) => {
+    const tags = Array.from(root.querySelectorAll<HTMLElement>("[data-filter]"));
+    const cards = Array.from(root.querySelectorAll<HTMLElement>("[data-event]"));
+    if (tags.length === 0) return;
+
+    // Le dessin d'une pilule sélectionnée découle d'`aria-pressed` (ds/Tag.astro).
+    const paint = (active: HTMLElement) => {
+      for (const tag of tags) tag.setAttribute("aria-pressed", tag === active ? "true" : "false");
+    };
+
+    for (const tag of tags) {
+      tag.addEventListener("click", () => {
+        const value = tag.dataset.filter ?? "*";
+        paint(tag);
+        for (const card of cards) {
+          const cats = (card.getAttribute("data-categories") ?? "").split("|");
+          card.hidden = value !== "*" && !cats.includes(value);
+        }
+      });
+    }
+  });
+</script>

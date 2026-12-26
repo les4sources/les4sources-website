@@ -1,6 +1,6 @@
 ---
 title: "La Chevêche"
-description: "Un logement de caractère unique pour 8 personnes, au cœur d'un écolieu où vivent 6 familles, dans une clairière entourée de forêts."
+description: "Un logement de caractère unique pour 8 personnes, au cœur d'un écolieu où vivent 5 foyers, dans une clairière entourée de forêts."
 legacyPath: "/sejours/hebergements-yvoir/la-cheveche-gite-8-personnes"
 cover: "../../assets/migration/sejours__hebergements-yvoir__la-cheveche-gite-8-personnes/01-photo-1699488169278-68f988a8b876.jpg"
 coverPosition: "50% 25%"
@@ -55,7 +55,7 @@ Chaque chambre dispose d'une salle de douche avec douche, lavabo et WC.
 
 ### Draps de lit
 
-Nous t’invitons à venir avec tes propres draps. Si nécessaire, nous fournissons des draps pour 10 €/lit.
+Nous t’invitons à venir avec tes propres draps. Si nécessaire, nous fournissons des draps : 10 € par lit simple, 20 € par lit double.
 
 ### Arrivée et départ
 

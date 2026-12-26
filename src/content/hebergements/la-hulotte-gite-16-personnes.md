@@ -1,7 +1,7 @@
 ---
 title: "La Hulotte"
-description: "Un logement de caractère unique pour 15 personnes, au cœur d'un tiers-lieu où vivent 6 familles, dans une clairière entourée de forêts."
-legacyPath: "/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes"
+description: "Un logement de caractère unique pour 15 personnes, au cœur d'un tiers-lieu où vivent 5 foyers, dans une clairière entourée de forêts."
+legacyPath: "/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes"
 cover: "../../assets/migration/sejours__hebergements-yvoir__la-hulotte-gite-16-personnes/01-photo-1553264646-7eb44743436f.jpg"
 coverPosition: "50% 30%"
 coverAlt: "La Hulotte"
@@ -44,7 +44,7 @@ Chaque chambre dispose d'une salle de douche avec douche, lavabo et WC.
 
 ### Draps de lit
 
-Nous t’invitons à venir avec tes propres draps. Si nécessaire, nous fournissons des draps pour 10 €/lit.
+Nous t’invitons à venir avec tes propres draps. Si nécessaire, nous fournissons des draps : 10 € par lit simple, 20 € par lit double.
 
 ### Arrivée et départ
 
