@@ -95,7 +95,7 @@ Prend les 4 Sources à l’abordage et loue toute l’ancienne ferme !
 
 ### En basse saison 🗓️
 
-*Du 15 novembre à la mi-mars à l’exception des congés de Noël. Réduction de 10 % à partir de 3 nuits, de 25 % pour 6 nuits.*
+*Du 15 novembre à la mi-mars à l’exception des congés de Noël. Réduction de 10 % à partir de 3 nuits, de 25 % pour 6 nuits. 2 nuits minimum le week-end.*
 
 |  | Lundi | Mardi | Mercr. | Jeudi | Vend. | Samedi | Dimanche |
 | --- | --- | --- | --- | --- | --- | --- | --- |
