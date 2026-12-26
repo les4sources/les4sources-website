@@ -33,7 +33,7 @@ L'atelier de grimpe encadrée dans les arbres offre une expérience unique en so
 - Age minimum : 5 ans (accompagnement d’un adulte pour les enfants en dessous de 6 ans)
 - Prévoir des vêtements confortables et adaptés à l’extérieur
 
-| **Durée** | **5 personnes/heure et 15 participants max** |
+| **Durée** | **3 à 8 personnes** |
 | --- | --- |
 | 1h | 60€ |
 | 2h | 120€ |

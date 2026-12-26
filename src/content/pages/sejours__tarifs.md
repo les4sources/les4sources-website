@@ -8,7 +8,7 @@ coverAlt: "Tarifs des hébergements et salles"
 
 ## Hébergements 🛏️
 
-| Durée du séjour | [La Chevêche](/sejours/hebergements-yvoir/la-cheveche-gite-8-personnes) · 8 personnes | [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes) · 15 personnes | [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-25-personnes) · 23 personnes |
+| Durée du séjour | [La Chevêche](/sejours/hebergements-yvoir/la-cheveche-gite-8-personnes) · 8 personnes | [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes) · 15 personnes | [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes) · 23 personnes |
 | --- | --- | --- | --- |
 | 1 nuit en semaine | 200 € | 400 € | 650 € |
 | un week-end (2 nuits) | 480 € | 910 € | 1 350 € |
@@ -21,7 +21,7 @@ Charges, nettoyage et taxes compris. À emporter avec toi : draps de lit, essuie
 
 - Draps de lit pour lit simple : 10 €
 - Draps de lit pour lit double : 20 €
-- Une brouette de bûches (Chevêche et Grand-Duc) : 10 €
+- Bûches (Chevêche et Grand-Duc) : une brouette incluse, puis 10 € la brouette
 - Chien : 50 €/séjour et maximum 2 chiens
 
 ### Lits et chambres, avec accès aux espaces partagés 🛌
@@ -33,6 +33,8 @@ Seul·e, en couple, en famille ou en petits groupes, nous t’accueillons **en s
 - \+ de 12 ans : 35 €/nuit
 
 👉 Pour louer un lit ou une chambre, prends contact avec nous à [sejours@les4sources.be](mailto:sejours@les4sources.be).
+
+✍️ Tu viens pour travailler au calme ? La [retraite de travail](/sejours/retraite-de-travail) réunit chambre et bureau au coworking, de 2 à 5 nuits.
 
 ### Pour camper, en van aménagé ou camping-car ⛺️
 
@@ -46,7 +48,7 @@ Seul·e, en couple, en famille ou en petits groupes, nous t’accueillons **en s
 ✔️ Cuisine extérieure
 
 - 7,5 €/nuit/personne
-- Location hamac/tarp/matelas isolant : 10 €
+- Location hamac/tarp/matelas isolant : 10 €/nuit
 
 <!-- column width="50%" -->
 
@@ -99,7 +101,7 @@ Prend les 4 Sources à l’abordage et loue toute l’ancienne ferme !
 
 |  | Lundi | Mardi | Mercr. | Jeudi | Vend. | Samedi | Dimanche |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-25-personnes) + les 2 salles + cuisine pro | 890 € | 890 € | 890 € | 890 € | 1 050 € | 1 050 € | 890 € |
+| [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes) + les 2 salles + cuisine pro | 890 € | 890 € | 890 € | 890 € | 1 050 € | 1 050 € | 890 € |
 
 ### En haute saison 🗓️
 
@@ -107,7 +109,7 @@ Prend les 4 Sources à l’abordage et loue toute l’ancienne ferme !
 
 |  | Lundi | Mardi | Mercr. | Jeudi | Vend. | Samedi | Dimanche |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-25-personnes) + les 2 salles + cuisine pro | 1 010 € | 1 010 € | 1 010 € | 1 010 € | 1 220 € | 1 220 € | 1 010 € |
+| [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes) + les 2 salles + cuisine pro | 1 010 € | 1 010 € | 1 010 € | 1 010 € | 1 220 € | 1 220 € | 1 010 € |
 
 - Hébergements accessibles du jour d’arrivée à 13h au dernier jour à 11h (18h le dimanche)
 - Salles et cuisine accessibles du jour d’arrivée à 8h au dernier jour à 17h
@@ -117,4 +119,6 @@ Prend les 4 Sources à l’abordage et loue toute l’ancienne ferme !
 ## Autres tarifs 💶
 
 - [Chaque page d’activité](/activites) comprend le **tarif de l’activité** en question
-- Tu recevras les tarifs de **la boulangerie** lors de la confirmation de ton séjour
+- Le [coworking](/coworking) se paie à la journée ou en pack, dès 15 € la journée
+- Tu veux offrir un séjour, une nuit au bivouac ou une activité ? Découvre [nos bons cadeaux](/bons-cadeaux), dès 20 €
+- Tu organises un stage ? Des exemples de prix par participant·e sur [Organise ton stage aux 4 Sources](/organiser-un-stage)

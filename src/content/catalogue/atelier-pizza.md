@@ -14,6 +14,8 @@ properties:
   Sur la page d'accueil: "false"
 pole: "production"
 maxParticipants: 15
+# Suspendu le 2026-11-30 (ateliers pain/pizza et Pizza Parties privées arrêtés) : retirer « archived » et décommenter la réservation pour réactiver.
+archived: true
 ---
 
 Tu as toujours rêvé d’être un·e pizzaiolo hors pair, qui parcourt le monde entier pour montrer son talent ? Non ? Alors simplement apprendre à confectionner des vraies bonnes pizzas ? Oui ? Alors…

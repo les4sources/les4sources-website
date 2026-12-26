@@ -5,6 +5,8 @@
  * l'IntersectionObserver ; sans JavaScript, la liste reste une liste de liens.
  * Sous 1024 px, elle disparaît : la page est déjà en une seule colonne.
  */
+import { pick } from "@lib/i18n";
+
 export interface TocItem {
   label: string;
   href: string;
@@ -15,7 +17,8 @@ interface Props {
   title?: string;
 }
 
-const { items, title = "Sommaire" } = Astro.props;
+const defaultTitle = pick(Astro.locals.locale, { fr: "Sommaire", nl: "Inhoud", en: "Contents" });
+const { items, title = defaultTitle } = Astro.props;
 ---
 
 <nav class="sticky top-24 hidden lg:block" aria-label={title} data-toc>

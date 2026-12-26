@@ -1,0 +1,19 @@
+---
+/**
+ * Toutes les pages en néerlandais (/nl, /nl/…). La liste des pages et la
+ * vue de chacune viennent de src/lib/localized-routes.ts ; les vues sont
+ * celles des pages françaises (src/views/).
+ */
+import type { AstroComponentFactory } from "astro/runtime/server/index.js";
+import type { GetStaticPaths } from "astro";
+import { localizedRoutes } from "@lib/localized-routes";
+
+export const getStaticPaths = (() => localizedRoutes("nl")) satisfies GetStaticPaths;
+
+const VIEWS = import.meta.glob<{ default: AstroComponentFactory }>("../../views/*.astro", { eager: true });
+const { view, props } = Astro.props as { view: string; props: Record<string, unknown> };
+const View = VIEWS[`../../views/${view}.astro`]?.default;
+if (!View) throw new Error(`[i18n] vue introuvable : src/views/${view}.astro`);
+---
+
+<View {...props} />

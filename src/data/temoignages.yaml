@@ -1,20 +1,33 @@
-# Témoignages publiés dans la newsletter des 4 Sources (Listmonk, liste 1).
-# Texte et signature recopiés À L'IDENTIQUE de la campagne d'origine : on ne
-# reformule pas, on ne complète pas un prénom. `campaign` est l'id Listmonk de
-# la première newsletter qui l'a publié, pour retrouver la source.
+# Témoignages publiés dans la newsletter des 4 Sources (Listmonk, liste 1) ou
+# recopiés du livre d’or des 4 Sources. Texte et signature À L’IDENTIQUE de la
+# source : on ne reformule pas, on ne complète pas un prénom. `newsletter.campaign`
+# est l’id Listmonk de la première newsletter qui l’a publié ; `livreDor` dit
+# qu’il vient du livre d’or (avec `year` quand la page porte une date). Sans
+# signature dans le livre d’or, `author` est omis et la carte affiche « Anonyme ».
+# `lang` = la langue d’origine quand ce n’est pas le français : la citation
+# reste alors en VO partout (pas de traduction).
 #
 # `pages` = les legacyPath où le témoignage s'affiche ; `home` = il fait partie
 # de la sélection de la page d'accueil.
+#
+# `quote_nl` / `quote_en` = traduction de la citation (NL de Flandre, EN
+# britannique), affichée sur les pages néerlandaises et anglaises ;
+# la signature reste celle d'origine.
 
 - id: olivier-focus-jardin-foret
   quote: "La semaine avec Semisto aux 4 Sources est riche en informations, partage de savoirs et d’expériences. Le travail que j’ai réalisé sur mon projet, accompagné des formateurs, m’a permis de revenir avec un plan relativement défini que j’ai de suite partagé avec ma famille. Convaincus, nous avons démarré la transformation avant l’hiver."
+  quote_nl: "De week met Semisto bij Les 4 Sources zit vol informatie en het delen van kennis en ervaringen. Het werk dat ik met de begeleiding van de opleiders aan mijn project heb gedaan, liet me terugkeren met een vrij duidelijk plan, dat ik meteen met mijn gezin heb gedeeld. Overtuigd zijn we nog voor de winter met de omvorming begonnen."
+  quote_en: "The week with Semisto at Les 4 Sources is rich in information and in sharing knowledge and experience. The work I did on my project, with the trainers alongside me, meant I came back with a fairly clear plan, which I shared with my family straight away. Convinced, we started the transformation before winter."
   author: "Olivier"
   newsletter: { campaign: 3, month: "2026-02" }
   pages:
     - /projets/semisto
+    - /organiser-un-stage
 
 - id: anso-jo-halte-balade
   quote: "Merci pour ce lieu magique qui nous permet une douce halte sur notre balade !"
+  quote_nl: "Bedankt voor deze magische plek, waar we tijdens onze wandeling even zalig konden halt houden!"
+  quote_en: "Thank you for this magical place, which gave us a gentle stop on our walk!"
   author: "AnSo & Jo"
   newsletter: { campaign: 6, month: "2026-03" }
   home: true
@@ -24,14 +37,19 @@
 
 - id: delphine-groupe-formation
   quote: "Un moment magique pour tout le groupe de notre formation. Merci d'avoir pensé et concrétisé ce lieu qui était en résonance avec nos valeurs profondes."
+  quote_nl: "Een magisch moment voor de hele groep van onze opleiding. Bedankt om deze plek te bedenken en waar te maken, een plek die resoneerde met onze diepste waarden."
+  quote_en: "A magical time for our whole training group. Thank you for dreaming up and creating this place, which resonated with our deepest values."
   author: "Delphine & co"
   newsletter: { campaign: 7, month: "2026-04" }
   pages:
     - /sejours/mises-au-vert
     - /sejours/salles
+    - /organiser-un-stage
 
 - id: madeleine-logement-groupe
   quote: "Très chouette logement pour un groupe, propre, avec de l'espace pour que chacun s'y sente bien, mais aussi de beaux espaces pour se réunir tous ensemble. N'hésitez pas, allez-y !"
+  quote_nl: "Heel fijn verblijf voor een groep: proper, met ruimte zodat iedereen zich er goed voelt, maar ook met mooie ruimtes om allemaal samen te komen. Niet twijfelen, gewoon gaan!"
+  quote_en: "A really lovely place for a group: clean, with room for everyone to feel at ease, and lovely spaces to get together as well. Don't hesitate, go for it!"
   author: "Madeleine"
   newsletter: { campaign: 14, month: "2026-06" }
   home: true
@@ -41,6 +59,8 @@
 
 - id: team-odoo-anes
   quote: "Merci pour l'accueil chaleureux et la découverte de ce cadre magnifique ! Nous voilà ressourcés grâce à tout l'amour que les ânes ont à offrir ! Nous reviendrons !"
+  quote_nl: "Bedankt voor het warme onthaal en voor de ontdekking van deze prachtige omgeving! We zijn helemaal opgeladen dankzij alle liefde die de ezels te bieden hebben! We komen terug!"
+  quote_en: "Thank you for the warm welcome and for letting us discover this beautiful setting! We're recharged thanks to all the love the donkeys have to give! We'll be back!"
   author: "La team Odoo"
   newsletter: { campaign: 18, month: "2026-07" }
   home: true
@@ -51,16 +71,73 @@
 
 - id: martine-atelier-pizza
   quote: "Très belle matinée au vert avec l'équipe Brabant Hesbaye de la Fondation Rurale de Wallonie. Très contents d'avoir fait ensemble l'atelier Pizza !"
+  quote_nl: "Heel mooie ochtend in het groen met het team Brabant Hesbaye van de Fondation Rurale de Wallonie. Heel blij dat we samen de pizzaworkshop hebben gedaan!"
+  quote_en: "A lovely morning in the countryside with the Brabant Hesbaye team from the Fondation Rurale de Wallonie. Very happy to have done the pizza workshop together!"
   author: "Martine"
   newsletter: { campaign: 26, month: "2026-09" }
+  # Ateliers pizza suspendus le 2026-11-30 : remettre /un-team-building-aux-4-sources et /sejours/mises-au-vert pour réactiver.
   pages:
-    - /un-team-building-aux-4-sources
-    - /sejours/mises-au-vert
     - /catalogue/atelier-pizza
 
 - id: institut-sainte-marie-huy
   quote: "Un tout grand merci pour l'accueil dans ce lieu incroyable. Merci d'avoir accueilli nos 18 ados. Ils repartent ressourcés et plus curieux qu'avant leur arrivée."
+  quote_nl: "Heel erg bedankt voor het onthaal op deze ongelooflijke plek. Bedankt om onze 18 tieners te ontvangen. Ze vertrekken opgeladen en nieuwsgieriger dan bij hun aankomst."
+  quote_en: "A huge thank you for welcoming us to this incredible place. Thank you for hosting our 18 teenagers. They are leaving recharged and more curious than when they arrived."
   author: "Amélie, Marie-Line et Aurélie, pour l'Institut Sainte-Marie Huy"
   newsletter: { campaign: 28, month: "2026-10" }
   pages:
     - /sejours/retraites-scolaires
+
+# — Livre d’or (recopiés par Michael le 2026-12-04) —
+
+- id: lila-molly-dave-balade
+  quote: "What a beautiful surprise on our hike today. We love this place. Merci beaucoup pour l’endroit fantastique."
+  lang: en
+  author: "Lila, Molly & Dave from USA"
+  livreDor: {}
+  pages:
+    - /carte-de-balades-vallee-du-bocq
+
+- id: charles-hadrien-moto
+  quote: "Lors d’une balade à moto, nous avons été agréablement surpris de tomber par pur hasard dans cet endroit improbable. La confiance est de mise. Quel beau cadeau que vous nous faites là ! Hâte de repasser en compagnie du soleil."
+  quote_nl: "Tijdens een motorrit waren we aangenaam verrast om puur toevallig op deze onwaarschijnlijke plek te belanden. Hier heerst vertrouwen. Wat een mooi cadeau geven jullie ons! We kijken ernaar uit om terug te komen, samen met de zon."
+  quote_en: "On a motorbike ride, we were pleasantly surprised to stumble, purely by chance, upon this unlikely place. Trust is the rule here. What a lovely gift you're giving us! We can't wait to come back, with the sun this time."
+  author: "Charles et Hadrien"
+  livreDor: {}
+  pages:
+    - /le-bar-des-4-sources
+
+- id: jj-halte-bar
+  quote: "Ne pas faire de halte dans ce coin charmant et bucolique relève du sacrilège. Très belle initiative que ce Bar des 4 Sources !"
+  quote_nl: "Geen halt houden in dit charmante, landelijke hoekje grenst aan heiligschennis. Wat een mooi initiatief, deze Bar des 4 Sources!"
+  quote_en: "Not stopping in this charming, bucolic spot would be nothing short of sacrilege. What a lovely idea, this Bar des 4 Sources!"
+  author: "JJ & co"
+  livreDor: {}
+  pages:
+    - /le-bar-des-4-sources
+
+- id: lama-anonyme
+  quote: "Le lama est très sympathique. Bel endroit, nous reviendrons."
+  quote_nl: "De lama is heel vriendelijk. Mooie plek, we komen terug."
+  quote_en: "The llama is very friendly. Lovely place, we'll be back."
+  livreDor: {}
+  pages:
+    - /a-propos/les-animaux-des-4-sources
+
+- id: team-ride-chantiers
+  quote: "Un vrai petit coin de paradis en pleine nature. Merci pour votre accueil, merci pour les échanges pendant les chantiers. Merci de nous avoir permis de faire une vraie soirée pyjama en haut et de profiter de cette belle terrasse. À bientôt !"
+  quote_nl: "Een echt klein paradijsje midden in de natuur. Bedankt voor het onthaal en voor de uitwisselingen tijdens de werkdagen. Bedankt dat we boven een echte pyjamaparty mochten houden en van dat mooie terras konden genieten. Tot snel!"
+  quote_en: "A real little corner of paradise in the middle of nature. Thank you for the welcome, and for the conversations during the work days. Thank you for letting us have a proper pyjama party upstairs and enjoy that lovely terrace. See you soon!"
+  author: "La team RIDE"
+  livreDor: { year: 2024 }
+  pages:
+    - /catalogue/chantier-participatif
+
+- id: sophie-leo-projet
+  quote: "Merci pour cette belle découverte. Nous avons adoré ce lieu et tout votre projet. Nous reviendrons très certainement. Nous vous souhaitons beaucoup de succès et de courage pour la suite. À la prochaine !"
+  quote_nl: "Bedankt voor deze mooie ontdekking. We waren weg van deze plek en van jullie hele project. We komen zeker terug. We wensen jullie veel succes en moed voor wat komt. Tot de volgende keer!"
+  quote_en: "Thank you for this lovely discovery. We loved this place and your whole project. We'll definitely be back. We wish you every success and lots of courage for what comes next. Until next time!"
+  author: "Sophie et Léo"
+  livreDor: {}
+  pages:
+    - /a-propos/notre-projet

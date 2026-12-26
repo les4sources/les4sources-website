@@ -131,23 +131,93 @@ const hebergements = defineCollection({
 });
 
 /**
- * 7. Témoignages repris des newsletters (src/data/temoignages.yaml). Texte et
- * signature à l'identique de la campagne d'origine ; `pages` dit où chacun
+ * 7. Témoignages repris des newsletters et du livre d'or (src/data/temoignages.yaml).
+ * Texte et signature à l'identique de la source ; `pages` dit où chacun
  * s'affiche (des legacyPath), `home` s'il fait partie de la sélection d'accueil.
  */
 const temoignages = defineCollection({
   loader: file("src/data/temoignages.yaml"),
-  schema: z.object({
-    quote: z.string().min(1),
-    author: z.string().min(1),
-    newsletter: z.object({
-      /** Id Listmonk de la campagne qui l'a publié en premier. */
-      campaign: z.number().int(),
-      month: z.string().regex(/^\d{4}-\d{2}$/),
-    }),
-    pages: z.array(z.string().startsWith("/")).default([]),
-    home: z.boolean().default(false),
-  }),
+  schema: z
+    .object({
+      quote: z.string().min(1),
+      /** Langue dans laquelle la citation a été écrite (gardée en VO). */
+      lang: z.enum(["fr", "nl", "en"]).default("fr"),
+      /** Traductions de la citation (NL de Flandre, EN britannique) ; à défaut, le texte d'origine. */
+      quote_nl: z.string().min(1).optional(),
+      quote_en: z.string().min(1).optional(),
+      /** Signature ; absente quand le livre d'or n'en porte pas (affichée « Anonyme »). */
+      author: z.string().min(1).optional(),
+      newsletter: z
+        .object({
+          /** Id Listmonk de la campagne qui l'a publié en premier. */
+          campaign: z.number().int(),
+          month: z.string().regex(/^\d{4}-\d{2}$/),
+        })
+        .optional(),
+      /** Recopié du livre d'or des 4 Sources ; `year` quand la page la porte. */
+      livreDor: z.object({ year: z.number().int().optional() }).optional(),
+      pages: z.array(z.string().startsWith("/")).default([]),
+      home: z.boolean().default(false),
+    })
+    .refine((t) => t.newsletter || t.livreDor, { message: "source requise : newsletter ou livreDor" }),
 });
 
-export const collections = { pages, evenements, catalogue, collectif, projets, hebergements, temoignages };
+/**
+ * 8. Traductions (NL, EN) — demande de Michael, 2026-11-30.
+ *
+ * Une traduction vit dans `src/translations/<langue>/<collection>/`, au MÊME
+ * chemin relatif que sa page française : c'est ce chemin (l'id) qui les relie.
+ * Elle ne porte que ce qui se traduit ; tout le reste (photo, dates, pôle,
+ * capacité, ordre…) vient de la page française au build (src/lib/translations.ts).
+ *
+ * `source` est l'empreinte du texte français traduit : quand le français
+ * change, `seo:check` signale la traduction comme périmée (sans faire échouer
+ * le build — E publie le français sans attendre les traductions).
+ *
+ * Ce dossier est hors de `src/content/` : le MCP d'édition de E (mcp-contenu/)
+ * n'y voit rien et continue de n'écrire que le français.
+ */
+const TRANSLATABLE_COLLECTIONS = ["pages", "evenements", "catalogue", "collectif", "projets", "hebergements"] as const;
+
+function translationCollection(locale: "nl" | "en", name: (typeof TRANSLATABLE_COLLECTIONS)[number]) {
+  return defineCollection({
+    loader: glob({ pattern: "**/*.{md,mdx}", base: `./src/translations/${locale}/${name}` }),
+    schema: z.object({
+      title: z.string(),
+      seoTitle: z.string().optional(),
+      description: z.string(),
+      /** Adresse traduite, toujours sous /<langue>/ (ex. "/en/stays/rates"). */
+      legacyPath: z.string().regex(new RegExp(`^/${locale}(/[a-z0-9]+(-[a-z0-9]+)*)+$`)),
+      /** Empreinte du français traduit (src/lib/translations.ts, `sourceHash`). */
+      source: z.string(),
+      coverAlt: z.string().optional(),
+      properties: z.record(z.string(), z.string()).optional(),
+      embeds: z.array(embed).optional(),
+      priceText: z.string().optional(),
+      duration: z.string().optional(),
+      location: z.string().optional(),
+      category: z.string().optional(),
+      registrationLabel: z.string().optional(),
+      bookingLabel: z.string().optional(),
+      name: z.string().optional(),
+      role: z.string().optional(),
+    }),
+  });
+}
+
+const translations = Object.fromEntries(
+  (["nl", "en"] as const).flatMap((locale) =>
+    TRANSLATABLE_COLLECTIONS.map((name) => [`${name}_${locale}`, translationCollection(locale, name)]),
+  ),
+) as Record<`${(typeof TRANSLATABLE_COLLECTIONS)[number]}_${"nl" | "en"}`, ReturnType<typeof translationCollection>>;
+
+export const collections = {
+  pages,
+  evenements,
+  catalogue,
+  collectif,
+  projets,
+  hebergements,
+  temoignages,
+  ...translations,
+};

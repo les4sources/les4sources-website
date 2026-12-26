@@ -18,12 +18,52 @@ import { Image } from "astro:assets";
 import Logo from "@components/ds/Logo.astro";
 import PoleIcon from "@components/ds/PoleIcon.astro";
 import { footerGroups, socials } from "@lib/nav";
-import { POLES, POLE_STRIP } from "@lib/poles";
+import { POLES, POLE_STRIP, poleCategory } from "@lib/poles";
+import { pick } from "@lib/i18n";
+import { localize, routeMap } from "@lib/translations";
 import { site } from "@lib/site";
 import fondationCyrys from "@assets/brand/partenaires/fondation-cyrys.png";
 import wallonieRelance from "@assets/brand/partenaires/wallonie-relance.png";
 
-const groups = footerGroups();
+const locale = Astro.locals.locale;
+const routes = await routeMap();
+const href = (p: string) => localize(routes, p, locale);
+const groups = footerGroups(locale, routes);
+const t = pick(locale, {
+  fr: {
+    tagline: "Lieu d’activités, de nature et de vie collective.",
+    country: "Belgique",
+    bookings: "réservations",
+    support: "Avec le soutien de la Région wallonne et de la Fondation Cyrys",
+    licence: "Site et photos sous",
+    licenceLink: "licence Creative Commons BY-NC-SA 4.0",
+    terms: "Conditions générales",
+    rules: "Règles du lieu",
+    credit: "Site web propulsé par",
+  },
+  nl: {
+    tagline: "Plek voor activiteiten, natuur en samenleven.",
+    country: "België",
+    bookings: "reservaties",
+    support: "Met de steun van het Waals Gewest en de Fondation Cyrys",
+    licence: "Website en foto’s onder",
+    licenceLink: "Creative Commons BY-NC-SA 4.0-licentie",
+    terms: "Algemene voorwaarden",
+    rules: "Huisregels",
+    credit: "Website gemaakt door",
+  },
+  en: {
+    tagline: "A place for activities, nature and community living.",
+    country: "Belgium",
+    bookings: "bookings",
+    support: "With the support of the Walloon Region and the Fondation Cyrys",
+    licence: "Website and photos under a",
+    licenceLink: "Creative Commons BY-NC-SA 4.0 licence",
+    terms: "Terms and conditions",
+    rules: "House rules",
+    credit: "Website powered by",
+  },
+});
 const socialLinks = socials();
 const { streetAddress, postalCode, locality } = site.address;
 const year = new Date().getFullYear();
@@ -42,8 +82,8 @@ const SOCIAL_ICON: Record<string, string> = {
   <div class="l4s-footer-inner">
     <div class="l4s-footer-grid">
       <div class="l4s-footer-brand">
-        <Logo href="/" variant="white" size="lg" class="l4s-footer-logo" />
-        <p class="l4s-footer-tagline">Lieu d’activités, de nature et de vie collective.</p>
+        <Logo href={href("/")} variant="white" size="lg" class="l4s-footer-logo" />
+        <p class="l4s-footer-tagline">{t.tagline}</p>
 
         {/* Les sept pôles. Au survol, le picto s'allume dans la couleur de son
             pôle, son nom apparaît au-dessus, ses deux voisins prennent leur
@@ -52,14 +92,15 @@ const SOCIAL_ICON: Record<string, string> = {
           {
             POLE_STRIP.map((slug) => {
               const p = POLES[slug];
+              const name = poleCategory(slug, locale);
               const onPole = p.lightOnSolid ? "var(--color-teal)" : "var(--color-white)";
               return (
-                <li class="l4s-pole" style={`--pole:var(${p.vars.color});--on-pole:${onPole}`} title={p.category}>
+                <li class="l4s-pole" style={`--pole:var(${p.vars.color});--on-pole:${onPole}`} title={name}>
                   <span class="l4s-pole-name" aria-hidden="true">
-                    {p.category}
+                    {name}
                   </span>
                   <PoleIcon pole={slug} class="h-7" />
-                  <span class="sr-only">{p.category}</span>
+                  <span class="sr-only">{name}</span>
                 </li>
               );
             })
@@ -68,11 +109,11 @@ const SOCIAL_ICON: Record<string, string> = {
 
         <address class="l4s-footer-nap">
           <span>{streetAddress}</span>
-          <span>{postalCode} {locality}, Belgique</span>
+          <span>{postalCode} {locality}, {t.country}</span>
           <a href={`mailto:${site.email}`}>{site.email}</a>
           <span class="l4s-footer-phone">
             <a href={telHref}>{site.phone}</a>
-            <span class="l4s-footer-badge">réservations</span>
+            <span class="l4s-footer-badge">{t.bookings}</span>
           </span>
         </address>
 
@@ -115,7 +156,7 @@ const SOCIAL_ICON: Record<string, string> = {
       }
 
       <div class="l4s-footer-support">
-        <p>Avec le soutien de la Région wallonne et de la Fondation Cyrys</p>
+        <p>{t.support}</p>
         <ul>
           <li><Image src={wallonieRelance} alt="Wallonie Relance" width={192} /></li>
           <li><Image src={fondationCyrys} alt="Fondation Cyrys" width={192} /></li>
@@ -125,16 +166,14 @@ const SOCIAL_ICON: Record<string, string> = {
 
     <div class="l4s-footer-bottom">
       <p>
-        © {year} {site.name} · Site et photos sous <a href={site.licence.url} rel="noopener"
-          >licence Creative Commons BY-NC-SA 4.0</a
-        >.
+        © {year} {site.name} · {t.licence} <a href={site.licence.url} rel="noopener">{t.licenceLink}</a>.
       </p>
       <ul>
-        <li><a href="/sejours/conditions">Conditions générales</a></li>
-        <li><a href="/sejours/regles-du-lieu">Règles du lieu</a></li>
+        <li><a href={href("/sejours/conditions")}>{t.terms}</a></li>
+        <li><a href={href("/sejours/regles-du-lieu")}>{t.rules}</a></li>
       </ul>
       <p class="l4s-footer-credit">
-        Site web propulsé par <a href="https://supergenial.be" rel="noopener">Super Génial</a>
+        {t.credit} <a href="https://supergenial.be" rel="noopener">Super Génial</a>
       </p>
     </div>
   </div>

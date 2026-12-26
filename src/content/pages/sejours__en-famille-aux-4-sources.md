@@ -50,6 +50,6 @@ Les cuisines des gîtes n’étant pas très grandes, la cuisine professionnelle
 
 ## Des ateliers à faire en famille ou entre amis 🎒
 
-Pizza ou camembert party, ateliers cuisine, fabrication d’allume-feux ou de bombes à graines, visite de la micro-ferme, grimpe dans les arbres, disc-golf, bain d’ânes… Chaque activité s’organise sur demande, en saison ou est toujours disponible.
+Ateliers cuisine, fabrication d’allume-feux ou de bombes à graines, visite de la micro-ferme, grimpe dans les arbres, disc-golf, bain d’ânes… Chaque activité s’organise sur demande, en saison ou est toujours disponible.
 
 <a class="button" href="/catalogue">Le catalogue des activités</a>

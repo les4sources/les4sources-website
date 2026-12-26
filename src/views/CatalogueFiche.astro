@@ -1,0 +1,277 @@
+---
+import { displayDescription, seoDescription } from "@lib/text";
+import { activityByPath } from "@components/home/events";
+import { claudyImage } from "@lib/remote-image";
+import { getCollection, getEntry, render } from "astro:content";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import CardGrid, { type CardItem } from "@components/ui/CardGrid.astro";
+import Facts from "@components/ui/Facts.astro";
+import PageHero from "@components/ui/PageHero.astro";
+import Prose from "@components/ui/Prose.astro";
+import Button from "@components/ds/Button.astro";
+import Section from "@components/ds/Section.astro";
+import Temoignages from "@components/ui/Temoignages.astro";
+import { siteData } from "@lib/data";
+import { experienceText, durationLabel, priceLabel } from "@lib/catalogue";
+import { fill, pick } from "@lib/i18n";
+import { isPole } from "@lib/poles";
+import { breadcrumbs } from "@lib/seo";
+import { site } from "@lib/site";
+import { localize, routeMap } from "@lib/translations";
+import type { MergedExperience } from "@lib/claudy";
+
+/**
+ * Fiche d'activité, dans n'importe quelle langue — Claudy fait foi, la fiche
+ * migrée sert de repli. En NL/EN, la fiche n'existe que si sa fiche migrée est
+ * traduite (src/lib/localized/catalogue.ts) : titre, description et texte sont
+ * ceux de la traduction ; durée, tarif et taille de groupe viennent de Claudy.
+ */
+interface Props {
+  experience: MergedExperience;
+}
+
+const { experience } = Astro.props;
+const locale = Astro.locals.locale;
+const routes = await routeMap();
+const href = (frPath: string) => localize(routes, frPath, locale);
+const text = (await experienceText(experience, locale))!;
+const fr = locale === "fr";
+
+const t = pick(locale, {
+  fr: {
+    home: "Accueil",
+    catalogue: "Le catalogue",
+    duration: "Durée",
+    participants: "Participants",
+    price: "Tarif",
+    forWhom: "Pour qui",
+    type: "Type",
+    range: "de {min} à {max} personnes",
+    upTo: "jusqu'à {max} personnes",
+    from: "à partir de {min} personnes",
+    fallback: "{title} — une activité proposée aux 4 Sources, à Yvoir.",
+    book: "Réserver cette activité",
+    write: "Nous écrire pour réserver",
+    related: "D'autres activités du même pôle 🎒",
+  },
+  nl: {
+    home: "Home",
+    catalogue: "De catalogus",
+    duration: "Duur",
+    participants: "Deelnemers",
+    price: "Prijs",
+    forWhom: "Voor wie",
+    type: "Type",
+    range: "van {min} tot {max} personen",
+    upTo: "tot {max} personen",
+    from: "vanaf {min} personen",
+    fallback: "{title} — een activiteit bij Les 4 Sources in Yvoir.",
+    book: "Deze activiteit reserveren",
+    write: "Schrijf ons om te reserveren",
+    related: "Andere activiteiten van dezelfde pool 🎒",
+  },
+  en: {
+    home: "Home",
+    catalogue: "The catalogue",
+    duration: "Duration",
+    participants: "Participants",
+    price: "Price",
+    forWhom: "Who for",
+    type: "Type",
+    range: "from {min} to {max} people",
+    upTo: "up to {max} people",
+    from: "from {min} people",
+    fallback: "{title} — an activity offered at Les 4 Sources in Yvoir.",
+    book: "Book this activity",
+    write: "Write to us to book",
+    related: "Other activities from the same pole 🎒",
+  },
+});
+
+/** Les valeurs Notion « Type » et « Public(s)-cible(s) » des fiches migrées, traduites (inconnue : telle quelle). */
+const NOTION_LABELS: Record<string, { nl: string; en: string }> = {
+  "Toujours disponible": { nl: "Altijd beschikbaar", en: "Always available" },
+  "Sur demande": { nl: "Op aanvraag", en: "On request" },
+  "En saison": { nl: "In het seizoen", en: "Seasonal" },
+  Familles: { nl: "Gezinnen", en: "Families" },
+  "Groupes d’amis": { nl: "Vriendengroepen", en: "Groups of friends" },
+  "Groupes de jeunes": { nl: "Jeugdgroepen", en: "Youth groups" },
+  "Collectifs/Assoc'": { nl: "Collectieven en verenigingen", en: "Collectives and associations" },
+  "Team building": { nl: "Teambuilding", en: "Team building" },
+  "Mises au vert": { nl: "Teamdagen in het groen", en: "Away days" },
+  Collègues: { nl: "Collega’s", en: "Colleagues" },
+};
+const notion = (value: string | undefined): string | undefined =>
+  !value || locale === "fr"
+    ? value
+    : value
+        .split(",")
+        .map((s) => s.trim())
+        .map((s) => NOTION_LABELS[s]?.[locale] ?? s)
+        .join(", ");
+
+/**
+ * Fiches retirées (statut « Indisponible ») : l'URL reste servie — c'est un
+ * contrat —, mais hors index. Quand une fiche active la remplace, elle devient
+ * la canonique : les moteurs reportent sur elle ce que l'ancienne avait acquis.
+ */
+const SUCCESSORS: Record<string, string> = {
+  chantier: "/catalogue/chantier-participatif",
+  "cration-de-bombes-graines": "/catalogue/fabrication-de-bombes-graines",
+  "balade-avec-un-ane": "/catalogue/temps-avec-le-troupeau-d-anes",
+};
+
+// En NL/EN, la fiche migrée est sa traduction (données françaises recouvertes, corps traduit).
+const legacy = fr
+  ? experience.legacyId
+    ? await getEntry("catalogue", experience.legacyId)
+    : undefined
+  : text.translation?.entry;
+const rendered = legacy ? await render(legacy) : undefined;
+const Content = rendered?.Content;
+const props: Record<string, string> = legacy?.data.properties ?? {};
+
+const participants =
+  experience.minParticipants && experience.maxParticipants
+    ? fill(t.range, { min: experience.minParticipants, max: experience.maxParticipants })
+    : experience.maxParticipants
+      ? fill(t.upTo, { max: experience.maxParticipants })
+      : experience.minParticipants
+        ? fill(t.from, { min: experience.minParticipants })
+        : undefined;
+
+const facts = [
+  { label: t.duration, value: durationLabel(experience.duration ?? props["Durée"], locale) },
+  { label: t.participants, value: participants },
+  { label: t.price, value: priceLabel(experience.priceText, locale) ?? props["Tarif"] },
+  { label: t.forWhom, value: notion(props["Public(s)-cible(s)"]) },
+  { label: t.type, value: notion(props["Type"]) },
+];
+
+const fallback = fill(t.fallback, { title: text.title });
+const description =
+  experience.source === "claudy" && !text.translation
+    ? seoDescription(text.description || fallback)
+    : text.description || fallback;
+
+// Le texte venu de Claudy est en français : une fiche traduite rend sa traduction.
+const html = fr ? experience.descriptionHtml : undefined;
+const bookingLabel = experience.bookingLabel
+  ? fr
+    ? experience.bookingLabel
+    : (text.translation?.entry.data.bookingLabel ?? experience.bookingLabel)
+  : t.book;
+
+// L'image publiée dans Claudy l'emporte, rapatriée au build ; sinon la couverture migrée.
+const remoteHero =
+  experience.source === "claudy"
+    ? await claudyImage(experience.image?.url, [640, 960, 1440, 1920], experience.image?.alt)
+    : undefined;
+
+// Les autres activités du même pôle : la suite naturelle de la visite.
+const { experiences } = await siteData();
+const legacyCatalogue = await getCollection("catalogue");
+const coverById = new Map(legacyCatalogue.map((e) => [e.id, e.data.cover]));
+const relatedTexts = (
+  await Promise.all(
+    experiences
+      .filter(
+        (x) =>
+          x.archived !== true &&
+          x.path !== experience.path &&
+          Boolean(experience.pole) &&
+          x.pole === experience.pole,
+      )
+      .map(async (x) => ({ x, text: await experienceText(x, locale) })),
+  )
+)
+  .filter((r): r is { x: MergedExperience; text: NonNullable<typeof r.text> } => Boolean(r.text))
+  .sort((a, b) => a.text.title.localeCompare(b.text.title, locale))
+  .slice(0, 3);
+const relatedItems: CardItem[] = await Promise.all(
+  relatedTexts.map(async ({ x, text: rt }) => ({
+    title: rt.title,
+    href: rt.href,
+    description: displayDescription(rt.description, rt.generatedDescription),
+    eyebrow: durationLabel(x.duration, locale),
+    icon: x.icon,
+    pole: x.pole,
+    image: (await activityByPath(x.path))?.cover ?? (x.legacyId ? coverById.get(x.legacyId) : undefined),
+  })),
+);
+
+const siteUrl = (Astro.site ?? new URL(site.url)).href.replace(/\/$/, "");
+const url = `${siteUrl}${text.href}`;
+const jsonld = [
+  breadcrumbs([
+    { name: t.home, url: `${siteUrl}${fr ? "/" : href("/")}` },
+    { name: t.catalogue, url: `${siteUrl}${href("/catalogue")}` },
+    { name: text.title, url },
+  ]),
+];
+const successor = SUCCESSORS[experience.slug];
+---
+
+<BaseLayout
+  title={text.seoTitle ?? text.title}
+  description={description}
+  noindex={experience.archived === true}
+  canonicalPath={experience.archived === true && successor ? href(successor) : undefined}
+  jsonld={jsonld}
+>
+  <PageHero
+    title={text.title}
+    lead={displayDescription(text.description, text.generatedDescription)}
+    cover={remoteHero ? undefined : legacy?.data.cover}
+    coverAlt={legacy?.data.coverAlt ?? text.title}
+    remoteCover={remoteHero}
+    pole={isPole(experience.pole) ? experience.pole : undefined}
+    crumbs={[
+      { label: t.home, href: href("/") },
+      { label: t.catalogue, href: href("/catalogue") },
+      { label: text.title },
+    ]}
+  />
+
+  <Section class="pt-10">
+    <Facts items={facts} />
+
+    {
+      /* Un appel à l'action au-dessus du texte dans tous les cas : la réservation
+         en ligne quand Claudy la propose, sinon l'e-mail du lieu (celui que le
+         texte des fiches donne déjà), avec l'activité en objet. */
+      experience.bookingUrl ? (
+        <p class="mt-7">
+          <Button href={experience.bookingUrl} rel="noopener" size="lg">
+            {bookingLabel}
+          </Button>
+        </p>
+      ) : (
+        <p class="mt-7">
+          <Button
+            href={`mailto:${site.email}?subject=${encodeURIComponent(text.title)}`}
+            variant="secondary"
+            size="lg"
+          >
+            {t.write}
+          </Button>
+        </p>
+      )
+    }
+
+    {/* Le texte venu de Claudy est brut (sans paragraphes) : colonne de lecture. */}
+    <Prose class="mt-9" width={html ? "prose" : "full"}>
+      {html ? <Fragment set:html={html} /> : Content ? <Content /> : null}
+    </Prose>
+  </Section>
+
+  <Temoignages path={experience.path} surface="transparent" />
+
+  {
+    relatedItems.length > 0 && (
+      <Section title={t.related} surface="subtle">
+        <CardGrid items={relatedItems} poleHeader />
+      </Section>
+    )
+  }
+</BaseLayout>

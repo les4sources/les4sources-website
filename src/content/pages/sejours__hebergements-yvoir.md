@@ -23,7 +23,7 @@ coverAlt: "L’ancienne ferme d’Ahinvaux, où se trouvent les gîtes"
 
 ![La Hulotte, gîte pour 15 personnes](../../assets/migration/shared/b1dc51d286e7-981dc533-fce0-417b-9f7c-ffd762e22873.png)
 
-## [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes)
+## [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes)
 
 - Accueille jusqu’à **15 personnes**
 - Aux 1er et 2e étages
@@ -34,7 +34,7 @@ coverAlt: "L’ancienne ferme d’Ahinvaux, où se trouvent les gîtes"
 
 Chaque gîte est indépendant et a sa propre porte d’entrée. La porte d’accès au bâtiment est commune.
 
-## [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-25-personnes)
+## [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes)
 
 🪄 *La Chevêche + La Hulotte = Le Grand-Duc*
 
@@ -69,3 +69,5 @@ C’est aussi l’occasion d’inviter ses amis et sa famille à participer à [
 
 ![Un mariage aux 4 Sources](../../assets/migration/sejours__hebergements-yvoir/08-20250726_134302_9770D844.jpg)
 *Un mariage aux 4 Sources*
+
+🎁 **Tu veux l’offrir ?** Une nuit ou un séjour dans nos gîtes s’offre avec [un bon cadeau](/bons-cadeaux), dès 20 €, valable 2 ans.

@@ -1,158 +1,240 @@
 ---
-title: "Mise au vert aux 4 Sources, pour petites équipes engagées"
-description: "Ta mise au vert au cœur d'un tiers-lieu de 15 ha à Yvoir. Salles, hébergements et ateliers pour 6 à 23 personnes. Devis sur demande."
+title: "Ta mise au vert à 20 minutes de Namur"
+seoTitle: "Mise au vert près de Namur : formules 1 à 3 jours"
+description: "Salle privative, gîte et activités avec nos ânes à Yvoir, près de Namur. Ton prix en direct, pour une équipe de 6 à 15 personnes."
 legacyPath: "/sejours/mises-au-vert"
 cover: "../../assets/migration/sejours__mises-au-vert/01-img_4040.jpg"
-coverAlt: "Mise au vert aux 4 Sources, pour petites équipes engagées"
+coverAlt: "Une équipe en réunion dans la petite salle des 4 Sources"
 icon: "🍃"
 ---
 
-Les 4 Sources, c'est 15 hectares de nature entre Namur et Dinant, à Yvoir ; un vrai bol d'air pour les équipes qui ont besoin de se retrouver ailleurs qu'au bureau. ASBL, professions libérales, collectifs, startups : de 6 à 23 personnes, on t’accueille les bras ouverts pour une mise au vert qui fait du bien.
+15 hectares de nature classés Natura 2000, entre Namur (20 min) et Dinant (10 min), à 1 h 30 de Bruxelles. Tu choisis ta formule, ton gîte et ta salle, tu vois le prix au fil de tes choix : ton équipe n'a plus qu'à travailler, et à souffler.
 
-> Tu cherches plutôt une journée pour souder ton équipe ? → [Un team building aux 4 Sources](/un-team-building-aux-4-sources)
+<a class="button" href="#nos-trois-formules-">Voir les formules</a> <a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Réserver ou recevoir un devis</a>
+
+> Tu cherches plutôt une journée pour souder ton équipe, sans temps de travail ? → [Un team building aux 4 Sources](/un-team-building-aux-4-sources)
+
+## Pour quelle équipe ? 🤝
+
+On accueille des équipes **jusqu'à 15 personnes** qui ont besoin de sortir du bureau pour réfléchir ensemble : de 6 à 15 personnes quand vous dormez sur place.
+
+<!-- columns -->
+<!-- column width="25%" -->
+
+**Une ASBL** qui prépare son AG, son plan d'action ou la cohésion de son équipe salariée.
+
+<!-- column width="25%" -->
+
+**Une profession libérale** (avocat·es, kinés, architectes, médecins) qui pose sa stratégie entre associé·es.
+
+<!-- column width="25%" -->
+
+**Un collectif** qui a besoin d'un cadre pour une journée de gouvernance ou une prise de décision.
+
+<!-- column width="25%" -->
+
+**Une startup ou une PME** qui veut lancer, faire le bilan, sprinter ou organiser un hackathon.
+
+<!-- /columns -->
 
 ![Une équipe en mise au vert aux 4 Sources](../../assets/migration/sejours__mises-au-vert/02-dclic_1.jpg)
 
-### Pour quel type d’équipe ?
+## Nos trois formules 🌿
 
-Les 4 Sources accueille les équipes qui ont besoin de souffler, de réfléchir ensemble et de reprendre de la hauteur.
+Le prix se compose de ta salle, de ton gîte et des activités que tu ajoutes. Il est calculé pour tout le groupe, TVAC (TVA à 0 %), et s'affiche en direct dans le formulaire.
 
-On nous choisit particulièrement quand on est :
+<!-- columns -->
+<!-- column width="33%" -->
 
-- Une **ASBL** qui prépare son AG, son plan d'action ou la cohésion de son équipe salariée
-- Une **profession libérale** (avocats, kinés, architectes, médecins) qui veut travailler sa stratégie entre associés
-- Un **collectif** qui a besoin d'un cadre pour une journée de gouvernance ou de prise de décision
-- Une **petite startup** ou une **PME** qui veut sortir du bureau pour un lancement, un bilan, un sprint ou un hackaton
+### ☀️ La journée au vert
 
-Les groupes que nous recevons comptent généralement entre **6 et 23 personnes**.
+**Jusqu'à 15 personnes · de 8 h à 18 h**
 
-![Réunion d’équipe dans la petite salle](../../assets/migration/sejours__mises-au-vert/03-img_4040.jpg)
+- Salle privative pour la journée
+- Café, thé et tisanes en libre-service
+- Écran, vidéoprojecteur, flipchart et WiFi
+- Sans nuitée
 
-### Nos formules
+**Dès 140 € pour le groupe** en semaine, soit 9,33 € par personne à 15
 
-Trois formats, selon ce dont tu as besoin.
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Choisir cette formule</a>
 
-#### ☀️ La journée au vert
+<!-- column width="33%" -->
 
-Pour une journée stratégique, un bilan trimestriel, un atelier de cohésion. De **8h à 18h**, salle de travail privative, café - thé - tisane, jusqu'à 50 personnes. Idéale pour un CODIR, une journée de rentrée d'équipe ou une réunion de gouvernance.
+### 🌙 Le 24 h résidentiel
 
-#### 🌙 Le 24 h résidentiel
+**6 à 15 personnes · 1 nuit**
 
-**Une journée + une nuit sur place.** Le format que nos équipes préfèrent : un souper partagé le soir, un petit-déjeuner copieux, et une seconde demi-journée pour consolider. Arrivée la veille 16h, départ le lendemain 17h. De 6 à 23 personnes.
+Arrivée le lundi, le mardi ou le mercredi à 16 h, départ le lendemain à 17 h.
 
-#### 🌿 La longue mise au vert
+- 1 nuit en gîte entier, draps de lit inclus
+- Salle privative du début à la fin, soirée comprise
+- Café, thé et tisanes en libre-service
 
-**Deux nuits, trois jours.** Pour un séminaire complet, une retraite d'équipe, ou un moment de ressourcement en profondeur. Idéal en semaine. Possibilité d'intégrer [un ou plusieurs ateliers de notre catalogue](/catalogue). De 6 à 23 personnes.
+**Dès 500 € pour le groupe** (La Chevêche et la petite salle)
+
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Choisir cette formule</a>
+
+<!-- column width="33%" -->
+
+### 🌿 La longue mise au vert
+
+**6 à 15 personnes · 2 nuits, 3 jours**
+
+Arrivée le lundi ou le mardi à 16 h, départ le surlendemain à 17 h.
+
+- 2 nuits en gîte entier, draps de lit inclus
+- Salle privative du début à la fin, soirées comprises
+- Une ou plusieurs activités à ajouter
+
+**Dès 870 € pour le groupe** (La Chevêche et la petite salle)
+
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Choisir cette formule</a>
+
+<!-- /columns -->
+
+## Comparer les formules 📋
+
+|  | La journée au vert | Le 24 h résidentiel | La longue mise au vert |
+| --- | --- | --- | --- |
+| Horaires | 8 h → 18 h | J1 16 h → J2 17 h | J1 16 h → J3 17 h |
+| Jours d'arrivée | Tous les jours | Lundi, mardi ou mercredi | Lundi ou mardi |
+| Groupe | Jusqu'à 15 personnes | 6 à 15 personnes | 6 à 15 personnes |
+| Nuits en gîte | — | 1 | 2 |
+
+Ton prix dépend de ta salle, de ton gîte et des activités que tu ajoutes : le formulaire le calcule au fil de tes choix, pour tout le groupe, TVAC (TVA à 0 %). Les repas ne sont pas compris : chaque gîte a sa cuisine équipée, et on peut te transmettre notre liste de traiteurs.
+
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Calculer mon prix</a>
+
+## À quoi ressemble ta mise au vert ? 🗓️
+
+C'est un exemple : tu gardes la main sur ton programme, on cale les activités avec toi.
+
+### La journée au vert
+
+- **8 h** accueil · **journée** en salle, café, thé et tisanes en libre-service · **10 h-12 h** rencontre avec les ânes, si tu l'ajoutes · **18 h** fin de la journée
+
+### Le 24 h résidentiel
+
+- **Jour 1** : 16 h arrivée et installation au gîte · fin d'après-midi et soirée en salle · nuit sur place
+- **Jour 2** : journée en salle · 10 h-12 h rencontre avec les ânes, si tu l'ajoutes · 17 h départ
+
+### La longue mise au vert
+
+- **Jour 1** : 16 h arrivée et installation au gîte · fin d'après-midi et soirée en salle · nuit sur place
+- **Jour 2** : journée et soirée en salle · 10 h-12 h rencontre avec les ânes, si tu l'ajoutes · nuit sur place
+- **Jour 3** : journée en salle · tour du projet ou disc-golf, à caler avec nous · 17 h départ
 
 ![Pause sur la terrasse](../../assets/migration/sejours__mises-au-vert/04-img_6987.jpg)
 
-### Ce qui est inclus (plus de détails en bas de page)
-
-Pour que tu puisses te concentrer sur ton équipe et rien d'autre :
-
-- 🏡 **Hébergement** en gîte résidentiel (jusqu’à 23 personnes)
-- 🪑 **Salle de travail privative** lumineuse et équipée (vidéoprojecteur et écran, flipchart, WiFi, jusqu’à 25 personnes)
-- ☕ **Pauses café-thé** avec viennoiseries maison ou goûter aux plantes sauvages
-- 🔥 **Espaces communs** : terrasse, jardin
-- 🌳 **Accès libre** aux sentiers de randonnée traversant le Domaine
-
-**En option** : repas préparés sur place (selon disponibilité), [ateliers thématiques](/catalogue), [souper pizzas au feu de bois](/catalogue/pizza-ou-camembert-party), [initiation grimpe dans les arbres](/catalogue/grimpe-encadree-dans-les-arbres), [visite guidée du projet](/catalogue/decouverte-du-projet-des-4-sources).
-
-![Travail en groupe dans la grande salle](../../assets/migration/sejours__mises-au-vert/05-img_4049.jpg)
-
-### Questions fréquentes
-
-#### Qu'est-ce qu'une mise au vert exactement ?
-
-Une mise au vert, c'est un moment hors-bureau que s'offre une équipe pour prendre de la distance, poser sa stratégie, renforcer sa cohésion ou simplement recharger les batteries. Le principe : changer de cadre pour changer de regard.
-
-#### Combien de personnes pouvez-vous accueillir ?
-
-De **6 à 23 personnes en formule résidentielle** (avec hébergement sur place). Jusqu'à **50-60 personnes en journée** sans nuitée.
-
-#### Faut-il une voiture pour venir ?
-
-Non. La gare d'Yvoir (ligne Namur–Dinant) est à 1h10 à pied, et nous pouvons organiser une navette pour ton groupe si besoin (selon disponibilité à vérifier).
-
-#### Et si certaines personnes ont des régimes alimentaires particuliers ?
-
-Les options végétariennes et sans gluten font partie de notre standard. Pour les autres allergies ou régimes (vegan, sans lactose, sans porc…), préviens-nous au moment de la réservation : on s'adapte.
-
-#### Peut-on venir avec notre propre facilitateur ou animateur ?
-
-Oui, bien sûr. Tu peux venir avec ton propre facilitateur interne ou externe.
-
-#### Les espaces sont-ils connectés (WiFi, écrans) ?
-
-Oui. WiFi accessible dans toutes les salles, vidéoprojecteur et écran de projection, flipchart. On a pensé à tout pour que tu puisses travailler sereinement — et débrancher quand tu veux.
-
-#### Peut-on organiser une mise au vert en hiver ?
-
-Absolument. Les salles sont chauffées, les gîtes aussi, et une mise au vert en hiver au coin du feu a vraiment son charme. Nous accueillons toute l'année.
-
-#### Combien de temps à l'avance faut-il réserver ?
-
-Idéalement **3 à 4 mois à l'avance**, surtout pour le résidentiel de printemps et d'automne qui sont nos saisons les plus demandées. Pour une journée sans hébergement en semaine, on peut parfois s'arranger à plus courte échéance.
-
-### Des hébergements accueillants 🏡
+## Des activités entre collègues 🫏
 
 <!-- columns -->
 <!-- column width="50%" -->
 
-#### [La Chevêche](/sejours/hebergements-yvoir/la-cheveche-gite-8-personnes)
+Facultatif : coche ce qui te tente dans le formulaire, on cale l'horaire avec toi.
 
-![La Chevêche, gîte pour 8 personnes](../../assets/migration/shared/9c01de4e1305-e74d6a3d-5207-42ea-a090-d5e4185e62d7.png)
+- **[Rencontre avec le troupeau d'ânes](/catalogue/temps-avec-le-troupeau-d-anes)** · 120 € pour le groupe · 2 h, uniquement le matin de 10 h à 12 h, jamais le jour d'arrivée quand tu dors sur place. Prévois des bottes ou des bottines fermées.
+- **[Un tour à la découverte du projet des 4 Sources](/catalogue/decouverte-du-projet-des-4-sources)** · 120 € pour le groupe · 2 h avec un membre du collectif.
+- **[Découverte du disc-golf](/catalogue/initiation-au-disc-golf)** · 10 € par personne, minimum 50 € · 2 h d'initiation par un membre du collectif, puis un parcours libre. Caution de 50 € pour le matériel, hors total.
 
-- Accueille jusqu’à **8 personnes**
-- Au rez-de-chaussée
-- 2 chambres, chacune avec salle de douche
-- Cuisine et séjour
+Jusqu'à 15 personnes par activité. Ton facilitateur ou ta facilitatrice est bienvenu·e : s'il ou elle dort sur place, la tiny house peut l'accueillir pour 95 € la nuit.
 
 <!-- column width="50%" -->
 
-#### [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-16-personnes)
+![Des enfants et des adultes avec des ânes dans un verger](../../assets/migration/catalogue__temps-avec-le-troupeau-d-anes/03-615434955_1190770656565702_1123849766216710963_n.jpg)
 
-![La Hulotte, gîte pour 15 personnes](../../assets/migration/shared/b1dc51d286e7-981dc533-fce0-417b-9f7c-ffd762e22873.png)
-
-- Accueille jusqu’à **15 personnes**
-- Aux 1er et 2e étages
-- 4 chambres, chacune avec salle de douche
-- Une mezzanine avec 2 lits d’appoint
-- Cuisine et séjour
 <!-- /columns -->
 
-### Des ateliers à faire entre collègues 👩🏻‍💼
+## Le lieu 🏡
 
-Pizza party au four à bois, ateliers cuisine, fabrication d’allume-feux ou de bombes à graines, visite de la micro-ferme, zythologie, grimpe dans les arbres, disc-golf, bain d’ânes…
+<!-- columns -->
+<!-- column width="50%" -->
 
-<a class="button" href="/catalogue">Le catalogue des activités</a>
+### Trois gîtes
 
-### Travailler au calme… 🍃
+- [La Chevêche](/sejours/hebergements-yvoir/la-cheveche-gite-8-personnes) : jusqu'à **8 personnes**, 2 chambres
+- [La Hulotte](/sejours/hebergements-yvoir/la-hulotte-gite-15-personnes) : jusqu'à **15 personnes**, 5 chambres
+- [Le Grand-Duc](/sejours/hebergements-yvoir/le-grand-duc-gite-23-personnes) : **7 chambres**, pour prendre tes aises
 
-Tu souhaites trouver un lieu au calme, avec une nature environnante exceptionnelle pour mieux te concentrer pendant certaines périodes de ta mise au vert ? Profite de [notre coworking](/coworking) avec 3 bureaux. Chaises confortables, wifi, imprimante et écrans 24” HDMI.
+Tout le gîte est pour ton groupe, draps de lit inclus. Apporte tes serviettes de bain et ton nécessaire de toilette.
 
-![Le coworking dans la Clairière](../../assets/migration/sejours__mises-au-vert/22-img-20240314-wa0036.jpg)
+<!-- column width="50%" -->
 
-### Tarifs
+### Deux salles
 
-Nos formules démarrent **à partir de 95€ par personne et par jour** en résidentiel tout compris (hébergement, trois repas, salle, pauses).
+- **Petite salle** de 45 m², idéale pour 15 personnes
+- **Grande salle** de 145 m², si tes ateliers demandent de l'espace
+- Ou **les deux salles** ensemble
 
-Le tarif final dépend de la taille du groupe, de la saison, et des options choisies.
+Écran, vidéoprojecteur, flipchart et WiFi dans chaque salle. Terrasse plein sud, bar et sentiers en accès libre.
 
-> **Demande un devis personnalisé à Malau** — réponse sous 48h ouvrées.
->
-> Contacte Malau à [sejours@les4sources.be](mailto:sejours@les4sources.be) ou par téléphone au +32(0)490/46.77.10. Dans le rush ? Alors par téléphone ce sera plus rapide.
+<!-- /columns -->
 
-### Comment venir aux 4 Sources ?
+Tu viens seul·e ou à 2-6 pour avancer sur un projet de fond ? Découvre la [retraite de travail](/sejours/retraite-de-travail)  : chambre et bureau, de 2 à 5 nuits.
+
+![Travail en groupe dans la grande salle](../../assets/migration/sejours__mises-au-vert/05-img_4049.jpg)
+
+## Questions fréquentes 💬
+
+### Qu'est-ce qu'une mise au vert exactement ?
+
+Une mise au vert, c'est un moment hors-bureau que s'offre une équipe pour prendre de la distance, poser sa stratégie, renforcer sa cohésion ou simplement recharger les batteries. Le principe : changer de cadre pour changer de regard.
+
+### Que comprend exactement le prix ?
+
+La salle privative, avec café, thé et tisanes en libre-service, écran, vidéoprojecteur, flipchart et WiFi. Pour les formules avec nuit, le gîte entier et les draps de lit. Les activités que tu ajoutes comptent dans le total. Les repas ne sont pas compris. Le prix est pour tout le groupe, TVAC (TVA à 0 %).
+
+### Combien de personnes pouvez-vous accueillir ?
+
+Jusqu'à **15 personnes** pour la journée au vert, et de **6 à 15 personnes** pour les formules avec nuit. Pour un groupe plus grand, appelle Malau.
+
+### Peut-on venir le week-end ?
+
+La journée au vert, oui, à un tarif plus élevé (la petite salle passe de 140 € à 190 €). Les formules avec nuit ont lieu entre le lundi et le jeudi, départ compris.
+
+### Et si nos dates ne sont pas encore fixées ?
+
+Choisis « Je suis flexible » dans le formulaire et indique les mois qui te conviennent : on te propose des dates libres.
+
+### Peut-on venir avec notre propre facilitateur ou facilitatrice ?
+
+Oui, bien sûr. Tu peux venir avec ta facilitation interne ou externe. Si cette personne dort sur place, elle dort au gîte avec le groupe, ou dans la tiny house (95 € la nuit).
+
+### Faut-il une voiture pour venir ?
+
+Non. La gare d'Yvoir (ligne Namur–Dinant) est à 1 h 10 à pied. Une navette est possible sur demande, selon disponibilités : indique-le dans ta demande.
+
+### Peut-on organiser une mise au vert en hiver ?
+
+Absolument. Les salles sont chauffées, les gîtes aussi, et une mise au vert en hiver au coin du feu a vraiment son charme. Nous accueillons toute l'année.
+
+### Combien de temps à l'avance faut-il réserver ?
+
+Idéalement **3 à 4 mois à l'avance**, surtout au printemps et en automne, nos saisons les plus demandées. Le formulaire te montre les dates encore libres.
+
+### Comment se passe le paiement ?
+
+Rien n'est payé à la demande. On te confirme ta réservation sous 72 h ouvrées, puis tu verses un acompte de 50 % du logement et de la salle pour bloquer tes dates. Le solde se règle sur facture, après ta venue.
+
+### Et si on doit annuler ?
+
+Les [conditions générales des séjours](/sejours/conditions) s'appliquent.
+
+## Comment venir ? 🚆
 
 Les 4 Sources se trouvent à **Yvoir, en province de Namur**, entre Namur (20 min) et Dinant (10 min).
 
-- **En train** : gare d'Yvoir (ligne IC directe depuis Bruxelles et Luxembourg), à 1h10 à pied et 25 minutes en vélo. Une navette peut être organisée sur demande et selon disponibilité.
-- **En voiture** : sortie 18 Courrière ou 19 Spontin depuis l'E411, puis 15 min. Parking gratuit sur place.
-- **Depuis Bruxelles** : en voiture (1h30) ou en train.
-- **Depuis Liège** : 1 heure en voiture.
-- **Accessibilité PMR** : pas évidente — contacte-nous pour valider les besoins spécifiques.
+- **En train** : gare d'Yvoir (ligne IC directe depuis Bruxelles et Luxembourg), à 1 h 10 à pied. Navette sur demande, selon disponibilités.
+- **En voiture** : sortie 18 Courrière ou 19 Spontin depuis l'E411, puis 15 min. Parking gratuit sur place. 1 h 30 depuis Bruxelles, 1 h depuis Liège.
+- **Accessibilité PMR** : pas évidente, contacte-nous pour valider les besoins spécifiques.
 
 <a class="button" href="/a-propos/acces-ahinvaux">Accéder aux 4 Sources</a>
 
-![La clairière des 4 Sources](../../assets/migration/sejours__mises-au-vert/23-dclic_8.jpg)
+## Réserver ou recevoir un devis 📩
+
+En trois étapes, tu choisis ta formule et tes dates, ton gîte, ta salle et tes activités, puis tu laisses tes coordonnées. Tu vois le prix au fil de tes choix. À la fin, tu envoies ta demande de réservation, et on te la confirme sous 72 h ouvrées, ou tu reçois un devis PDF, valable 30 jours, qui ne bloque pas de dates.
+
+<a class="button" href="https://app.les4sources.be/reservation/mise-au-vert">Ouvrir le formulaire</a>
+
+Une question ? Appelle Malau au [+32 490 46 77 10](tel:+32490467710) ou écris à [sejours@les4sources.be](mailto:sejours@les4sources.be).

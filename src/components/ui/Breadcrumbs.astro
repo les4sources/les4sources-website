@@ -5,6 +5,7 @@
  * chevron précède chaque niveau : au retour à la ligne, il part avec son libellé
  * au lieu de rester seul en bout de ligne.
  */
+import { pick } from "@lib/i18n";
 import { stripEmoji } from "@lib/text";
 
 export interface Crumb {
@@ -18,9 +19,10 @@ interface Props {
 }
 
 const { items, class: className } = Astro.props;
+const label = pick(Astro.locals.locale, { fr: "Fil d'Ariane", nl: "Kruimelpad", en: "Breadcrumb" });
 ---
 
-<nav aria-label="Fil d'Ariane" class={className}>
+<nav aria-label={label} class={className}>
   <ol class="m-0 flex list-none flex-wrap items-center gap-2 p-0 font-ui text-caption">
     {
       items.map((c, i) => (

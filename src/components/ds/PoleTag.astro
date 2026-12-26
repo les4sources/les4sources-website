@@ -8,7 +8,7 @@
  * convivialité, ressourcement), cf. `lightOnSolid` dans src/lib/poles.ts.
  * Sans contenu, l'étiquette affiche le libellé de catégorie du pôle.
  */
-import { pole as resolvePole, type PoleSlug } from "@lib/poles";
+import { pole as resolvePole, poleCategory, type PoleSlug } from "@lib/poles";
 import PoleIcon from "./PoleIcon.astro";
 
 interface Props {
@@ -43,5 +43,5 @@ const p = resolvePole(pole);
       />
     )
   }
-  <slot>{p.category}</slot>
+  <slot>{poleCategory(p.slug, Astro.locals.locale)}</slot>
 </span>

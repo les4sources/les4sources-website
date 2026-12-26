@@ -15,8 +15,37 @@
  * Sans JavaScript, l'iframe se charge quand même (elle a un `src`).
  */
 import Section from "./Section.astro";
+import { pick } from "@lib/i18n";
+import { TALLY_FORMS } from "@lib/forms";
 
-const FORM_ID = "mK6Nx7";
+const locale = Astro.locals.locale;
+const FORM_ID = TALLY_FORMS.newsletter[locale];
+const t = pick(locale, {
+  fr: {
+    overline: "Newsletter",
+    title: "La newsletter des 4 Sources 🗞️",
+    leadA: "Pour être informé·e des prochains événements aux 4 Sources, ",
+    leadB: "inscris-toi à notre newsletter mensuelle",
+    body: "Nous envoyons un e-mail chaque début de mois, avec des informations sur la vie du lieu et les prochains événements que nous organisons.",
+    frame: "Inscription à la newsletter des 4 Sources",
+  },
+  nl: {
+    overline: "Nieuwsbrief",
+    title: "De nieuwsbrief van Les 4 Sources 🗞️",
+    leadA: "Wil je op de hoogte blijven van de volgende evenementen bij Les 4 Sources? ",
+    leadB: "Schrijf je in op onze maandelijkse nieuwsbrief",
+    body: "Begin elke maand sturen we een e-mail met nieuws over het leven op de plek en de evenementen die we organiseren. De nieuwsbrief is in het Frans.",
+    frame: "Inschrijving op de nieuwsbrief van Les 4 Sources",
+  },
+  en: {
+    overline: "Newsletter",
+    title: "The Les 4 Sources newsletter 🗞️",
+    leadA: "To hear about upcoming events at Les 4 Sources, ",
+    leadB: "sign up to our monthly newsletter",
+    body: "We send one email at the start of each month, with news about life on the site and the events we are organising. It is written in French.",
+    frame: "Sign up to the Les 4 Sources newsletter",
+  },
+});
 const embedSrc = `https://tally.so/embed/${FORM_ID}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1`;
 ---
 
@@ -24,23 +53,20 @@ const embedSrc = `https://tally.so/embed/${FORM_ID}?alignLeft=1&hideTitle=1&tran
   {/* Centrée comme celle de semisto.org : titre, deux phrases, puis le
       formulaire posé dans une carte blanche. */}
   <div class="mx-auto max-w-[680px] text-center">
-    <p class="l4s-section-overline is-centered mb-3">Newsletter</p>
-    <h2 class="font-display text-h2 font-bold">La newsletter des 4 Sources 🗞️</h2>
+    <p class="l4s-section-overline is-centered mb-3">{t.overline}</p>
+    <h2 class="font-display text-h2 font-bold">{t.title}</h2>
     <p class="mx-auto mt-4 max-w-[52ch] font-body text-lead text-ink">
-      Pour être informé·e des prochains événements aux 4 Sources, <b
-        >inscris-toi à notre newsletter mensuelle</b
-      >.
+      {t.leadA}<b>{t.leadB}</b>.
     </p>
     <p class="mx-auto mt-3 max-w-[56ch] font-body text-body text-ink-2">
-      Nous envoyons un e-mail chaque début de mois, avec des informations sur la vie du lieu et
-      les prochains événements que nous organisons.
+      {t.body}
     </p>
   </div>
 
   <div class="mx-auto mt-9 max-w-[640px] rounded-xl bg-white p-6 text-left shadow-md sm:p-8">
     <iframe
       src={embedSrc}
-      title="Inscription à la newsletter des 4 Sources"
+      title={t.frame}
       loading="lazy"
       width="100%"
       height="380"

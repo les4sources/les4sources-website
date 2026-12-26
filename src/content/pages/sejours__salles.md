@@ -9,128 +9,55 @@ coverAlt: "La grande salle des 4 Sources"
 
 Nos espaces se combinent au choix avec notre cuisine professionnelle et, bien évidemment, avec notre terrasse et le bar extérieur au cadre exceptionnel.
 
-- [La Grande Salle](#la-grande-salle-), de 30 à 80 personnes
-- [La Petite Salle](#la-petite-salle-), de 10 à 30 personnes
-- [La cuisine professionnelle](#la-cuisine-professionnelle-)
-
-## La Grande Salle 🎉
-
 <!-- columns -->
-<!-- column width="55%" -->
+<!-- column width="50%" -->
 
 ![La grande salle, sous la charpente de l’ancienne grange](../../assets/migration/sejours__salles/06-baafa39c-6519-476e-a909-bbeb55345a8a.jpg)
 
-<!-- column width="45%" -->
+## [La Grande Salle](/sejours/salles/grande-salle) 🎉
 
-Une **salle majestueuse** dans l’ancienne ferme d’Ahinvaux, avec un bar derrière lequel on trouve de la vaisselle pour 80 personnes. Idéale pour un séminaire, une conférence, un grand repas de famille ou des ateliers avec différentes tables.
+Une **salle majestueuse** dans l’ancienne ferme d’Ahinvaux, idéale pour un séminaire, une conférence, un grand repas de famille ou des ateliers avec différentes tables.
 
+- De **30 à 80 personnes**
 - 145 mètres carrés, sol carrelé
-- Pièce ouverte sur le hall d’entrée et l’épicerie des 4 Sources
-- De 30 à 80 personnes
-<!-- /columns -->
+- Bar, vaisselle pour 80 personnes, sono
 
-### À ta disposition
-
-<!-- columns -->
-<!-- column width="50%" -->
-
-- Chaises et tables pliantes
-- Vaisselle pour 80 personnes
-- Bar avec éviers
-- Samovar, percolateur, bouilloire et thermos
+→ [Tout sur la grande salle](/sejours/salles/grande-salle)
 
 <!-- column width="50%" -->
-
-- Frigo
-- Monte-plats entre l’arrière-cuisine et la salle
-- Sono avec 2 micros
-- WiFi
-<!-- /columns -->
-
-<!-- columns -->
-<!-- column width="50%" -->
-
-![Grand cercle d’amis](../../assets/migration/sejours__salles/03-location-salle-fete-yvoir.jpg)
-*Grand cercle d’amis*
-
-![Un séminaire dans la grande salle](../../assets/migration/sejours__salles/04-c283da3a-2092-4893-8d20-4a73c0ddfb65.jpg)
-*Un séminaire*
-
-<!-- column width="50%" -->
-
-![Ateliers en intelligence collective](../../assets/migration/sejours__salles/05-location-salle-yvoir-assesse.jpg)
-*Ateliers en intelligence collective*
-
-![La grande salle vide, avec son bar et sa mezzanine](../../assets/migration/sejours__salles/02-_G0A2828.jpg)
-*Prête à être aménagée pour ton événement*
-<!-- /columns -->
-
-## La Petite Salle 🪑
-
-<!-- columns -->
-<!-- column width="55%" -->
 
 ![Une formation dans la petite salle](../../assets/migration/sejours__salles/09-d778f9db-c489-44e6-8dbc-d452e2ab2fe5.jpg)
 
-<!-- column width="45%" -->
+## [La Petite Salle](/sejours/salles/petite-salle) 🪑
 
 Une sympathique **petite salle** pour les petits groupes, idéale pour les formations, ateliers, conseils d’administration ou mises au vert.
 
-- 45 mètres carrés, plancher en bois
-- Pièce fermée avec chauffage
-- De 10 à 30 personnes
-
-| Configuration | Capacité |
-| --- | --- |
-| Pour du yoga | 9 participants + instructeur·rice |
-| Pour un cours | 20 participants + formateur·rice |
-| Pour un cercle | 30 participants |
-| Pour une longue table | 18 personnes |
-<!-- /columns -->
-
-### À ta disposition
-
-<!-- columns -->
-<!-- column width="50%" -->
-
-- Tables et chaises pliantes
-- Percolateur, bouilloire et thermos
-- Flipchart
-
-<!-- column width="50%" -->
-
+- De **10 à 20 personnes**
+- 45 mètres carrés, plancher en bois, chauffée
 - Écran de projection et vidéoprojecteur
-- WiFi
-- En option, sur demande : buffet de produits locaux
+
+→ [Tout sur la petite salle](/sejours/salles/petite-salle)
 <!-- /columns -->
 
 <!-- columns -->
 <!-- column width="50%" -->
 
-![La petite salle en réunion](../../assets/migration/sejours__salles/07-location-salle-reunion-yvoir.jpg)
+![La cuisine professionnelle des 4 Sources](../../assets/migration/sejours__salles/11-20250709_134941.jpg)
 
 <!-- column width="50%" -->
 
-![La petite salle en conseil d’administration](../../assets/migration/sejours__salles/08-louer-salle-conseil-d-administration-yvoir.jpg)
-<!-- /columns -->
+## [La cuisine professionnelle](/sejours/salles/cuisine) 🍳
 
-## La cuisine professionnelle 🍳
+Au rez-de-chaussée, avec un accès direct vers l’extérieur pour charger un véhicule. Idéale pour un **atelier cuisine** ou pour la **transformation alimentaire**.
 
-<!-- columns -->
-<!-- column width="55%" -->
-
-La **cuisine** est idéalement située au rez-de-chaussée du bâtiment, avec un accès direct vers l’extérieur pour le chargement et le déchargement depuis un véhicule. Idéale pour un **atelier cuisine** ou pour la **transformation alimentaire**.
-
-<!-- column width="45%" -->
-
-### À ta disposition
-
-- Matériel horeca
-- Four au gaz
-- Frigo
+- Matériel horeca, four au gaz
 - Lave-vaisselle professionnel à cycle court
-- Monte-plats pour l’envoi des plats vers la grande salle
+- Monte-plats vers la grande salle
+
+→ [Tout sur la cuisine](/sejours/salles/cuisine)
 <!-- /columns -->
+
+> Tu organises un stage, une formation ou une retraite ? → [Organise ton stage aux 4 Sources](/organiser-un-stage)
 
 ## Tarifs 💶
 

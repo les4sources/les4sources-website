@@ -1,47 +1,41 @@
 ---
-title: "Construction d’objets en acier de récup’"
-description: "Apprends à transformer de simples pièces d'acier en objets uniques et fonctionnels."
+title: "Création de bijoux en matériaux de récup’"
+description: "Viens découvrir l'art de transformer des matériaux de récupération en bijoux uniques !"
 legacyPath: "/catalogue/cration-de-bijoux-en-matriaux-de-rcup"
-cover: "../../assets/migration/shared/b6cf2f217fc8-img_20231113_085355.jpg"
-coverAlt: "Construction d’objets en acier de récup’"
-icon: "🛞"
+cover: "../../assets/migration/shared/379b3aafd9a9-_mg_8844.jpg"
+coverAlt: "Création de bijoux en matériaux de récup’"
+icon: "💎"
 properties:
   Statut: "Disponible"
-  Thématique: "Artisanat"
+  Thématique: "Artisanat, Production et transformation"
   Type: "Sur demande"
   Public(s)-cible(s): "Groupes d’amis, Groupes de jeunes, Familles, Collectifs/Assoc'"
-  Participants min: "3"
   Participants max: "10"
   Sur la page d'accueil: "false"
 pole: "artisanat"
-minParticipants: 3
 maxParticipants: 10
 ---
 
-Apprends à transformer de simples pièces d'acier en objets uniques et fonctionnels.
+### Transforme des objets du quotidien en bijoux uniques et durables.
 
-Débutant·e ou expert·e, notre équipe te guidera à travers chaque étape du processus.
+Viens découvrir l'art de transformer des matériaux de récupération en bijoux uniques !
 
-Cet atelier t’invite à découvrir l’art de transformer l’acier de récupération en objets uniques et fonctionnels. Que tu sois débutant·e ou expert·e, tu apprendras les techniques de base pour travailler ce matériau robuste et durable. Sous la supervision de notre instructeur Seb, tu auras l'occasion de manipuler des outils de découpe, de façonnage et de soudure pour créer ton propre objet en acier. Du simple bougeoir ou brasero, les possibles sont multiples selon les heures dont tu disposes.
+Cet atelier te permettra de donner une seconde vie à des objets du quotidien tout en laissant libre cours à ta créativité.
 
-### En pratique
+Aucune expérience préalable nécessaire, juste l'envie de créer et de s'amuser !
 
-- Durée : 3h30
-- Nombre de personnes : 2 à 6 personnes (minimum 14 ans)
-- 210 € + 10€/pers.
-- À prévoir :
+Nous fournissons tous les matériaux et outils nécessaires. C'est une excellente occasion d'apprendre de nouvelles compétences et de repartir avec un bijou unique que tu as créé toi-même.
 
-Vêtements de travail non synthétiques (pas de short)
+![Des bracelets et bijoux en perles étalés sur une table en bois](../../assets/migration/catalogue__construction-dobjets-en-acier-de-rcup/02-_mg_8927.jpg)
 
-Chaussures de sécurité (ou à défaut chaussures fermées de type bottines)
+## En pratique
 
-Protections auditives (bouchons d'oreilles disponibles sur place)
+- Durée : 3h
+- Maximum 10 personnes | âge minimum : 8 ans
+- La durée de cet atelier peut s’adapter en fonction de ta disponibilité et/ou ton budget
+- 180 € pour l’atelier
 
-Gants, masques et EPI spécifiques disponibles en prêtChaussures de sécurité (ou à défaut chaussures fermées de type bottines)
-
-Protections auditives (bouchons d'oreilles disponibles sur place)
-
-Gants, masques et EPI spécifiques disponibles en prêt
+![Des jeunes bricolent autour d’une table sous un auvent, avec une animatrice](../../assets/migration/catalogue__construction-dobjets-en-acier-de-rcup/03-_mg_8843.jpg)
 
 > 💁 Pour plus d’informations et pour réserver, envoie-nous un e-mail à [contact@les4sources.be](mailto:contact@les4sources.be). **Envie de loger sur place avant ou après l’activité ?** Découvre [nos hébergements](/sejours/hebergements-yvoir)
 

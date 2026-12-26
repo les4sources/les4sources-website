@@ -13,7 +13,7 @@ Que tu sois en famille, entre amis ou en petit collectif, compose ta célébrati
 
 ## Dormir sur place pour prolonger la fête 🌙
 
-Des gîtes pour 8, 15 ou 23 personnes. Une terrasse plein sud pour boire un verre ou pour un grand repas festif. Une cuisine équipée. Et un espace bivouac pour dormir sous tente, hamac ou en van aménagé.
+Des gîtes pour 8, 15 ou 23 personnes. Une terrasse plein sud pour boire un verre ou pour un grand repas festif. Une cuisine équipée. Et [un espace bivouac](/sejours/bivouac) pour dormir sous tente, hamac ou en van aménagé.
 
 → [Découvre nos hébergements](/sejours/hebergements-yvoir)
 

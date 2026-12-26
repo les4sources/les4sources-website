@@ -1,0 +1,92 @@
+---
+import Section from "@components/ds/Section.astro";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import EventGrid from "@components/home/EventGrid.astro";
+import { eventItems, type EventItem } from "@components/home/events";
+import { pastEvents, upcomingEvents, yearOf } from "@lib/content";
+import { pick } from "@lib/i18n";
+import { pageEntryOf } from "@lib/localized/events";
+
+/**
+ * Les événements (/evenements, /nl/evenementen, /en/events) — mêmes
+ * composants que l'agenda : la grille des rendez-vous à venir, puis la trace
+ * des événements passés, groupés par année (les plus récentes d'abord) et sans
+ * photo pour rester légers. En NL et EN, un événement sans traduction (et tout
+ * événement passé) garde son titre français et mène à sa fiche française.
+ *
+ * Hiérarchie : h1 → h2 « À venir » → cartes h3 ; h2 « Passés » → h3 année →
+ * cartes h4.
+ */
+const locale = Astro.locals.locale;
+const t = pick(locale, {
+  fr: {
+    title: "Événements",
+    description:
+      "Pizza parties, camembert parties, initiations à la soudure, stages et rendez-vous du tiers-lieu des 4 Sources, à Yvoir.",
+    upcoming: "À venir",
+    past: "Passés",
+  },
+  nl: {
+    title: "Evenementen",
+    description:
+      "Evenementen bij Les 4 Sources, ontmoetingsplek in Yvoir: verblijven, zalen, activiteiten, evenementen en bar op het Domaine d'Ahinvaux.",
+    upcoming: "Komende",
+    past: "Voorbije",
+  },
+  en: {
+    title: "Events",
+    description:
+      "Events at Les 4 Sources, a community space in Yvoir: stays, rooms, activities, events and a bar at the Domaine d'Ahinvaux.",
+    upcoming: "Upcoming",
+    past: "Past",
+  },
+});
+
+const entry = await pageEntryOf("/evenements", locale);
+
+const events = await eventItems(locale);
+// Comme sur l'agenda : pas de date, pas de place dans la liste des rendez-vous.
+const upcoming = upcomingEvents(events).filter((e) => Boolean(e.start));
+const past = pastEvents(events);
+
+const byYear = new Map<number, EventItem[]>();
+for (const e of past) {
+  const y = yearOf(e.start);
+  if (y === undefined) continue;
+  const bucket = byYear.get(y) ?? [];
+  bucket.push(e);
+  byYear.set(y, bucket);
+}
+const years = [...byYear.keys()].sort((a, b) => b - a);
+
+const title = entry?.data.title ?? t.title;
+const description = entry?.data.description ?? t.description;
+---
+
+<BaseLayout
+  title={entry?.data.seoTitle ?? title}
+  description={description}
+  ogImage={entry?.data.cover ?? entry?.data.ogImage}
+  noindex={entry?.data.noindex ?? false}
+>
+  <Section narrow class="pb-6">
+    <h1 class="font-display text-h1 font-bold">{title}</h1>
+  </Section>
+
+  <Section title={t.upcoming} class="pt-0">
+    <EventGrid items={upcoming} cols={3} expire eager={3} />
+  </Section>
+
+  <Section title={t.past} surface="subtle">
+    <div class="grid gap-12">
+      {
+        years.map((year) => (
+          <section>
+            <h3 class="mb-5 font-display text-h3 font-bold">{year}</h3>
+            <EventGrid items={byYear.get(year) ?? []} cols={3} withImages={false} headingLevel={4} />
+          </section>
+        ))
+      }
+    </div>
+  </Section>
+</BaseLayout>
