@@ -12,7 +12,7 @@ Les 4 Sources étant notamment un lieu de vie et un lieu de biodiversité class�
 
 - À **l’extérieur** : pas de son amplifié ; à partir de 22h, vigilance au bruit (y compris sur le parking)
 - Dans les **hébergements** : à partir de 22h, son amplifié modéré et fenêtres fermées
-- Dans les **salles** : son amplifié autorisé jusqu’à 1h du matin ; à partir de 23h, fenêtres fermées
+- Dans les **salles** : jusqu’à 23h pour les stages et formations ; pour les fêtes (anniversaire, etc.), son amplifié autorisé jusqu’à 1h du matin, fenêtres fermées à partir de 23h
 
 ## Espaces accessibles et espaces privés 🚧
 
