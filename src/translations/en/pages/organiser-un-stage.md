@@ -3,7 +3,7 @@ title: "Host your workshop at Les 4 Sources"
 seoTitle: "Workshop and training venue with accommodation in Yvoir"
 description: "Host your workshop, course or retreat at Les 4 Sources in Yvoir: holiday houses with up to 23 beds, two halls, a pro kitchen. Quote within 4 working days."
 legacyPath: "/en/host-a-workshop"
-source: "2bf0b2a1c11f"
+source: "b4918bb813bc"
 coverAlt: "A group sitting in a circle on logs, in the meadow at Les 4 Sources"
 ---
 
@@ -129,7 +129,7 @@ Some time outside the programme, to take a breather or bring the group together:
 
 Les 4 Sources is a **lived-in place**: 5 households live here, with their children. You share the estate with us and our animals.
 
-- **Noise**: outdoors, no amplified sound and keep it down from 22:00; in the halls, windows closed from 23:00.
+- **Noise**: outdoors, no amplified sound and keep it down from 22:00; in the halls, windows closed from 23:00 and amplified sound until 01:00; in the holiday houses, moderate amplified sound and windows closed from 22:00.
 - **Private areas**, marked by a low wooden gate, are reserved for residents.
 - **The animals**: the meadows are reserved for the donkeys, the llama, the alpaca and the horse; you only go in with a resident.
 - **The terrace** is shared with residents and passers-by.
@@ -163,7 +163,7 @@ Yes. Yvoir station (Namur–Dinant line) is 1 hr 10 on foot. A shuttle is possib
 
 #### Can we play music?
 
-Yes, as long as you respect the house rules: amplified sound in the halls, windows closed from 23:00, until 01:00 in the large hall and 02:00 in the small one.
+Yes, as long as you respect the house rules: in the halls, amplified sound until 01:00, with windows closed from 23:00; in the holiday houses, moderate amplified sound and windows closed from 22:00. No amplified sound outdoors.
 
 #### Are the halls heated?
 

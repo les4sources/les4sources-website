@@ -134,7 +134,7 @@ Un temps hors programme, pour souffler ou pour souder le groupe :
 
 Les 4 Sources sont un **lieu habité** : 5 foyers y vivent, avec leurs enfants. Tu partages le domaine avec nous et nos animaux.
 
-- **Le bruit** : dehors, pas de son amplifié et vigilance à partir de 22h ; dans les salles, fenêtres fermées à partir de 23h.
+- **Le bruit** : dehors, pas de son amplifié et vigilance à partir de 22h ; dans les salles, fenêtres fermées dès 23h et son amplifié jusqu'à 1h ; dans les gîtes, dès 22h, son amplifié modéré et fenêtres fermées.
 - **Les espaces privés**, signalés par une barrière basse en bois, sont réservés aux habitant·es.
 - **Les animaux** : les prairies sont réservées aux ânes, au lama, à l'alpaga et au cheval ; on n'y entre qu'avec un·e habitant·e.
 - **La terrasse** est partagée avec les habitant·es et les personnes de passage.
@@ -168,7 +168,7 @@ Oui. La gare d'Yvoir (ligne Namur–Dinant) est à 1h10 à pied. Une navette est
 
 #### Peut-on faire de la musique ?
 
-Oui, dans le respect des règles du lieu : son amplifié dans les salles, fenêtres fermées à partir de 23h, jusqu'à 1h dans la grande salle et 2h dans la petite.
+Oui, dans le respect des règles du lieu : dans les salles, son amplifié jusqu'à 1h, fenêtres fermées dès 23h ; dans les gîtes, son amplifié modéré et fenêtres fermées dès 22h. Dehors, pas de son amplifié.
 
 #### Les salles sont-elles chauffées ?
 

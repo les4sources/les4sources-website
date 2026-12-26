@@ -3,7 +3,7 @@ title: "Organiseer je workshop bij Les 4 Sources"
 seoTitle: "Locatie voor workshops en cursussen met logies in Yvoir"
 description: "Organiseer je workshop, cursus of retraite bij Les 4 Sources in Yvoir: vakantiewoningen tot 23 bedden, twee zalen, profkeuken. Offerte binnen 4 werkdagen."
 legacyPath: "/nl/een-workshop-organiseren"
-source: "2bf0b2a1c11f"
+source: "b4918bb813bc"
 coverAlt: "Een groep in een kring op boomstammen, in de weide van Les 4 Sources"
 ---
 
@@ -129,7 +129,7 @@ Een moment buiten het programma, om op adem te komen of de groep hechter te make
 
 Les 4 Sources is een **bewoonde plek**: er wonen 5 gezinnen, met hun kinderen. Je deelt het domein met ons en onze dieren.
 
-- **Lawaai**: buiten geen versterkt geluid en opletten vanaf 22 u; in de zalen ramen dicht vanaf 23 u.
+- **Lawaai**: buiten geen versterkt geluid en opletten vanaf 22 u; in de zalen ramen dicht vanaf 23 u en versterkt geluid tot 1 u; in de vakantiewoningen vanaf 22 u gematigd versterkt geluid en ramen dicht.
 - **De privéruimtes**, aangeduid met een laag houten hekje, zijn voorbehouden aan de bewoners.
 - **De dieren**: de weiden zijn voorbehouden aan de ezels, de lama, de alpaca en het paard; je gaat er alleen naar binnen samen met een bewoner.
 - **Het terras** deel je met de bewoners en met voorbijgangers.
@@ -163,7 +163,7 @@ Ja. Het station van Yvoir (lijn Namen–Dinant) ligt op 1u10 te voet. Een pendel
 
 #### Mogen we muziek maken?
 
-Ja, met respect voor de huisregels: versterkt geluid in de zalen, ramen dicht vanaf 23 u, tot 1 u in de grote zaal en 2 u in de kleine.
+Ja, met respect voor de huisregels: in de zalen versterkt geluid tot 1 u, ramen dicht vanaf 23 u; in de vakantiewoningen gematigd versterkt geluid en ramen dicht vanaf 22 u. Buiten geen versterkt geluid.
 
 #### Zijn de zalen verwarmd?
 
